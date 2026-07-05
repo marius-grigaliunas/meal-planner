@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#E8600A">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="SmakelijkPlan">
+  <meta name="description" content="Weekmenu planner voor Belgische gezinnen — gevarieerd, binnen budget, met boodschappenlijst.">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <title>SmakelijkPlan</title>
+</head>
+<body>
+<div id="app">
+
+<div id="p-splash" class="page show">
+  <div class="sp-img"></div>
+  <div class="sp-body">
+    <div class="sp-logo">
+      <div class="sp-logo-box">🍽️</div>
+      <div class="sp-logo-name">SmakelijkPlan</div>
+    </div>
+    <div class="sp-h1">Je gezin<br>voedt zich <em>slim.</em></div>
+    <div class="sp-sub">Weekmenu op maat van jouw gezin en budget. Vergelijkt Belgische supermarkten én rijkosten. Werkt altijd — ook zonder internet.</div>
+    <div class="sp-feats">
+      <div class="sp-feat">💶 Binnen je budget</div>
+      <div class="sp-feat">🏪 Goedkoopste winkel</div>
+      <div class="sp-feat">🔗 Deel met partner</div>
+      <div class="sp-feat">👦 Kindvriendelijk</div>
+    </div>
+    <button type="button" class="btn-orange" data-nav="p-s1">Plan mijn weekmenu <span style="font-size:18px">→</span></button>
+  </div>
+</div>
+
+<div id="p-s1" class="page right">
+  <div class="wiz-top">
+    <button type="button" class="btn-back" data-back>←</button>
+    <span class="wiz-name">Gezin</span>
+    <span class="wiz-num">1/5</span>
+  </div>
+  <div class="prog"><div class="prog-fill" style="width:20%"></div></div>
+  <div class="scroll">
+    <div class="wiz-body">
+      <div class="wiz-q">Wie eet er mee?</div>
+      <div class="wiz-hint">We stemmen de porties af op je gezin.</div>
+      <div class="step-row">
+        <span class="step-label">Volwassenen</span>
+        <div class="step-ctrl">
+          <button type="button" class="step-minus" data-key="adults">−</button>
+          <span class="step-n" id="n-adults">2</span>
+          <button type="button" class="step-plus" data-key="adults">+</button>
+        </div>
+      </div>
+      <div class="sub-label">Kinderen onder 12</div>
+      <div class="step-row">
+        <span class="step-label">Baby (0–1 jaar)</span>
+        <div class="step-ctrl">
+          <button type="button" class="step-minus" data-key="baby">−</button>
+          <span class="step-n" id="n-baby">0</span>
+          <button type="button" class="step-plus" data-key="baby">+</button>
+        </div>
+      </div>
+      <div class="step-row">
+        <span class="step-label">Peuter (1–3 jaar)</span>
+        <div class="step-ctrl">
+          <button type="button" class="step-minus" data-key="peuter">−</button>
+          <span class="step-n" id="n-peuter">0</span>
+          <button type="button" class="step-plus" data-key="peuter">+</button>
+        </div>
+      </div>
+      <div class="step-row">
+        <span class="step-label">Kleuter (3–6 jaar)</span>
+        <div class="step-ctrl">
+          <button type="button" class="step-minus" data-key="kleuter">−</button>
+          <span class="step-n" id="n-kleuter">0</span>
+          <button type="button" class="step-plus" data-key="kleuter">+</button>
+        </div>
+      </div>
+      <div class="step-row">
+        <span class="step-label">Kind (6–12 jaar)</span>
+        <div class="step-ctrl">
+          <button type="button" class="step-minus" data-key="kind">−</button>
+          <span class="step-n" id="n-kind">0</span>
+          <button type="button" class="step-plus" data-key="kind">+</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="wiz-foot"><button type="button" class="btn-next" data-nav="p-s2">Volgende →</button></div>
+</div>
+
+<div id="p-s2" class="page right">
+  <div class="wiz-top">
+    <button type="button" class="btn-back" data-back>←</button>
+    <span class="wiz-name">Maaltijden</span>
+    <span class="wiz-num">2/5</span>
+  </div>
+  <div class="prog"><div class="prog-fill" style="width:40%"></div></div>
+  <div class="scroll">
+    <div class="wiz-body">
+      <div class="wiz-q">Welke maaltijden?</div>
+      <div class="wiz-hint">Kies één of meerdere — we plannen ze elke dag.</div>
+      <div class="pills">
+        <button type="button" class="pill" data-g="meals" data-v="ontbijt">☕ Ontbijt</button>
+        <button type="button" class="pill" data-g="meals" data-v="lunch">☀️ Lunch</button>
+        <button type="button" class="pill on" data-g="meals" data-v="avondmaal">🌙 Avondmaal</button>
+      </div>
+    </div>
+  </div>
+  <div class="wiz-foot"><button type="button" class="btn-next" data-nav="p-s3">Volgende →</button></div>
+</div>
+
+<div id="p-s3" class="page right">
+  <div class="wiz-top">
+    <button type="button" class="btn-back" data-back>←</button>
+    <span class="wiz-name">Voorkeuren</span>
+    <span class="wiz-num">3/5</span>
+  </div>
+  <div class="prog"><div class="prog-fill" style="width:60%"></div></div>
+  <div class="scroll">
+    <div class="wiz-body">
+      <div class="wiz-q">Smaak &amp; dieet</div>
+      <div class="wiz-hint">Combineer gerust meerdere voorkeuren.</div>
+      <div class="pills">
+        <button type="button" class="pill on" data-g="prefs" data-v="gevarieerd">🍴 Gevarieerd</button>
+        <button type="button" class="pill on" data-g="prefs" data-v="vlees">🥩 Vlees</button>
+        <button type="button" class="pill" data-g="prefs" data-v="vis">🐟 Vis</button>
+        <button type="button" class="pill" data-g="prefs" data-v="vegetarisch">🥦 Vegetarisch</button>
+        <button type="button" class="pill" data-g="prefs" data-v="snel">⚡ Snel klaar</button>
+        <button type="button" class="pill" data-g="prefs" data-v="gezond">🥗 Gezond</button>
+        <button type="button" class="pill" data-g="prefs" data-v="pasta">🍝 Pasta</button>
+        <button type="button" class="pill" data-g="prefs" data-v="comfort">🍲 Comfort food</button>
+        <button type="button" class="pill" data-g="prefs" data-v="aziatisch">🍜 Aziatisch</button>
+        <button type="button" class="pill" data-g="prefs" data-v="kindvriendelijk">😊 Kindvriendelijk</button>
+        <button type="button" class="pill" data-g="prefs" data-v="halal">☪️ Halal</button>
+        <button type="button" class="pill" data-g="prefs" data-v="budgetarm">💰 Superzuinig</button>
+      </div>
+    </div>
+  </div>
+  <div class="wiz-foot"><button type="button" class="btn-next" data-nav="p-s4">Volgende →</button></div>
+</div>
+
+<div id="p-s4" class="page right">
+  <div class="wiz-top">
+    <button type="button" class="btn-back" data-back>←</button>
+    <span class="wiz-name">Budget</span>
+    <span class="wiz-num">4/5</span>
+  </div>
+  <div class="prog"><div class="prog-fill" style="width:80%"></div></div>
+  <div class="scroll">
+    <div class="wiz-body">
+      <div class="wiz-q">Weekbudget</div>
+      <div class="wiz-hint">We zoeken de goedkoopste combinatie voor jou.</div>
+      <div class="budget-box">
+        <div class="budget-pre">€</div>
+        <input class="budget-inp" type="number" inputmode="numeric" id="inp-budget" value="100">
+        <div class="budget-suf">/ week</div>
+      </div>
+      <div class="info-box">ℹ️ <span id="budget-tip">Tip: voor 2 personen is €56–€96/week realistisch.</span></div>
+    </div>
+  </div>
+  <div class="wiz-foot"><button type="button" class="btn-next" data-nav="p-s5">Volgende →</button></div>
+</div>
+
+<div id="p-s5" class="page right">
+  <div class="wiz-top">
+    <button type="button" class="btn-back" data-back>←</button>
+    <span class="wiz-name">Winkel</span>
+    <span class="wiz-num">5/5</span>
+  </div>
+  <div class="prog"><div class="prog-fill" style="width:100%"></div></div>
+  <div class="scroll">
+    <div class="wiz-body">
+      <div class="wiz-q">Winkel &amp; vervoer</div>
+      <div class="wiz-hint">Locatie, brandstof en Collect &amp; Go.</div>
+      <div class="field-label">Stad / Gemeente</div>
+      <input class="field-inp" type="text" id="inp-city" value="Kallo" placeholder="bv. Gent, Antwerpen…">
+      <div class="field-label">Postcode</div>
+      <input class="field-inp" type="text" id="inp-postcode" value="9120" inputmode="numeric" placeholder="bv. 9120">
+      <div class="field-label">Afstand winkel heen + terug</div>
+      <div class="num-wrap">
+        <input class="num-inp" type="number" inputmode="numeric" id="inp-dist" value="16">
+        <div class="num-suf">km</div>
+      </div>
+      <div class="field-label">Brandstof</div>
+      <div class="pills fuel-pills">
+        <button type="button" class="pill on" data-g="fuel" data-v="benzine">Benzine</button>
+        <button type="button" class="pill" data-g="fuel" data-v="diesel">Diesel</button>
+        <button type="button" class="pill" data-g="fuel" data-v="lpg">LPG</button>
+        <button type="button" class="pill" data-g="fuel" data-v="hybride">Hybride</button>
+        <button type="button" class="pill" data-g="fuel" data-v="elektrisch">Elektrisch</button>
+      </div>
+      <div class="field-label">Brandstofprijs (<span id="fuel-price-unit">€/L</span>)</div>
+      <div class="num-wrap">
+        <input class="num-inp" type="number" inputmode="decimal" step="0.01" id="inp-fuel-price" value="1.70">
+        <div class="num-suf" id="fuel-price-unit-suf">€/L</div>
+      </div>
+      <div class="field-label">Verbruik (<span id="fuel-cons-unit">L/100km</span>)</div>
+      <div class="num-wrap">
+        <input class="num-inp" type="number" inputmode="decimal" step="0.1" id="inp-fuel-cons" value="6.5">
+        <div class="num-suf" id="fuel-cons-unit-suf">L/100km</div>
+      </div>
+      <a class="carbu-link" id="carbu-link" href="#" target="_blank" rel="noopener">↗ Bekijk actuele prijzen op carbu.com</a>
+      <div class="tog-row">
+        <div>
+          <div class="tog-title">Voorkeur Collect &amp; Go</div>
+          <div class="tog-sub">Toon enkel winkels met online bestellen.</div>
+        </div>
+        <button type="button" class="tog-sw" id="tog-cg"></button>
+      </div>
+    </div>
+  </div>
+  <div class="wiz-foot"><button type="button" class="btn-next" id="btn-generate">Genereer weekmenu ⚡</button></div>
+</div>
+
+<div id="p-results" class="page right">
+  <div class="res-top">
+    <div class="res-title">📅 Jouw weekmenu</div>
+    <div class="res-icons">
+      <button type="button" class="icon-btn" id="btn-share-icon">⬆️</button>
+      <button type="button" class="icon-btn" data-nav="p-s1">✏️</button>
+    </div>
+  </div>
+  <div class="scroll" id="res-scroll">
+    <div class="res-inner" id="res-content"></div>
+  </div>
+</div>
+
+</div>
+
+<div class="fab" id="fab">
+  <button type="button" class="fab-share" id="btn-fab-share">⬆️</button>
+  <button type="button" class="fab-new" data-nav="p-s1">✏️ Nieuw menu</button>
+</div>
+
+<div class="overlay" id="modal-recipe">
+  <div class="modal">
+    <div class="modal-drag"></div>
+    <div class="modal-top">
+      <div>
+        <div class="modal-name" id="r-name"></div>
+        <div class="modal-sub" id="r-sub"></div>
+      </div>
+      <button type="button" class="modal-close" data-close="modal-recipe">✕</button>
+    </div>
+    <div class="modal-body" id="r-body"></div>
+  </div>
+</div>
+
+<div class="overlay" id="modal-share">
+  <div class="modal">
+    <div class="modal-drag"></div>
+    <div class="modal-body">
+      <div class="share-title">Plan delen</div>
+      <button type="button" class="share-opt" id="btn-do-share">
+        <div class="share-opt-icon">📱</div>
+        <div><div class="share-opt-title">Deel via telefoon</div><div class="share-opt-sub">WhatsApp, Messenger, e-mail…</div></div>
+      </button>
+      <button type="button" class="share-opt" id="btn-copy-list">
+        <div class="share-opt-icon">🛒</div>
+        <div><div class="share-opt-title">Kopieer boodschappenlijst</div><div class="share-opt-sub">Plak in WhatsApp naar je partner</div></div>
+      </button>
+      <button type="button" class="cancel-btn" data-close="modal-share">Annuleren</button>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

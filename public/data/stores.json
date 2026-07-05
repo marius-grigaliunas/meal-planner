@@ -1,0 +1,37 @@
+[
+  {
+    "id": "colruyt",
+    "name": "Colruyt",
+    "color": "#E31E24",
+    "markup": 1.05,
+    "collectGo": true
+  },
+  {
+    "id": "lidl",
+    "name": "Lidl",
+    "color": "#0050AA",
+    "markup": 0.92,
+    "collectGo": false
+  },
+  {
+    "id": "delhaize",
+    "name": "Delhaize",
+    "color": "#C8102E",
+    "markup": 1.1,
+    "collectGo": true
+  },
+  {
+    "id": "aldi",
+    "name": "Aldi",
+    "color": "#00529B",
+    "markup": 0.89,
+    "collectGo": false
+  },
+  {
+    "id": "carrefour",
+    "name": "Carrefour",
+    "color": "#004E9A",
+    "markup": 1.03,
+    "collectGo": true
+  }
+]

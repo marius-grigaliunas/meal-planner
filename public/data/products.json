@@ -1,0 +1,1262 @@
+{
+  "rundergehakt": {
+    "name": "Rundergehakt",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pak (500g)",
+    "price": 4.2,
+    "category": "Vlees & Vis",
+    "unit": "g"
+  },
+  "spaghetti": {
+    "name": "Spaghetti",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pak (500g)",
+    "price": 1.09,
+    "category": "Droogwaren & Pasta",
+    "unit": "g"
+  },
+  "tomatensaus": {
+    "name": "Tomatensaus",
+    "packAmount": 250,
+    "packUnit": "ml",
+    "packLabel": "1 fles (250ml)",
+    "price": 1.6,
+    "category": "Sauzen & Kruiden",
+    "unit": "ml"
+  },
+  "ui": {
+    "name": "Ui",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 0.5,
+    "category": "Groenten & Fruit",
+    "unit": "st"
+  },
+  "knoflook": {
+    "name": "Knoflook",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 0.5,
+    "category": "Groenten & Fruit",
+    "unit": "st"
+  },
+  "geraspte_kaas": {
+    "name": "Geraspte kaas",
+    "packAmount": 250,
+    "packUnit": "g",
+    "packLabel": "1 pak (250g)",
+    "price": 0.9,
+    "category": "Zuivel & Eieren",
+    "unit": "g"
+  },
+  "gehakt_half_om_half": {
+    "name": "Gehakt half-om-half",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pak (500g)",
+    "price": 4.2,
+    "category": "Vlees & Vis",
+    "unit": "g"
+  },
+  "ei": {
+    "name": "Ei",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 0.5,
+    "category": "Zuivel & Eieren",
+    "unit": "st"
+  },
+  "paneermeel": {
+    "name": "Paneermeel",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 0.5,
+    "category": "Droogwaren & Pasta",
+    "unit": "st"
+  },
+  "aardappelen": {
+    "name": "Aardappelen",
+    "packAmount": 1000,
+    "packUnit": "g",
+    "packLabel": "1 zak (1kg)",
+    "price": 1.1,
+    "category": "Groenten & Fruit",
+    "unit": "g"
+  },
+  "kipfilet": {
+    "name": "Kipfilet",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pak (500g)",
+    "price": 4.5,
+    "category": "Vlees & Vis",
+    "unit": "g"
+  },
+  "rijst": {
+    "name": "Rijst",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pak (500g)",
+    "price": 0.9,
+    "category": "Droogwaren & Pasta",
+    "unit": "g"
+  },
+  "paprika": {
+    "name": "Paprika",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 1.2,
+    "category": "Groenten & Fruit",
+    "unit": "st"
+  },
+  "sojasaus": {
+    "name": "Sojasaus",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 0.5,
+    "category": "Sauzen & Kruiden",
+    "unit": "st"
+  },
+  "sesamolie": {
+    "name": "Sesamolie",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 0.5,
+    "category": "Sauzen & Kruiden",
+    "unit": "st"
+  },
+  "hamburgers": {
+    "name": "Hamburgers",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 4.8,
+    "category": "Vlees & Vis",
+    "unit": "st"
+  },
+  "hamburgerbroodjes": {
+    "name": "Hamburgerbroodjes",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 1.6,
+    "category": "Brood & Bakkerij",
+    "unit": "st"
+  },
+  "diepvriesfriet": {
+    "name": "Diepvriesfriet",
+    "packAmount": 600,
+    "packUnit": "g",
+    "packLabel": "1 zak (600g)",
+    "price": 2.2,
+    "category": "Diepvries",
+    "unit": "g"
+  },
+  "sla": {
+    "name": "Sla",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 0.5,
+    "category": "Groenten & Fruit",
+    "unit": "st"
+  },
+  "tomaat": {
+    "name": "Tomaat",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 0.8,
+    "category": "Groenten & Fruit",
+    "unit": "st"
+  },
+  "pindakaas": {
+    "name": "Pindakaas",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 0.6,
+    "category": "Zuivel & Eieren",
+    "unit": "st"
+  },
+  "kokosmelk": {
+    "name": "Kokosmelk",
+    "packAmount": 250,
+    "packUnit": "ml",
+    "packLabel": "1 fles (250ml)",
+    "price": 0.55,
+    "category": "Zuivel & Eieren",
+    "unit": "ml"
+  },
+  "wraps": {
+    "name": "Wraps",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 1.8,
+    "category": "Brood & Bakkerij",
+    "unit": "st"
+  },
+  "mais": {
+    "name": "Mais",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 blik",
+    "price": 0.7,
+    "category": "Sauzen & Kruiden",
+    "unit": "st"
+  },
+  "cheddar": {
+    "name": "Cheddar",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pak (500g)",
+    "price": 1.6,
+    "category": "Zuivel & Eieren",
+    "unit": "g"
+  },
+  "zure_room": {
+    "name": "Zure room",
+    "packAmount": 250,
+    "packUnit": "ml",
+    "packLabel": "1 fles (250ml)",
+    "price": 0.8,
+    "category": "Zuivel & Eieren",
+    "unit": "ml"
+  },
+  "boerenkool_diepvries": {
+    "name": "Boerenkool diepvries",
+    "packAmount": 600,
+    "packUnit": "g",
+    "packLabel": "1 zak (600g)",
+    "price": 1.2,
+    "category": "Diepvries",
+    "unit": "g"
+  },
+  "rookworst": {
+    "name": "Rookworst",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pak (500g)",
+    "price": 3.5,
+    "category": "Vlees & Vis",
+    "unit": "g"
+  },
+  "boter": {
+    "name": "Boter",
+    "packAmount": 250,
+    "packUnit": "g",
+    "packLabel": "1 pak (250g)",
+    "price": 0.5,
+    "category": "Zuivel & Eieren",
+    "unit": "g"
+  },
+  "melk": {
+    "name": "Melk",
+    "packAmount": 250,
+    "packUnit": "ml",
+    "packLabel": "1 fles (250ml)",
+    "price": 0.5,
+    "category": "Zuivel & Eieren",
+    "unit": "ml"
+  },
+  "runderstoofvlees": {
+    "name": "Runderstoofvlees",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pak (500g)",
+    "price": 6.5,
+    "category": "Vlees & Vis",
+    "unit": "g"
+  },
+  "uitjes": {
+    "name": "Uitjes",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 0.6,
+    "category": "Groenten & Fruit",
+    "unit": "st"
+  },
+  "bruine_jus": {
+    "name": "Bruine jus",
+    "packAmount": 1000,
+    "packUnit": "ml",
+    "packLabel": "1 L",
+    "price": 0.8,
+    "category": "Groenten & Fruit",
+    "unit": "ml"
+  },
+  "laurierblad": {
+    "name": "Laurierblad",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 0.5,
+    "category": "Overige",
+    "unit": "st"
+  },
+  "zalmfilet": {
+    "name": "Zalmfilet",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pak (500g)",
+    "price": 8.5,
+    "category": "Vlees & Vis",
+    "unit": "g"
+  },
+  "citroen": {
+    "name": "Citroen",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 0.5,
+    "category": "Groenten & Fruit",
+    "unit": "st"
+  },
+  "dille_vers": {
+    "name": "Dille vers",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 0.8,
+    "category": "Groenten & Fruit",
+    "unit": "st"
+  },
+  "kabeljauwfilet": {
+    "name": "Kabeljauwfilet",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pak (500g)",
+    "price": 6.5,
+    "category": "Vlees & Vis",
+    "unit": "g"
+  },
+  "peterselie_vers": {
+    "name": "Peterselie vers",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 0.5,
+    "category": "Groenten & Fruit",
+    "unit": "st"
+  },
+  "gemengde_groenten": {
+    "name": "Gemengde groenten",
+    "packAmount": 600,
+    "packUnit": "g",
+    "packLabel": "1 zak (600g)",
+    "price": 1.8,
+    "category": "Groenten & Fruit",
+    "unit": "g"
+  },
+  "groentesbouillon": {
+    "name": "Groentesbouillon",
+    "packAmount": 1000,
+    "packUnit": "ml",
+    "packLabel": "1 L",
+    "price": 0.9,
+    "category": "Groenten & Fruit",
+    "unit": "ml"
+  },
+  "brood": {
+    "name": "Brood",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 1.2,
+    "category": "Brood & Bakkerij",
+    "unit": "st"
+  },
+  "spek_blokjes": {
+    "name": "Spek blokjes",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pak (500g)",
+    "price": 2.8,
+    "category": "Vlees & Vis",
+    "unit": "g"
+  },
+  "eieren": {
+    "name": "Eieren",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 1.5,
+    "category": "Zuivel & Eieren",
+    "unit": "st"
+  },
+  "parmezaan": {
+    "name": "Parmezaan",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pak (500g)",
+    "price": 1.8,
+    "category": "Zuivel & Eieren",
+    "unit": "g"
+  },
+  "zwarte_peper": {
+    "name": "Zwarte peper",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 0.5,
+    "category": "Overige",
+    "unit": "st"
+  },
+  "penne": {
+    "name": "Penne",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pak (500g)",
+    "price": 0.99,
+    "category": "Droogwaren & Pasta",
+    "unit": "g"
+  },
+  "courgette": {
+    "name": "Courgette",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 0.9,
+    "category": "Groenten & Fruit",
+    "unit": "st"
+  },
+  "champignons": {
+    "name": "Champignons",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pak (500g)",
+    "price": 1.5,
+    "category": "Groenten & Fruit",
+    "unit": "g"
+  },
+  "kikkererwten": {
+    "name": "Kikkererwten",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 blik",
+    "price": 1.6,
+    "category": "Overige",
+    "unit": "st"
+  },
+  "currypasta": {
+    "name": "Currypasta",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 0.8,
+    "category": "Droogwaren & Pasta",
+    "unit": "st"
+  },
+  "spinazie": {
+    "name": "Spinazie",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pak (500g)",
+    "price": 1.2,
+    "category": "Groenten & Fruit",
+    "unit": "g"
+  },
+  "limoen": {
+    "name": "Limoen",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 0.5,
+    "category": "Groenten & Fruit",
+    "unit": "st"
+  },
+  "bloemkool": {
+    "name": "Bloemkool",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 1.8,
+    "category": "Groenten & Fruit",
+    "unit": "st"
+  },
+  "bechamel": {
+    "name": "Béchamel",
+    "packAmount": 250,
+    "packUnit": "ml",
+    "packLabel": "1 fles (250ml)",
+    "price": 1.4,
+    "category": "Overige",
+    "unit": "ml"
+  },
+  "nootmuskaat": {
+    "name": "Nootmuskaat",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 0.5,
+    "category": "Overige",
+    "unit": "st"
+  },
+  "feta": {
+    "name": "Feta",
+    "packAmount": 250,
+    "packUnit": "g",
+    "packLabel": "1 pak (250g)",
+    "price": 2.8,
+    "category": "Zuivel & Eieren",
+    "unit": "g"
+  },
+  "komkommer": {
+    "name": "Komkommer",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 0.7,
+    "category": "Groenten & Fruit",
+    "unit": "st"
+  },
+  "tomaten": {
+    "name": "Tomaten",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 blik",
+    "price": 1.2,
+    "category": "Sauzen & Kruiden",
+    "unit": "st"
+  },
+  "zwarte_olijven": {
+    "name": "Zwarte olijven",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pak (500g)",
+    "price": 1.4,
+    "category": "Groenten & Fruit",
+    "unit": "g"
+  },
+  "pitabrood": {
+    "name": "Pitabrood",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 1.2,
+    "category": "Brood & Bakkerij",
+    "unit": "st"
+  },
+  "paprika_groot": {
+    "name": "Paprika groot",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 2.4,
+    "category": "Groenten & Fruit",
+    "unit": "st"
+  },
+  "rijst_gekookt": {
+    "name": "Rijst gekookt",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pak (500g)",
+    "price": 0.6,
+    "category": "Droogwaren & Pasta",
+    "unit": "g"
+  },
+  "tortellini_gevuld": {
+    "name": "Tortellini gevuld",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pak (500g)",
+    "price": 3.2,
+    "category": "Droogwaren & Pasta",
+    "unit": "g"
+  },
+  "slagroom": {
+    "name": "Slagroom",
+    "packAmount": 250,
+    "packUnit": "ml",
+    "packLabel": "1 fles (250ml)",
+    "price": 1.2,
+    "category": "Groenten & Fruit",
+    "unit": "ml"
+  },
+  "basilicum_vers": {
+    "name": "Basilicum vers",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 0.7,
+    "category": "Groenten & Fruit",
+    "unit": "st"
+  },
+  "soepnoedels": {
+    "name": "Soepnoedels",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pak (500g)",
+    "price": 1.2,
+    "category": "Droogwaren & Pasta",
+    "unit": "g"
+  },
+  "wortelen": {
+    "name": "Wortelen",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 0.6,
+    "category": "Groenten & Fruit",
+    "unit": "st"
+  },
+  "selder": {
+    "name": "Selder",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 0.5,
+    "category": "Groenten & Fruit",
+    "unit": "st"
+  },
+  "kippenbouillon": {
+    "name": "Kippenbouillon",
+    "packAmount": 1000,
+    "packUnit": "ml",
+    "packLabel": "1 L",
+    "price": 0.8,
+    "category": "Groenten & Fruit",
+    "unit": "ml"
+  },
+  "diepvries_groenten": {
+    "name": "Diepvries groenten",
+    "packAmount": 600,
+    "packUnit": "g",
+    "packLabel": "1 zak (600g)",
+    "price": 1.8,
+    "category": "Diepvries",
+    "unit": "g"
+  },
+  "groene_pesto": {
+    "name": "Groene pesto",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 1.2,
+    "category": "Sauzen & Kruiden",
+    "unit": "st"
+  },
+  "kerstomaten": {
+    "name": "Kerstomaten",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pak (500g)",
+    "price": 1.4,
+    "category": "Groenten & Fruit",
+    "unit": "g"
+  },
+  "witlof": {
+    "name": "Witlof",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 2.4,
+    "category": "Groenten & Fruit",
+    "unit": "st"
+  },
+  "hesp_dik": {
+    "name": "Hesp dik",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pak (500g)",
+    "price": 2.8,
+    "category": "Vlees & Vis",
+    "unit": "g"
+  },
+  "kaassaus": {
+    "name": "Kaassaus",
+    "packAmount": 250,
+    "packUnit": "ml",
+    "packLabel": "1 fles (250ml)",
+    "price": 1.8,
+    "category": "Zuivel & Eieren",
+    "unit": "ml"
+  },
+  "pompoen": {
+    "name": "Pompoen",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pak (500g)",
+    "price": 2.2,
+    "category": "Groenten & Fruit",
+    "unit": "g"
+  },
+  "groentebouillon": {
+    "name": "Groentebouillon",
+    "packAmount": 1000,
+    "packUnit": "ml",
+    "packLabel": "1 L",
+    "price": 0.8,
+    "category": "Groenten & Fruit",
+    "unit": "ml"
+  },
+  "room": {
+    "name": "Room",
+    "packAmount": 250,
+    "packUnit": "ml",
+    "packLabel": "1 fles (250ml)",
+    "price": 0.8,
+    "category": "Zuivel & Eieren",
+    "unit": "ml"
+  },
+  "broccoli": {
+    "name": "Broccoli",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 1.4,
+    "category": "Groenten & Fruit",
+    "unit": "st"
+  },
+  "wortel": {
+    "name": "Wortel",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 0.5,
+    "category": "Groenten & Fruit",
+    "unit": "st"
+  },
+  "rode_linzen": {
+    "name": "Rode linzen",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pak (500g)",
+    "price": 1.5,
+    "category": "Droogwaren & Pasta",
+    "unit": "g"
+  },
+  "komijn": {
+    "name": "Komijn",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 0.5,
+    "category": "Overige",
+    "unit": "st"
+  },
+  "ricotta": {
+    "name": "Ricotta",
+    "packAmount": 250,
+    "packUnit": "g",
+    "packLabel": "1 pak (250g)",
+    "price": 1.8,
+    "category": "Zuivel & Eieren",
+    "unit": "g"
+  },
+  "spinazie_vers": {
+    "name": "Spinazie vers",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pak (500g)",
+    "price": 1.6,
+    "category": "Groenten & Fruit",
+    "unit": "g"
+  },
+  "noodles": {
+    "name": "Noodles",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pak (500g)",
+    "price": 1.6,
+    "category": "Droogwaren & Pasta",
+    "unit": "g"
+  },
+  "garnalen_diepvries": {
+    "name": "Garnalen diepvries",
+    "packAmount": 600,
+    "packUnit": "g",
+    "packLabel": "1 zak (600g)",
+    "price": 3.2,
+    "category": "Diepvries",
+    "unit": "g"
+  },
+  "ketjap_manis": {
+    "name": "Ketjap manis",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 0.5,
+    "category": "Sauzen & Kruiden",
+    "unit": "st"
+  },
+  "diepgevroren_deeg": {
+    "name": "Diepgevroren deeg",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 1.2,
+    "category": "Diepvries",
+    "unit": "st"
+  },
+  "yoghurt": {
+    "name": "Yoghurt",
+    "packAmount": 250,
+    "packUnit": "ml",
+    "packLabel": "1 fles (250ml)",
+    "price": 0.6,
+    "category": "Zuivel & Eieren",
+    "unit": "ml"
+  },
+  "tikka_masala_mix": {
+    "name": "Tikka masala mix",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 0.6,
+    "category": "Sauzen & Kruiden",
+    "unit": "st"
+  },
+  "gruyere_geraspte": {
+    "name": "Gruyère geraspte",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pak (500g)",
+    "price": 2.4,
+    "category": "Zuivel & Eieren",
+    "unit": "g"
+  },
+  "garnaalkroketten_diepvries": {
+    "name": "Garnaalkroketten diepvries",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 6.8,
+    "category": "Diepvries",
+    "unit": "st"
+  },
+  "gemengde_sla": {
+    "name": "Gemengde sla",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pak (500g)",
+    "price": 1.2,
+    "category": "Groenten & Fruit",
+    "unit": "g"
+  },
+  "mayonaise": {
+    "name": "Mayonaise",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 0.5,
+    "category": "Sauzen & Kruiden",
+    "unit": "st"
+  },
+  "boterhammen_dik": {
+    "name": "Boterhammen dik",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 1.8,
+    "category": "Brood & Bakkerij",
+    "unit": "st"
+  },
+  "hesp": {
+    "name": "Hesp",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pak (500g)",
+    "price": 2.4,
+    "category": "Vlees & Vis",
+    "unit": "g"
+  },
+  "tomatensoep": {
+    "name": "Tomatensoep",
+    "packAmount": 1000,
+    "packUnit": "ml",
+    "packLabel": "1 L",
+    "price": 1.5,
+    "category": "Sauzen & Kruiden",
+    "unit": "ml"
+  },
+  "gepelde_tomaten": {
+    "name": "Gepelde tomaten",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 blik",
+    "price": 1.7,
+    "category": "Sauzen & Kruiden",
+    "unit": "st"
+  },
+  "kaas_plakken": {
+    "name": "Kaas plakken",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 1.6,
+    "category": "Zuivel & Eieren",
+    "unit": "st"
+  },
+  "chorizo": {
+    "name": "Chorizo",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pak (500g)",
+    "price": 2.2,
+    "category": "Vlees & Vis",
+    "unit": "g"
+  },
+  "bieslook_vers": {
+    "name": "Bieslook vers",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 0.5,
+    "category": "Groenten & Fruit",
+    "unit": "st"
+  },
+  "ijsbergsla": {
+    "name": "IJsbergsla",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pak (500g)",
+    "price": 0.8,
+    "category": "Groenten & Fruit",
+    "unit": "g"
+  },
+  "hummus": {
+    "name": "Hummus",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 0.8,
+    "category": "Sauzen & Kruiden",
+    "unit": "st"
+  },
+  "biefstuk": {
+    "name": "Biefstuk",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pak (500g)",
+    "price": 9.8,
+    "category": "Vlees & Vis",
+    "unit": "g"
+  },
+  "rozemarijn_vers": {
+    "name": "Rozemarijn vers",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 0.5,
+    "category": "Groenten & Fruit",
+    "unit": "st"
+  },
+  "linguine": {
+    "name": "Linguine",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pak (500g)",
+    "price": 1.1,
+    "category": "Groenten & Fruit",
+    "unit": "g"
+  },
+  "witte_wijn": {
+    "name": "Witte wijn",
+    "packAmount": 250,
+    "packUnit": "ml",
+    "packLabel": "1 fles (250ml)",
+    "price": 0.6,
+    "category": "Sauzen & Kruiden",
+    "unit": "ml"
+  },
+  "oud_brood": {
+    "name": "Oud brood",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 0.6,
+    "category": "Brood & Bakkerij",
+    "unit": "st"
+  },
+  "gemengde_vis": {
+    "name": "Gemengde vis",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pak (500g)",
+    "price": 5.5,
+    "category": "Vlees & Vis",
+    "unit": "g"
+  },
+  "venkel": {
+    "name": "Venkel",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 1.2,
+    "category": "Groenten & Fruit",
+    "unit": "st"
+  },
+  "prei": {
+    "name": "Prei",
+    "packAmount": 3,
+    "packUnit": "st",
+    "packLabel": "1 bundel (3 st)",
+    "price": 1.89,
+    "category": "Groenten & Fruit",
+    "unit": "st"
+  },
+  "spliterwten": {
+    "name": "Spliterwten",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 zak (500g)",
+    "price": 1.49,
+    "category": "Droogwaren & Pasta",
+    "unit": "g"
+  },
+  "tonijn_blik": {
+    "name": "Tonijn in blik",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 blik",
+    "price": 1.29,
+    "category": "Vlees & Vis",
+    "unit": "st"
+  },
+  "kappertjes": {
+    "name": "Kappertjes",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 potje",
+    "price": 1.1,
+    "category": "Sauzen & Kruiden",
+    "unit": "st"
+  },
+  "tofu": {
+    "name": "Tofu",
+    "packAmount": 400,
+    "packUnit": "g",
+    "packLabel": "1 blok (400g)",
+    "price": 2.19,
+    "category": "Overige",
+    "unit": "g"
+  },
+  "taugé": {
+    "name": "Taugé",
+    "packAmount": 250,
+    "packUnit": "g",
+    "packLabel": "1 zak (250g)",
+    "price": 0.99,
+    "category": "Groenten & Fruit",
+    "unit": "g"
+  },
+  "kidneybonen": {
+    "name": "Kidneybonen",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 blik",
+    "price": 0.89,
+    "category": "Sauzen & Kruiden",
+    "unit": "st"
+  },
+  "doperwten": {
+    "name": "Doperwten diepvries",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 zak (500g)",
+    "price": 1.29,
+    "category": "Diepvries",
+    "unit": "g"
+  },
+  "aubergine": {
+    "name": "Aubergine",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 1.29,
+    "category": "Groenten & Fruit",
+    "unit": "st"
+  },
+  "mosterd": {
+    "name": "Mosterd",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 pot",
+    "price": 1.49,
+    "category": "Sauzen & Kruiden",
+    "unit": "st"
+  },
+  "chili": {
+    "name": "Chili",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 0.3,
+    "category": "Groenten & Fruit",
+    "unit": "st"
+  },
+  "bladerdeeg": {
+    "name": "Bladerdeeg",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 rol",
+    "price": 1.49,
+    "category": "Diepvries",
+    "unit": "st"
+  },
+  "gnocchi": {
+    "name": "Gnocchi",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pak (500g)",
+    "price": 2.49,
+    "category": "Droogwaren & Pasta",
+    "unit": "g"
+  },
+  "cherrytomaten": {
+    "name": "Cherrytomaten",
+    "packAmount": 250,
+    "packUnit": "g",
+    "packLabel": "1 bak (250g)",
+    "price": 1.69,
+    "category": "Groenten & Fruit",
+    "unit": "g"
+  },
+  "olijfolie": {
+    "name": "Olijfolie",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 fles",
+    "price": 4.99,
+    "category": "Sauzen & Kruiden",
+    "unit": "st"
+  },
+  "varkensgyros": {
+    "name": "Gyros varkensvlees",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pak (500g)",
+    "price": 4.99,
+    "category": "Vlees & Vis",
+    "unit": "g"
+  },
+  "bieten": {
+    "name": "Gekookte bieten",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pot (500g)",
+    "price": 1.49,
+    "category": "Groenten & Fruit",
+    "unit": "g"
+  },
+  "walnoten": {
+    "name": "Walnoten",
+    "packAmount": 100,
+    "packUnit": "g",
+    "packLabel": "1 zak (100g)",
+    "price": 2.49,
+    "category": "Overige",
+    "unit": "g"
+  },
+  "honing": {
+    "name": "Honing",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 pot",
+    "price": 3.49,
+    "category": "Sauzen & Kruiden",
+    "unit": "st"
+  },
+  "varkensschnitzel": {
+    "name": "Varkensschnitzel",
+    "packAmount": 4,
+    "packUnit": "st",
+    "packLabel": "4 stuks",
+    "price": 5.99,
+    "category": "Vlees & Vis",
+    "unit": "st"
+  },
+  "asperges": {
+    "name": "Asperges",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 bundel (500g)",
+    "price": 3.99,
+    "category": "Groenten & Fruit",
+    "unit": "g"
+  },
+  "tagliatelle": {
+    "name": "Tagliatelle",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pak (500g)",
+    "price": 1.29,
+    "category": "Droogwaren & Pasta",
+    "unit": "g"
+  },
+  "veggieburger": {
+    "name": "Veggieburger",
+    "packAmount": 4,
+    "packUnit": "st",
+    "packLabel": "4 stuks",
+    "price": 3.99,
+    "category": "Diepvries",
+    "unit": "st"
+  },
+  "zuurkool": {
+    "name": "Zuurkool",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 pot (500g)",
+    "price": 1.29,
+    "category": "Groenten & Fruit",
+    "unit": "g"
+  },
+  "appel": {
+    "name": "Appel",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 stuk",
+    "price": 0.4,
+    "category": "Groenten & Fruit",
+    "unit": "st"
+  },
+  "kipdijen": {
+    "name": "Kipdijen",
+    "packAmount": 800,
+    "packUnit": "g",
+    "packLabel": "1 pak (800g)",
+    "price": 5.49,
+    "category": "Vlees & Vis",
+    "unit": "g"
+  },
+  "lasagne_vellen": {
+    "name": "Lasagnevellen",
+    "packAmount": 1,
+    "packUnit": "st",
+    "packLabel": "1 pak",
+    "price": 1.79,
+    "category": "Droogwaren & Pasta",
+    "unit": "st"
+  },
+  "mosselen": {
+    "name": "Mosselen",
+    "packAmount": 2000,
+    "packUnit": "g",
+    "packLabel": "2 kg",
+    "price": 8.99,
+    "category": "Vlees & Vis",
+    "unit": "g"
+  },
+  "erwten": {
+    "name": "Erwten diepvries",
+    "packAmount": 500,
+    "packUnit": "g",
+    "packLabel": "1 zak (500g)",
+    "price": 1.19,
+    "category": "Diepvries",
+    "unit": "g"
+  }
+}

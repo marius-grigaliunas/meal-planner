@@ -1,0 +1,3750 @@
+[
+  {
+    "id": "r001",
+    "name": "Spaghetti bolognese",
+    "time": 35,
+    "kcal": 620,
+    "tags": [
+      "vlees",
+      "pasta"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "rundergehakt",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "spaghetti",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "tomatensaus",
+        "amount": 700,
+        "unit": "ml"
+      },
+      {
+        "productId": "ui",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "knoflook",
+        "amount": 3,
+        "unit": "st"
+      },
+      {
+        "productId": "geraspte_kaas",
+        "amount": 50,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Verhit olijfolie. Fruit ui (5 min) en knoflook (1 min).",
+      "Voeg gehakt toe, bak rul. Kruid met zout, peper en oregano.",
+      "Voeg tomatensaus toe. Sudder 20 min op laag vuur.",
+      "Kook spaghetti al dente. Giet af.",
+      "Serveer saus over pasta met geraspte kaas."
+    ],
+    "tip": "Snufje suiker neutraliseert de zuurheid van de tomaat."
+  },
+  {
+    "id": "r002",
+    "name": "Gehaktballen in tomatensaus",
+    "time": 35,
+    "kcal": 550,
+    "tags": [
+      "vlees",
+      "comfort"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "gehakt_half_om_half",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "ei",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "paneermeel",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "tomatensaus",
+        "amount": 700,
+        "unit": "ml"
+      },
+      {
+        "productId": "aardappelen",
+        "amount": 800,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Meng gehakt met ei, paneermeel, zout en peper.",
+      "Draai balletjes van 3 cm. Bak rondom goudbruin.",
+      "Giet tomatensaus erbij. Sudder 15 min.",
+      "Kook aardappelen 20 min in gezouten water.",
+      "Serveer gehaktballen met saus en aardappelen."
+    ],
+    "tip": "Maak dubbele portie en vries de helft in."
+  },
+  {
+    "id": "r003",
+    "name": "Roerbak kip met rijst",
+    "time": 25,
+    "kcal": 490,
+    "tags": [
+      "vlees",
+      "snel",
+      "aziatisch"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kipfilet",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "rijst",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "paprika",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "sojasaus",
+        "amount": 3,
+        "unit": "st"
+      },
+      {
+        "productId": "knoflook",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "sesamolie",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook rijst (18 min).",
+      "Snij kip in reepjes. Verhit wok op hoog vuur.",
+      "Roerbak kip 5 min. Voeg knoflook en paprika toe, 3 min.",
+      "Blus met sojasaus.",
+      "Serveer op rijst met sesamolie."
+    ],
+    "tip": "Rijstazijn geeft extra umami-smaak."
+  },
+  {
+    "id": "r004",
+    "name": "Hamburgers met friet",
+    "time": 25,
+    "kcal": 720,
+    "tags": [
+      "vlees",
+      "snel",
+      "comfort"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "hamburgers",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "hamburgerbroodjes",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "diepvriesfriet",
+        "amount": 600,
+        "unit": "g"
+      },
+      {
+        "productId": "sla",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "tomaat",
+        "amount": 2,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Oven 220°C. Bak friet 22 min, halverwege omdraaien.",
+      "Grill hamburgers 4 min per kant.",
+      "Toast broodjes 1 min.",
+      "Beleg met sla, tomaat en hamburger.",
+      "Serveer direct."
+    ],
+    "tip": "Druppel Worcestersaus door het gehakt geeft meer smaak."
+  },
+  {
+    "id": "r005",
+    "name": "Kipsaté met pindasaus",
+    "time": 30,
+    "kcal": 530,
+    "tags": [
+      "vlees",
+      "aziatisch"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kipfilet",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "pindakaas",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "kokosmelk",
+        "amount": 100,
+        "unit": "ml"
+      },
+      {
+        "productId": "sojasaus",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "rijst",
+        "amount": 300,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Week houten stokjes 30 min. Prik kip erop. Kruid.",
+      "Grill saté 10-12 min, regelmatig draaien.",
+      "Kook rijst.",
+      "Meng pindakaas, kokosmelk en sojasaus. Verwarm kort.",
+      "Serveer saté op rijst met pindasaus."
+    ],
+    "tip": "Gehakte pinda's erover = extra crunch."
+  },
+  {
+    "id": "r006",
+    "name": "Mexicaanse wraps",
+    "time": 25,
+    "kcal": 570,
+    "tags": [
+      "vlees",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kipfilet",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "wraps",
+        "amount": 8,
+        "unit": "st"
+      },
+      {
+        "productId": "paprika",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "mais",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "cheddar",
+        "amount": 100,
+        "unit": "g"
+      },
+      {
+        "productId": "zure_room",
+        "amount": 100,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Snij kip en paprika. Kruid met komijn en paprikapoeder.",
+      "Bak kip 5 min, paprika 3 min.",
+      "Warm wraps op in droge pan.",
+      "Beleg met kip, mais, kaas en zure room.",
+      "Oprollen en serveren."
+    ],
+    "tip": "Avocado maakt het romiger."
+  },
+  {
+    "id": "r007",
+    "name": "Stamppot boerenkool",
+    "time": 30,
+    "kcal": 590,
+    "tags": [
+      "vlees",
+      "comfort"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "aardappelen",
+        "amount": 1000,
+        "unit": "g"
+      },
+      {
+        "productId": "boerenkool_diepvries",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "rookworst",
+        "amount": 350,
+        "unit": "g"
+      },
+      {
+        "productId": "boter",
+        "amount": 50,
+        "unit": "g"
+      },
+      {
+        "productId": "melk",
+        "amount": 100,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Kook aardappelen 20 min. Leg rookworst er de laatste 10 min bij.",
+      "Kook boerenkool 8 min apart. Knijp goed uit.",
+      "Stamp aardappelen met boter en melk.",
+      "Roer boerenkool erdoor.",
+      "Serveer met gesneden rookworst."
+    ],
+    "tip": "Mee gekookte ui geeft extra smaak."
+  },
+  {
+    "id": "r008",
+    "name": "Hachee met aardappelen",
+    "time": 60,
+    "kcal": 560,
+    "tags": [
+      "vlees",
+      "comfort"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "runderstoofvlees",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "uitjes",
+        "amount": 3,
+        "unit": "st"
+      },
+      {
+        "productId": "bruine_jus",
+        "amount": 250,
+        "unit": "ml"
+      },
+      {
+        "productId": "laurierblad",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "aardappelen",
+        "amount": 800,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Bak vlees rondom bruin. Voeg ui toe, glazig bakken.",
+      "Voeg jus, laurier, azijn en suiker toe.",
+      "Sudder 45 min op laag vuur.",
+      "Kook aardappelen apart.",
+      "Serveer hachee met aardappelen."
+    ],
+    "tip": "Dag tevoren maken = nog lekkerder."
+  },
+  {
+    "id": "r009",
+    "name": "Zalm met aardappelpuree",
+    "time": 30,
+    "kcal": 580,
+    "tags": [
+      "vis",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "zalmfilet",
+        "amount": 600,
+        "unit": "g"
+      },
+      {
+        "productId": "aardappelen",
+        "amount": 1000,
+        "unit": "g"
+      },
+      {
+        "productId": "boter",
+        "amount": 50,
+        "unit": "g"
+      },
+      {
+        "productId": "melk",
+        "amount": 100,
+        "unit": "ml"
+      },
+      {
+        "productId": "citroen",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "dille_vers",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook aardappelen 20 min.",
+      "Kruid zalm met zout, peper en citroensap.",
+      "Bak zalm 4 min per kant in gesmolten boter.",
+      "Stamp puree met boter en warme melk.",
+      "Serveer zalm op puree met verse dille."
+    ],
+    "tip": "Citroenschil door de puree = frisse toets."
+  },
+  {
+    "id": "r010",
+    "name": "Vis met frietjes",
+    "time": 30,
+    "kcal": 610,
+    "tags": [
+      "vis",
+      "comfort"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kabeljauwfilet",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "diepvriesfriet",
+        "amount": 600,
+        "unit": "g"
+      },
+      {
+        "productId": "citroen",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "boter",
+        "amount": 30,
+        "unit": "g"
+      },
+      {
+        "productId": "peterselie_vers",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Oven 220°C. Bak friet 22 min.",
+      "Dep vis droog. Kruid met zout en peper.",
+      "Bak vis 3-4 min per kant in gesmolten boter.",
+      "Serveer met friet en citroenwiggen.",
+      "Bestrooi met peterselie."
+    ],
+    "tip": "Kappertjes in de boter = bistro-smaak."
+  },
+  {
+    "id": "r011",
+    "name": "Groentesoep met brood",
+    "time": 25,
+    "kcal": 290,
+    "tags": [
+      "vegetarisch",
+      "gezond",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "gemengde_groenten",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "aardappelen",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "groentesbouillon",
+        "amount": 1500,
+        "unit": "ml"
+      },
+      {
+        "productId": "brood",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "peterselie_vers",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Snij alle groenten en aardappelen.",
+      "Breng bouillon aan de kook.",
+      "Voeg groenten toe. Kook 15 min.",
+      "Mix gedeeltelijk met staafmixer.",
+      "Serveer met brood en peterselie."
+    ],
+    "tip": "Seizoensgroenten = goedkoopst en lekkerst."
+  },
+  {
+    "id": "r012",
+    "name": "Pasta carbonara",
+    "time": 20,
+    "kcal": 680,
+    "tags": [
+      "pasta",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "spaghetti",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "spek_blokjes",
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "productId": "eieren",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "parmezaan",
+        "amount": 80,
+        "unit": "g"
+      },
+      {
+        "productId": "zwarte_peper",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook pasta. Bewaar 1 kop kookwater.",
+      "Bak spek krokant in droge pan.",
+      "Klop eieren met Parmezaan en peper.",
+      "Haal pan van vuur. Voeg pasta bij spek.",
+      "Voeg eimengsel toe met kookwater. Snel roeren."
+    ],
+    "tip": "Nooit op het vuur: anders roerei!"
+  },
+  {
+    "id": "r013",
+    "name": "Ovenpasta met groenten",
+    "time": 40,
+    "kcal": 530,
+    "tags": [
+      "vegetarisch",
+      "comfort"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "penne",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "courgette",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "champignons",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "tomatensaus",
+        "amount": 700,
+        "unit": "ml"
+      },
+      {
+        "productId": "geraspte_kaas",
+        "amount": 150,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Oven 200°C. Kook pasta half gaar (5 min).",
+      "Roerbak courgette en champignons 5 min.",
+      "Meng in ovenschotel met saus.",
+      "Bestrooi met kaas.",
+      "Bak 20-25 min goudbruin."
+    ],
+    "tip": "Laagje béchamel eronder = romiger."
+  },
+  {
+    "id": "r014",
+    "name": "Vegetarische curry",
+    "time": 30,
+    "kcal": 460,
+    "tags": [
+      "vegetarisch",
+      "aziatisch",
+      "gezond"
+    ],
+    "kid": false,
+    "ingredients": [
+      {
+        "productId": "kikkererwten",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "kokosmelk",
+        "amount": 400,
+        "unit": "ml"
+      },
+      {
+        "productId": "currypasta",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "spinazie",
+        "amount": 100,
+        "unit": "g"
+      },
+      {
+        "productId": "rijst",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "limoen",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook rijst.",
+      "Bak currypasta 1 min in olie.",
+      "Voeg kikkererwten toe, 2 min.",
+      "Giet kokosmelk erbij. Sudder 10 min.",
+      "Voeg spinazie toe. Serveer op rijst met limoen."
+    ],
+    "tip": "Schijfje limoen bij serveren = extra fris."
+  },
+  {
+    "id": "r015",
+    "name": "Gegratineerde bloemkool",
+    "time": 35,
+    "kcal": 410,
+    "tags": [
+      "vegetarisch",
+      "comfort"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "bloemkool",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "bechamel",
+        "amount": 300,
+        "unit": "ml"
+      },
+      {
+        "productId": "geraspte_kaas",
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "productId": "nootmuskaat",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "brood",
+        "amount": 2,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Oven 200°C. Kook bloemkool 8 min.",
+      "Schik in ovenschotel.",
+      "Giet béchamel erover. Bestrooi met kaas.",
+      "Bak 20-25 min goudbruin.",
+      "Serveer met brood."
+    ],
+    "tip": "Mosterd in béchamel = pittigere smaak."
+  },
+  {
+    "id": "r016",
+    "name": "Griekse salade met pita",
+    "time": 15,
+    "kcal": 380,
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "feta",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "komkommer",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "tomaten",
+        "amount": 3,
+        "unit": "st"
+      },
+      {
+        "productId": "zwarte_olijven",
+        "amount": 100,
+        "unit": "g"
+      },
+      {
+        "productId": "pitabrood",
+        "amount": 4,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Snij komkommer en tomaten.",
+      "Meng in schaal met olijven.",
+      "Kruimel feta erover.",
+      "Besprenkel met olijfolie en oregano.",
+      "Warm pitabrood op. Serveer erbij."
+    ],
+    "tip": "Geroosterd pitabrood = extra knapperig."
+  },
+  {
+    "id": "r017",
+    "name": "Gevulde paprika's",
+    "time": 45,
+    "kcal": 490,
+    "tags": [
+      "gevarieerd",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "paprika_groot",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "gehakt_half_om_half",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "rijst_gekookt",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "tomatensaus",
+        "amount": 400,
+        "unit": "ml"
+      },
+      {
+        "productId": "geraspte_kaas",
+        "amount": 100,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Oven 200°C. Snij kapje van paprika.",
+      "Meng gehakt, rijst en helft saus.",
+      "Vul paprika's. Giet rest saus in schaal.",
+      "Bestrooi met kaas.",
+      "Bak 30-35 min."
+    ],
+    "tip": "Meerdere kleuren = feestelijker bord."
+  },
+  {
+    "id": "r018",
+    "name": "Tortellini in roomsaus",
+    "time": 20,
+    "kcal": 560,
+    "tags": [
+      "pasta",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "tortellini_gevuld",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "slagroom",
+        "amount": 200,
+        "unit": "ml"
+      },
+      {
+        "productId": "parmezaan",
+        "amount": 60,
+        "unit": "g"
+      },
+      {
+        "productId": "knoflook",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "basilicum_vers",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook tortellini 3-4 min.",
+      "Fruit knoflook in boter.",
+      "Voeg slagroom toe, 3 min inkoken.",
+      "Roer Parmezaan erdoor.",
+      "Meng tortellini. Garneer met basilicum."
+    ],
+    "tip": "Handje spinazie = extra groenten."
+  },
+  {
+    "id": "r019",
+    "name": "Kippensoep met noedels",
+    "time": 40,
+    "kcal": 410,
+    "tags": [
+      "snel",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kipfilet",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "soepnoedels",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "wortelen",
+        "amount": 3,
+        "unit": "st"
+      },
+      {
+        "productId": "selder",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "kippenbouillon",
+        "amount": 1000,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Breng bouillon aan de kook.",
+      "Voeg kip, wortelen en selder toe. Kook 20 min.",
+      "Trek kip fijn met twee vorken.",
+      "Voeg noedels toe. Kook 5 min.",
+      "Doe kip terug. Breng op smaak."
+    ],
+    "tip": "Citroensap geeft frisse toets."
+  },
+  {
+    "id": "r020",
+    "name": "Nasi goreng",
+    "time": 25,
+    "kcal": 550,
+    "tags": [
+      "aziatisch",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "rijst_gekookt",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "eieren",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "diepvries_groenten",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "kipfilet",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "sojasaus",
+        "amount": 4,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Bak kip 5 min. Voeg groenten toe, 3 min.",
+      "Schuif opzij. Maak roerei.",
+      "Voeg koude rijst toe.",
+      "Bak al roerend 3 min op hoog vuur.",
+      "Breng op smaak met sojasaus."
+    ],
+    "tip": "Koude rijst van dag ervoor = beste nasi."
+  },
+  {
+    "id": "r021",
+    "name": "Pasta pesto kip",
+    "time": 20,
+    "kcal": 590,
+    "tags": [
+      "snel",
+      "pasta"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "penne",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "kipfilet",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "groene_pesto",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "kerstomaten",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "parmezaan",
+        "amount": 50,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kook pasta al dente.",
+      "Bak kip in reepjes 6-8 min.",
+      "Halveer kerstomaten. Bak 2 min bij kip.",
+      "Meng pasta met pesto en kookwater.",
+      "Voeg kip en tomaten toe."
+    ],
+    "tip": "Verse pesto smaakt beter."
+  },
+  {
+    "id": "r022",
+    "name": "Witlof met hesp",
+    "time": 35,
+    "kcal": 450,
+    "tags": [
+      "comfort",
+      "gevarieerd"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "witlof",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "hesp_dik",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "kaassaus",
+        "amount": 300,
+        "unit": "ml"
+      },
+      {
+        "productId": "geraspte_kaas",
+        "amount": 100,
+        "unit": "g"
+      },
+      {
+        "productId": "nootmuskaat",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Oven 200°C. Blancheer witlof 10 min. Knijp uit.",
+      "Wikkel elke witlof in hesp.",
+      "Schik in ovenschotel. Giet kaassaus erover.",
+      "Bestrooi met kaas.",
+      "Bak 20 min goudbruin."
+    ],
+    "tip": "Citroensap voorkomt bruinkleuring."
+  },
+  {
+    "id": "r023",
+    "name": "Pompoensoep",
+    "time": 30,
+    "kcal": 280,
+    "tags": [
+      "vegetarisch",
+      "gezond",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "pompoen",
+        "amount": 800,
+        "unit": "g"
+      },
+      {
+        "productId": "ui",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "knoflook",
+        "amount": 3,
+        "unit": "st"
+      },
+      {
+        "productId": "groentebouillon",
+        "amount": 1000,
+        "unit": "ml"
+      },
+      {
+        "productId": "room",
+        "amount": 100,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Bak ui en knoflook glazig.",
+      "Voeg pompoen toe, 3 min.",
+      "Giet bouillon erbij. Kook 20 min.",
+      "Mix glad. Roer room erdoor.",
+      "Serveer met pompoenpitten."
+    ],
+    "tip": "Pompoenpitten als garnering = mooie crunch."
+  },
+  {
+    "id": "r024",
+    "name": "Rijst kip broccoli",
+    "time": 30,
+    "kcal": 510,
+    "tags": [
+      "gezond",
+      "gevarieerd"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "rijst",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "kipfilet",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "broccoli",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "wortel",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "sojasaus",
+        "amount": 3,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook rijst.",
+      "Bak kip in blokjes 6 min.",
+      "Voeg broccoli en wortel toe. Roerbak 5 min.",
+      "Kruid met sojasaus.",
+      "Serveer op rijst."
+    ],
+    "tip": "Oestersaus geeft meer diepte."
+  },
+  {
+    "id": "r025",
+    "name": "Linzensoep",
+    "time": 35,
+    "kcal": 430,
+    "tags": [
+      "gezond",
+      "comfort",
+      "vegetarisch"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "rode_linzen",
+        "amount": 250,
+        "unit": "g"
+      },
+      {
+        "productId": "wortel",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "paprika",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "groentebouillon",
+        "amount": 1000,
+        "unit": "ml"
+      },
+      {
+        "productId": "komijn",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Snij wortel en paprika.",
+      "Bak met komijn in olie 3 min.",
+      "Voeg linzen en bouillon toe.",
+      "Kook 20-25 min.",
+      "Pureer gedeeltelijk. Breng op smaak."
+    ],
+    "tip": "Citroensap maakt de soep frisser."
+  },
+  {
+    "id": "r026",
+    "name": "Pasta spinazie ricotta",
+    "time": 20,
+    "kcal": 510,
+    "tags": [
+      "vegetarisch",
+      "pasta",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "penne",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "ricotta",
+        "amount": 250,
+        "unit": "g"
+      },
+      {
+        "productId": "spinazie_vers",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "knoflook",
+        "amount": 3,
+        "unit": "st"
+      },
+      {
+        "productId": "parmezaan",
+        "amount": 60,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kook pasta al dente.",
+      "Fruit knoflook. Voeg spinazie toe, 2 min slinken.",
+      "Meng ricotta met Parmezaan en nootmuskaat.",
+      "Combineer alles met pasta en kookwater.",
+      "Serveer direct."
+    ],
+    "tip": "Citroenschil door ricotta = frisse toets."
+  },
+  {
+    "id": "r027",
+    "name": "Bami goreng",
+    "time": 25,
+    "kcal": 520,
+    "tags": [
+      "aziatisch",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "noodles",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "eieren",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "diepvries_groenten",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "garnalen_diepvries",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "ketjap_manis",
+        "amount": 4,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook noodles 3 min. Spoel koud.",
+      "Bak garnalen 3 min in wok.",
+      "Voeg groenten toe. Schuif opzij.",
+      "Scramble eieren.",
+      "Voeg noodles toe, 3 min. Kruid met ketjap."
+    ],
+    "tip": "Rijstazijn geeft extra balans."
+  },
+  {
+    "id": "r028",
+    "name": "Quiche lorraine",
+    "time": 50,
+    "kcal": 520,
+    "tags": [
+      "comfort",
+      "gevarieerd"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "diepgevroren_deeg",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "spek_blokjes",
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "productId": "eieren",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "room",
+        "amount": 200,
+        "unit": "ml"
+      },
+      {
+        "productId": "geraspte_kaas",
+        "amount": 100,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Oven 190°C. Beklee taartvorm met deeg.",
+      "Bak spek krokant. Verdeel over deeg.",
+      "Klop eieren met room. Breng op smaak.",
+      "Giet over spek. Bestrooi met kaas.",
+      "Bak 30-35 min goudbruin."
+    ],
+    "tip": "10 min laten rusten voor het snijden."
+  },
+  {
+    "id": "r029",
+    "name": "Kip tikka masala",
+    "time": 40,
+    "kcal": 560,
+    "tags": [
+      "vlees",
+      "aziatisch",
+      "comfort"
+    ],
+    "kid": false,
+    "ingredients": [
+      {
+        "productId": "kipfilet",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "yoghurt",
+        "amount": 150,
+        "unit": "ml"
+      },
+      {
+        "productId": "tomatensaus",
+        "amount": 400,
+        "unit": "ml"
+      },
+      {
+        "productId": "tikka_masala_mix",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "rijst",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "room",
+        "amount": 100,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Marineer kip met yoghurt en kruiden 20 min.",
+      "Bak kip 8 min.",
+      "Voeg saus en rest kruiden toe.",
+      "Sudder 15 min. Roer room erdoor.",
+      "Serveer op rijst."
+    ],
+    "tip": "Hoe langer marineren = hoe intenser."
+  },
+  {
+    "id": "r030",
+    "name": "Aardappelgratin",
+    "time": 55,
+    "kcal": 470,
+    "tags": [
+      "vegetarisch",
+      "comfort"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "aardappelen",
+        "amount": 1000,
+        "unit": "g"
+      },
+      {
+        "productId": "room",
+        "amount": 300,
+        "unit": "ml"
+      },
+      {
+        "productId": "knoflook",
+        "amount": 3,
+        "unit": "st"
+      },
+      {
+        "productId": "gruyere_geraspte",
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "productId": "nootmuskaat",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Oven 180°C. Snij aardappelen flinterdun.",
+      "Schik in lagen, kruid elke laag.",
+      "Giet room erover. Bestrooi met Gruyère.",
+      "Bak 45-50 min.",
+      "Serveer als hoofd- of bijgerecht."
+    ],
+    "tip": "Mandoline voor gelijkmatig dunne plakjes."
+  },
+  {
+    "id": "r031",
+    "name": "Garnaalkroketten",
+    "time": 20,
+    "kcal": 490,
+    "tags": [
+      "vis",
+      "comfort"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "garnaalkroketten_diepvries",
+        "amount": 8,
+        "unit": "st"
+      },
+      {
+        "productId": "diepvriesfriet",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "gemengde_sla",
+        "amount": 100,
+        "unit": "g"
+      },
+      {
+        "productId": "tomaat",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "mayonaise",
+        "amount": 4,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Oven 190°C of olie 180°C.",
+      "Bak kroketten 5-6 min (frituur) of 20 min (oven).",
+      "Bak friet gelijktijdig.",
+      "Maak salade met olie en azijn.",
+      "Serveer alles samen."
+    ],
+    "tip": "Kroketten niet bewegen = ze barsten niet."
+  },
+  {
+    "id": "r032",
+    "name": "Croque monsieur",
+    "time": 20,
+    "kcal": 520,
+    "tags": [
+      "vlees",
+      "snel",
+      "comfort"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "boterhammen_dik",
+        "amount": 8,
+        "unit": "st"
+      },
+      {
+        "productId": "hesp",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "geraspte_kaas",
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "productId": "bechamel",
+        "amount": 200,
+        "unit": "ml"
+      },
+      {
+        "productId": "tomatensoep",
+        "amount": 1000,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Besmeer boterhammen binnenkant met béchamel.",
+      "Beleg met hesp en kaas. Sluit.",
+      "Bestrooi bovenkant met kaas.",
+      "Bak 5 min per kant in boter.",
+      "Warm soep. Serveer samen."
+    ],
+    "tip": "Parmezaan bovenop = extra krokant."
+  },
+  {
+    "id": "r033",
+    "name": "Shakshuka",
+    "time": 25,
+    "kcal": 350,
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "gezond"
+    ],
+    "kid": false,
+    "ingredients": [
+      {
+        "productId": "eieren",
+        "amount": 8,
+        "unit": "st"
+      },
+      {
+        "productId": "gepelde_tomaten",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "paprika",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "ui",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "knoflook",
+        "amount": 3,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Fruit ui, knoflook en paprika 5 min.",
+      "Voeg kruiden en tomaten toe. Sudder 10 min.",
+      "Maak kuiltjes in de saus.",
+      "Breek ei in elk kuiltje. Dek af.",
+      "Pocheer 5-7 min. Serveer met brood."
+    ],
+    "tip": "Feta erover = extra romigheid."
+  },
+  {
+    "id": "r034",
+    "name": "Tosti met tomatensoep",
+    "time": 10,
+    "kcal": 430,
+    "tags": [
+      "snel",
+      "comfort"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "boterhammen_dik",
+        "amount": 8,
+        "unit": "st"
+      },
+      {
+        "productId": "hesp",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "kaas_plakken",
+        "amount": 8,
+        "unit": "st"
+      },
+      {
+        "productId": "boter",
+        "amount": 40,
+        "unit": "g"
+      },
+      {
+        "productId": "tomatensoep",
+        "amount": 1000,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Besmeer buitenkant met boter.",
+      "Beleg binnenkant met kaas en hesp.",
+      "Bak 3-4 min per kant goudbruin.",
+      "Warm tomatensoep.",
+      "Serveer samen."
+    ],
+    "tip": "Mosterd aan binnenkant = meer smaak."
+  },
+  {
+    "id": "r035",
+    "name": "Pasta chorizo",
+    "time": 25,
+    "kcal": 640,
+    "tags": [
+      "vlees",
+      "pasta",
+      "snel"
+    ],
+    "kid": false,
+    "ingredients": [
+      {
+        "productId": "penne",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "chorizo",
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "productId": "kerstomaten",
+        "amount": 250,
+        "unit": "g"
+      },
+      {
+        "productId": "knoflook",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "parmezaan",
+        "amount": 60,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kook pasta al dente.",
+      "Bak chorizo 3 min — vet komt vrij.",
+      "Voeg knoflook en tomaten toe, 4 min.",
+      "Meng met pasta en kookwater.",
+      "Bestrooi met Parmezaan."
+    ],
+    "tip": "Vet van chorizo afdruipen voor minder vet."
+  },
+  {
+    "id": "r036",
+    "name": "Omelet champignons",
+    "time": 15,
+    "kcal": 390,
+    "tags": [
+      "vegetarisch",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "eieren",
+        "amount": 8,
+        "unit": "st"
+      },
+      {
+        "productId": "champignons",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "geraspte_kaas",
+        "amount": 100,
+        "unit": "g"
+      },
+      {
+        "productId": "boter",
+        "amount": 30,
+        "unit": "g"
+      },
+      {
+        "productId": "bieslook_vers",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Bak champignons 4 min in boter.",
+      "Klop eieren met zout en peper.",
+      "Smelt boter. Voeg eieren toe.",
+      "Laat stollen. Vul met champignons en kaas.",
+      "Vouw dubbel. Serveer met bieslook."
+    ],
+    "tip": "Scheutje melk = luchtiger omelet."
+  },
+  {
+    "id": "r037",
+    "name": "Wrap kip hummus",
+    "time": 20,
+    "kcal": 480,
+    "tags": [
+      "snel",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kipfilet",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "wraps",
+        "amount": 6,
+        "unit": "st"
+      },
+      {
+        "productId": "ijsbergsla",
+        "amount": 100,
+        "unit": "g"
+      },
+      {
+        "productId": "tomaat",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "hummus",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "komkommer",
+        "amount": 0.5,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Bak kipfilet 8 min. Snij in plakjes.",
+      "Besmeer wraps met hummus.",
+      "Beleg met sla, tomaat, komkommer en kip.",
+      "Rol stevig op.",
+      "Snij diagonaal door."
+    ],
+    "tip": "Sriracha voor een pittige kick."
+  },
+  {
+    "id": "r038",
+    "name": "Biefstuk met aardappelen",
+    "time": 25,
+    "kcal": 650,
+    "tags": [
+      "vlees",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "biefstuk",
+        "amount": 600,
+        "unit": "g"
+      },
+      {
+        "productId": "aardappelen",
+        "amount": 800,
+        "unit": "g"
+      },
+      {
+        "productId": "boter",
+        "amount": 60,
+        "unit": "g"
+      },
+      {
+        "productId": "knoflook",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "rozemarijn_vers",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook aardappelen 15 min. Laat uitstomen.",
+      "Haal vlees 30 min voor het bakken uit koelkast.",
+      "Bak biefstuk 2-3 min per kant op hoogste vuur.",
+      "Voeg boter, knoflook en rozemarijn toe.",
+      "Laat 5 min rusten voor het aansnijden."
+    ],
+    "tip": "Vlees laten rusten = malser resultaat."
+  },
+  {
+    "id": "r039",
+    "name": "Pasta garnalen",
+    "time": 20,
+    "kcal": 540,
+    "tags": [
+      "vis",
+      "pasta",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "linguine",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "garnalen_diepvries",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "knoflook",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "witte_wijn",
+        "amount": 100,
+        "unit": "ml"
+      },
+      {
+        "productId": "peterselie_vers",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "citroen",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook pasta al dente.",
+      "Bak knoflook 1 min. Voeg garnalen toe, 3 min.",
+      "Blus met witte wijn, 2 min inkoken.",
+      "Meng met pasta.",
+      "Voeg peterselie en citroensap toe."
+    ],
+    "tip": "Citroenschil = intense citroensmaak."
+  },
+  {
+    "id": "r040",
+    "name": "Tomatensoep croutons",
+    "time": 25,
+    "kcal": 310,
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "gepelde_tomaten",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "ui",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "knoflook",
+        "amount": 3,
+        "unit": "st"
+      },
+      {
+        "productId": "groentebouillon",
+        "amount": 500,
+        "unit": "ml"
+      },
+      {
+        "productId": "oud_brood",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "basilicum_vers",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Fruit ui en knoflook 5 min.",
+      "Voeg tomaten en bouillon toe. Kook 15 min.",
+      "Mix glad.",
+      "Bak broodblokjes krokant in olijfolie.",
+      "Serveer met croutons en basilicum."
+    ],
+    "tip": "Room maakt de soep romiger."
+  },
+  {
+    "id": "r041",
+    "name": "Stoemp met spek",
+    "time": 35,
+    "kcal": 520,
+    "tags": [
+      "vlees",
+      "comfort"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "aardappelen",
+        "amount": 1000,
+        "unit": "g"
+      },
+      {
+        "productId": "gemengde_groenten",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "spek_blokjes",
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "productId": "boter",
+        "amount": 50,
+        "unit": "g"
+      },
+      {
+        "productId": "melk",
+        "amount": 100,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Kook aardappelen met groenten 20 min.",
+      "Bak spek krokant.",
+      "Stamp aardappelen en groenten grof.",
+      "Roer boter en melk erdoor.",
+      "Verdeel, leg spek erbovenop."
+    ],
+    "tip": "Lekker met bijna elke groente."
+  },
+  {
+    "id": "r042",
+    "name": "Vissoep",
+    "time": 35,
+    "kcal": 350,
+    "tags": [
+      "vis",
+      "gezond",
+      "comfort"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "gemengde_vis",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "aardappelen",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "ui",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "tomatensaus",
+        "amount": 400,
+        "unit": "ml"
+      },
+      {
+        "productId": "venkel",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Fruit ui en venkel 8 min.",
+      "Voeg aardappelen in blokjes toe.",
+      "Voeg saus en visbouillon toe. Kook 15 min.",
+      "Voeg vis toe. Kook 5-8 min.",
+      "Breng op smaak. Serveer met brood."
+    ],
+    "tip": "Rouille (aioli) erbij = authentiek."
+  },
+  {
+    "id": "r043",
+    "name": "Preisoep met spek",
+    "time": 30,
+    "kcal": 320,
+    "tags": [
+      "comfort",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "prei",
+        "amount": 3,
+        "unit": "st"
+      },
+      {
+        "productId": "aardappelen",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "spek_blokjes",
+        "amount": 100,
+        "unit": "g"
+      },
+      {
+        "productId": "groentebouillon",
+        "amount": 1000,
+        "unit": "ml"
+      },
+      {
+        "productId": "room",
+        "amount": 100,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Snij prei en aardappelen.",
+      "Bak spek krokant.",
+      "Fruit prei, voeg aardappelen en bouillon toe.",
+      "Kook 20 min, mix glad.",
+      "Roer room erdoor, garneer met spek."
+    ],
+    "tip": "Crème fraîche kan ook."
+  },
+  {
+    "id": "r044",
+    "name": "Kip curry kokos",
+    "time": 35,
+    "kcal": 540,
+    "tags": [
+      "vlees",
+      "aziatisch"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kipfilet",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "kokosmelk",
+        "amount": 400,
+        "unit": "ml"
+      },
+      {
+        "productId": "currypasta",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "rijst",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "paprika",
+        "amount": 2,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook rijst.",
+      "Snij kip, bak 5 min.",
+      "Voeg currypasta en paprika toe.",
+      "Giet kokosmelk erbij, sudder 15 min.",
+      "Serveer op rijst."
+    ],
+    "tip": "Mango chutney erbij is lekker."
+  },
+  {
+    "id": "r045",
+    "name": "Erwtensoup met worst",
+    "time": 40,
+    "kcal": 480,
+    "tags": [
+      "comfort",
+      "vlees"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "spliterwten",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "rookworst",
+        "amount": 350,
+        "unit": "g"
+      },
+      {
+        "productId": "ui",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "selder",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "groentebouillon",
+        "amount": 1500,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Week erwten 8 uur of gebruik snelle.",
+      "Fruit ui en selder.",
+      "Voeg erwten en bouillon toe, kook 45 min.",
+      "Pureer deels, voeg worst toe.",
+      "Serveer met roggebrood."
+    ],
+    "tip": "Klassieker in de winter."
+  },
+  {
+    "id": "r046",
+    "name": "Ovenschotel aardappel gehakt",
+    "time": 45,
+    "kcal": 580,
+    "tags": [
+      "vlees",
+      "comfort"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "aardappelen",
+        "amount": 1000,
+        "unit": "g"
+      },
+      {
+        "productId": "gehakt_half_om_half",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "ui",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "geraspte_kaas",
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "productId": "room",
+        "amount": 200,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Schil en snijd aardappelen dun.",
+      "Bak gehakt met ui.",
+      "Schik laagjes in schaal.",
+      "Giet room erover, bestrooi met kaas.",
+      "Bak 35 min op 200°C."
+    ],
+    "tip": "Ook lekker met paprika ertussen."
+  },
+  {
+    "id": "r047",
+    "name": "Tonijn pasta",
+    "time": 20,
+    "kcal": 520,
+    "tags": [
+      "vis",
+      "pasta",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "penne",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "tonijn_blik",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "tomatensaus",
+        "amount": 400,
+        "unit": "ml"
+      },
+      {
+        "productId": "ui",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "kappertjes",
+        "amount": 2,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook pasta.",
+      "Fruit ui, voeg saus toe.",
+      "Voeg tonijn en kappertjes toe.",
+      "Meng met pasta.",
+      "Serveer direct."
+    ],
+    "tip": "Citroensap maakt het frisser."
+  },
+  {
+    "id": "r048",
+    "name": "Wok groenten tofu",
+    "time": 25,
+    "kcal": 380,
+    "tags": [
+      "vegetarisch",
+      "aziatisch",
+      "gezond"
+    ],
+    "kid": false,
+    "ingredients": [
+      {
+        "productId": "tofu",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "diepvries_groenten",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "sojasaus",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "noodles",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "sesamolie",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Bak tofu krokant.",
+      "Roerbak groenten.",
+      "Kook noodles.",
+      "Meng alles met sojasaus.",
+      "Afwerken met sesamolie."
+    ],
+    "tip": "Gember en knoflook erbij."
+  },
+  {
+    "id": "r049",
+    "name": "Gehaktbrood met puree",
+    "time": 50,
+    "kcal": 620,
+    "tags": [
+      "vlees",
+      "comfort"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "gehakt_half_om_half",
+        "amount": 600,
+        "unit": "g"
+      },
+      {
+        "productId": "aardappelen",
+        "amount": 1000,
+        "unit": "g"
+      },
+      {
+        "productId": "ei",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "tomatensaus",
+        "amount": 400,
+        "unit": "ml"
+      },
+      {
+        "productId": "ui",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Meng gehakt met ei en ui.",
+      "Vorm brood, bak 40 min.",
+      "Kook aardappelen, stamp puree.",
+      "Warm tomatensaus.",
+      "Serveer samen."
+    ],
+    "tip": "Mosterd door het gehakt."
+  },
+  {
+    "id": "r050",
+    "name": "Fajita schotel",
+    "time": 30,
+    "kcal": 550,
+    "tags": [
+      "vlees",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kipfilet",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "wraps",
+        "amount": 8,
+        "unit": "st"
+      },
+      {
+        "productId": "paprika",
+        "amount": 3,
+        "unit": "st"
+      },
+      {
+        "productId": "ui",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "zure_room",
+        "amount": 150,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Snij kip en groenten.",
+      "Roerbak met fajita-kruiden.",
+      "Warm wraps.",
+      "Serveer alles apart.",
+      "Ieder vult zelf."
+    ],
+    "tip": "Guacamole maakt het feestelijker."
+  },
+  {
+    "id": "r051",
+    "name": "Mediterrane pastasalade",
+    "time": 20,
+    "kcal": 420,
+    "tags": [
+      "vegetarisch",
+      "gezond",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "penne",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "feta",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "kerstomaten",
+        "amount": 250,
+        "unit": "g"
+      },
+      {
+        "productId": "komkommer",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "zwarte_olijven",
+        "amount": 100,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kook pasta, laat afkoelen.",
+      "Snij groenten.",
+      "Meng alles.",
+      "Besprenkel met olijfolie.",
+      "Kruimel feta erover."
+    ],
+    "tip": "Ook lekker warm."
+  },
+  {
+    "id": "r052",
+    "name": "Risotto champignons",
+    "time": 35,
+    "kcal": 490,
+    "tags": [
+      "vegetarisch",
+      "comfort"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "rijst",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "champignons",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "groentebouillon",
+        "amount": 1000,
+        "unit": "ml"
+      },
+      {
+        "productId": "parmezaan",
+        "amount": 60,
+        "unit": "g"
+      },
+      {
+        "productId": "ui",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Fruit ui, voeg rijst toe.",
+      "Voeg bouillon lepel voor lepel toe.",
+      "Roerbak champignons apart.",
+      "Meng erdoor.",
+      "Roer Parmezaan erin."
+    ],
+    "tip": "Blijf roeren voor romige textuur."
+  },
+  {
+    "id": "r053",
+    "name": "Ovenschotel zalm",
+    "time": 35,
+    "kcal": 520,
+    "tags": [
+      "vis",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "zalmfilet",
+        "amount": 600,
+        "unit": "g"
+      },
+      {
+        "productId": "courgette",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "room",
+        "amount": 200,
+        "unit": "ml"
+      },
+      {
+        "productId": "dille_vers",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "citroen",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Oven 200°C.",
+      "Schik zalm en courgette.",
+      "Giet room erover.",
+      "Bak 25 min.",
+      "Garneer met dille en citroen."
+    ],
+    "tip": "Asperges ertussen is luxe."
+  },
+  {
+    "id": "r054",
+    "name": "Chili con carne",
+    "time": 45,
+    "kcal": 580,
+    "tags": [
+      "vlees",
+      "comfort"
+    ],
+    "kid": false,
+    "ingredients": [
+      {
+        "productId": "rundergehakt",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "kidneybonen",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "tomatensaus",
+        "amount": 700,
+        "unit": "ml"
+      },
+      {
+        "productId": "ui",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "rijst",
+        "amount": 300,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Bak gehakt rul.",
+      "Voeg ui en bonen toe.",
+      "Giet saus erbij, sudder 30 min.",
+      "Kook rijst.",
+      "Serveer samen."
+    ],
+    "tip": "Cheddar erover smelt lekker."
+  },
+  {
+    "id": "r055",
+    "name": "Hollandse erwten wortelen",
+    "time": 25,
+    "kcal": 450,
+    "tags": [
+      "vlees",
+      "comfort",
+      "kindvriendelijk"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "doperwten",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "wortelen",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "aardappelen",
+        "amount": 800,
+        "unit": "g"
+      },
+      {
+        "productId": "spek_blokjes",
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "productId": "ui",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook aardappelen.",
+      "Bak spek en ui.",
+      "Kook erwten en wortelen.",
+      "Stamp grof.",
+      "Meng spek erdoor."
+    ],
+    "tip": "Traditionele Hollandse stamppot."
+  },
+  {
+    "id": "r056",
+    "name": "Pad thai",
+    "time": 30,
+    "kcal": 560,
+    "tags": [
+      "aziatisch",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "noodles",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "kipfilet",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "ei",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "taugé",
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "productId": "ketjap_manis",
+        "amount": 4,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Week noodles.",
+      "Bak kip en ei.",
+      "Roerbak noodles met groenten.",
+      "Kruid met ketjap.",
+      "Serveer met pinda's."
+    ],
+    "tip": "Limoensap erover."
+  },
+  {
+    "id": "r057",
+    "name": "Oven ratatouille",
+    "time": 50,
+    "kcal": 320,
+    "tags": [
+      "vegetarisch",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "aubergine",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "courgette",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "paprika",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "tomaten",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "ui",
+        "amount": 2,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Snij groenten.",
+      "Schik in ovenschotel.",
+      "Besprenkel met olie en kruiden.",
+      "Dek af, bak 40 min.",
+      "Serveer met brood."
+    ],
+    "tip": "Provençaalse klassieker."
+  },
+  {
+    "id": "r058",
+    "name": "Kip ovenschotel mosterd",
+    "time": 40,
+    "kcal": 510,
+    "tags": [
+      "vlees",
+      "comfort"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kipfilet",
+        "amount": 600,
+        "unit": "g"
+      },
+      {
+        "productId": "aardappelen",
+        "amount": 800,
+        "unit": "g"
+      },
+      {
+        "productId": "room",
+        "amount": 200,
+        "unit": "ml"
+      },
+      {
+        "productId": "mosterd",
+        "amount": 3,
+        "unit": "st"
+      },
+      {
+        "productId": "ui",
+        "amount": 2,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Schik kip en aardappelen.",
+      "Meng room met mosterd.",
+      "Giet over schotel.",
+      "Bak 35 min.",
+      "Laat 5 min rusten."
+    ],
+    "tip": "Tijm erbij is lekker."
+  },
+  {
+    "id": "r059",
+    "name": "Visburger",
+    "time": 25,
+    "kcal": 480,
+    "tags": [
+      "vis",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kabeljauwfilet",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "hamburgerbroodjes",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "sla",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "tomaat",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "mayonaise",
+        "amount": 4,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Maak burgers van vis.",
+      "Bak 4 min per kant.",
+      "Toast broodjes.",
+      "Beleg met sla en tomaat.",
+      "Serveer met mayo."
+    ],
+    "tip": "Citroenmayo is extra lekker."
+  },
+  {
+    "id": "r060",
+    "name": "Pasta arrabbiata",
+    "time": 20,
+    "kcal": 450,
+    "tags": [
+      "vegetarisch",
+      "pasta",
+      "snel"
+    ],
+    "kid": false,
+    "ingredients": [
+      {
+        "productId": "penne",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "tomatensaus",
+        "amount": 700,
+        "unit": "ml"
+      },
+      {
+        "productId": "knoflook",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "chili",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "parmezaan",
+        "amount": 50,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kook pasta.",
+      "Fruit knoflook en chili.",
+      "Voeg saus toe, sudder 10 min.",
+      "Meng met pasta.",
+      "Bestrooi met kaas."
+    ],
+    "tip": "Pittig — pas chili aan."
+  },
+  {
+    "id": "r061",
+    "name": "Runderlapjes stroganoff",
+    "time": 40,
+    "kcal": 590,
+    "tags": [
+      "vlees",
+      "comfort"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "runderstoofvlees",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "champignons",
+        "amount": 250,
+        "unit": "g"
+      },
+      {
+        "productId": "room",
+        "amount": 200,
+        "unit": "ml"
+      },
+      {
+        "productId": "ui",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "rijst",
+        "amount": 300,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Bak vlees snel bruin.",
+      "Voeg ui en champignons toe.",
+      "Blus met room.",
+      "Sudder 20 min zacht.",
+      "Serveer op rijst."
+    ],
+    "tip": "Mosterd erdoor is klassiek."
+  },
+  {
+    "id": "r062",
+    "name": "Courgetti bolognese",
+    "time": 30,
+    "kcal": 380,
+    "tags": [
+      "gezond",
+      "vlees"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "courgette",
+        "amount": 3,
+        "unit": "st"
+      },
+      {
+        "productId": "rundergehakt",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "tomatensaus",
+        "amount": 500,
+        "unit": "ml"
+      },
+      {
+        "productId": "ui",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "geraspte_kaas",
+        "amount": 50,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Spiraliseer courgette.",
+      "Bak gehakt met ui.",
+      "Voeg saus toe.",
+      "Roerbak courgetti kort.",
+      "Serveer met kaas."
+    ],
+    "tip": "Lichter alternatief voor pasta."
+  },
+  {
+    "id": "r063",
+    "name": "Empanada de kip",
+    "time": 45,
+    "kcal": 520,
+    "tags": [
+      "vlees",
+      "gevarieerd"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kipfilet",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "bladerdeeg",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "paprika",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "ui",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "ei",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Bak kip met groenten.",
+      "Vul deeg met mengsel.",
+      "Dichtvouwen, bestrijk met ei.",
+      "Bak 25 min op 200°C.",
+      "Serveer warm."
+    ],
+    "tip": "Paprika maakt het kleurrijk."
+  },
+  {
+    "id": "r064",
+    "name": "Gnocchi spinazie",
+    "time": 25,
+    "kcal": 470,
+    "tags": [
+      "vegetarisch",
+      "pasta",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "gnocchi",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "spinazie_vers",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "room",
+        "amount": 150,
+        "unit": "ml"
+      },
+      {
+        "productId": "knoflook",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "parmezaan",
+        "amount": 50,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kook gnocchi.",
+      "Fruit knoflook, voeg spinazie toe.",
+      "Voeg room toe.",
+      "Meng gnocchi erdoor.",
+      "Bestrooi met kaas."
+    ],
+    "tip": "Klaar in 25 minuten."
+  },
+  {
+    "id": "r065",
+    "name": "Kabeljauw oven groenten",
+    "time": 35,
+    "kcal": 400,
+    "tags": [
+      "vis",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kabeljauwfilet",
+        "amount": 600,
+        "unit": "g"
+      },
+      {
+        "productId": "cherrytomaten",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "courgette",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "olijfolie",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "citroen",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Oven 200°C.",
+      "Schik vis en groenten.",
+      "Besprenkel met olie.",
+      "Bak 20 min.",
+      "Serveer met citroen."
+    ],
+    "tip": "Mediterraans en licht."
+  },
+  {
+    "id": "r066",
+    "name": "Mac and cheese",
+    "time": 30,
+    "kcal": 650,
+    "tags": [
+      "comfort",
+      "vegetarisch"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "penne",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "geraspte_kaas",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "melk",
+        "amount": 400,
+        "unit": "ml"
+      },
+      {
+        "productId": "boter",
+        "amount": 40,
+        "unit": "g"
+      },
+      {
+        "productId": "paneermeel",
+        "amount": 4,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook pasta.",
+      "Maak kaassaus.",
+      "Meng pasta en saus.",
+      "Strooi extra kaas erover.",
+      "Gratin 10 min."
+    ],
+    "tip": "Kinderfavoriet gegarandeerd."
+  },
+  {
+    "id": "r067",
+    "name": "Paella simpel",
+    "time": 45,
+    "kcal": 540,
+    "tags": [
+      "vis",
+      "gevarieerd"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "rijst",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "garnalen_diepvries",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "kipfilet",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "paprika",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "erwten",
+        "amount": 150,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Bak kip en garnalen.",
+      "Voeg rijst en bouillon toe.",
+      "Voeg groenten toe.",
+      "Laat 25 min sudderen.",
+      "Laat 5 min rusten."
+    ],
+    "tip": "Saffraan is optioneel."
+  },
+  {
+    "id": "r068",
+    "name": "Pita gyros",
+    "time": 30,
+    "kcal": 560,
+    "tags": [
+      "vlees",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "varkensgyros",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "pitabrood",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "tomaat",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "ui",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "yoghurt",
+        "amount": 150,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Bak gyros.",
+      "Warm pita.",
+      "Beleg met groenten.",
+      "Tzaziki-achtige yoghurt.",
+      "Oprollen en serveren."
+    ],
+    "tip": "Komkommer erdoor is lekker."
+  },
+  {
+    "id": "r069",
+    "name": "Rode bieten salade",
+    "time": 20,
+    "kcal": 350,
+    "tags": [
+      "vegetarisch",
+      "gezond"
+    ],
+    "kid": false,
+    "ingredients": [
+      {
+        "productId": "bieten",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "feta",
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "productId": "walnoten",
+        "amount": 80,
+        "unit": "g"
+      },
+      {
+        "productId": "sla",
+        "amount": 100,
+        "unit": "g"
+      },
+      {
+        "productId": "honing",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook of gebruik voorgekookte bieten.",
+      "Snij in stukken.",
+      "Meng met sla.",
+      "Strooi feta en noten.",
+      "Dressing van honing en azijn."
+    ],
+    "tip": "Koud serveren."
+  },
+  {
+    "id": "r070",
+    "name": "Schnitzel met salade",
+    "time": 25,
+    "kcal": 580,
+    "tags": [
+      "vlees",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "varkensschnitzel",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "sla",
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "productId": "tomaat",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "citroen",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "aardappelen",
+        "amount": 600,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Bak schnitzels goudbruin.",
+      "Maak salade.",
+      "Kook aardappelen.",
+      "Serveer met citroen.",
+      "Direct opdienen."
+    ],
+    "tip": "Peterselie aardappelen erbij."
+  },
+  {
+    "id": "r071",
+    "name": "Soep van asperges",
+    "time": 30,
+    "kcal": 290,
+    "tags": [
+      "vegetarisch",
+      "gezond",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "asperges",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "ui",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "groentebouillon",
+        "amount": 1000,
+        "unit": "ml"
+      },
+      {
+        "productId": "room",
+        "amount": 100,
+        "unit": "ml"
+      },
+      {
+        "productId": "brood",
+        "amount": 4,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Snij asperges, bewaar punten.",
+      "Kook stelen zacht.",
+      "Mix glad.",
+      "Voeg room toe.",
+      "Garneer met punten."
+    ],
+    "tip": "Seizoensklassieker in het voorjaar."
+  },
+  {
+    "id": "r072",
+    "name": "Tagliatelle zalm",
+    "time": 25,
+    "kcal": 560,
+    "tags": [
+      "vis",
+      "pasta"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "tagliatelle",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "zalmfilet",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "room",
+        "amount": 150,
+        "unit": "ml"
+      },
+      {
+        "productId": "dille_vers",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "citroen",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook pasta.",
+      "Bak zalm in stukken.",
+      "Maak roomsaus.",
+      "Meng alles.",
+      "Garneer met dille."
+    ],
+    "tip": "Snel en elegant."
+  },
+  {
+    "id": "r073",
+    "name": "Taco bowl",
+    "time": 25,
+    "kcal": 520,
+    "tags": [
+      "vlees",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "rundergehakt",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "rijst",
+        "amount": 250,
+        "unit": "g"
+      },
+      {
+        "productId": "mais",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "tomaat",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "cheddar",
+        "amount": 100,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Bak gekruid gehakt.",
+      "Kook rijst.",
+      "Snij groenten.",
+      "Schik in kommen.",
+      "Strooi kaas erover."
+    ],
+    "tip": "Avocado maakt het compleet."
+  },
+  {
+    "id": "r074",
+    "name": "Uiensoup gratine",
+    "time": 45,
+    "kcal": 420,
+    "tags": [
+      "vegetarisch",
+      "comfort"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "ui",
+        "amount": 6,
+        "unit": "st"
+      },
+      {
+        "productId": "boter",
+        "amount": 40,
+        "unit": "g"
+      },
+      {
+        "productId": "groentebouillon",
+        "amount": 1000,
+        "unit": "ml"
+      },
+      {
+        "productId": "brood",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "geraspte_kaas",
+        "amount": 100,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Fruit uien 30 min langzaam.",
+      "Voeg bouillon toe.",
+      "Sudder 15 min.",
+      "Leg brood en kaas erop.",
+      "Gratin onder grill."
+    ],
+    "tip": "Franse klassieker."
+  },
+  {
+    "id": "r075",
+    "name": "Veggie burger",
+    "time": 25,
+    "kcal": 440,
+    "tags": [
+      "vegetarisch",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "veggieburger",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "hamburgerbroodjes",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "sla",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "tomaat",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "cheddar",
+        "amount": 4,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Bak veggieburgers.",
+      "Toast broodjes.",
+      "Beleg met groenten en kaas.",
+      "Serveer met friet of salade.",
+      "Klaar."
+    ],
+    "tip": "Vegan optie zonder kaas."
+  },
+  {
+    "id": "r076",
+    "name": "Witlof ham kaas",
+    "time": 35,
+    "kcal": 460,
+    "tags": [
+      "comfort",
+      "vlees"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "witlof",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "hesp_dik",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "geraspte_kaas",
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "productId": "bechamel",
+        "amount": 300,
+        "unit": "ml"
+      },
+      {
+        "productId": "aardappelen",
+        "amount": 800,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Blancheer witlof.",
+      "Wikkel in hesp.",
+      "Schik in schaal met saus.",
+      "Bestrooi met kaas.",
+      "Bak 20 min."
+    ],
+    "tip": "Met puree erbij."
+  },
+  {
+    "id": "r077",
+    "name": "Zuurkool stoof",
+    "time": 50,
+    "kcal": 520,
+    "tags": [
+      "vlees",
+      "comfort"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "zuurkool",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "spek_blokjes",
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "productId": "aardappelen",
+        "amount": 800,
+        "unit": "g"
+      },
+      {
+        "productId": "ui",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "appel",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Fruit ui en spek.",
+      "Voeg zuurkool en appel toe.",
+      "Sudder 40 min.",
+      "Kook aardappelen.",
+      "Serveer samen."
+    ],
+    "tip": "Oost-Europees comfort food."
+  },
+  {
+    "id": "r078",
+    "name": "Kipdijen oven",
+    "time": 45,
+    "kcal": 590,
+    "tags": [
+      "vlees",
+      "comfort"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kipdijen",
+        "amount": 800,
+        "unit": "g"
+      },
+      {
+        "productId": "aardappelen",
+        "amount": 800,
+        "unit": "g"
+      },
+      {
+        "productId": "rozemarijn_vers",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "knoflook",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "olijfolie",
+        "amount": 2,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Marineer kip.",
+      "Schik met aardappelen.",
+      "Besprenkel met olie.",
+      "Oven 200°C, 40 min.",
+      "Laat rusten."
+    ],
+    "tip": "Huid wordt lekker krokant."
+  },
+  {
+    "id": "r079",
+    "name": "Lasagne snel",
+    "time": 45,
+    "kcal": 620,
+    "tags": [
+      "vlees",
+      "pasta",
+      "comfort"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "lasagne_vellen",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "rundergehakt",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "tomatensaus",
+        "amount": 700,
+        "unit": "ml"
+      },
+      {
+        "productId": "bechamel",
+        "amount": 400,
+        "unit": "ml"
+      },
+      {
+        "productId": "geraspte_kaas",
+        "amount": 150,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Bak gehakt met saus.",
+      "Schik laagjes.",
+      "Bechamel en kaas bovenop.",
+      "Oven 35 min.",
+      "Rust 10 min."
+    ],
+    "tip": "Dubbele portie invriezen."
+  },
+  {
+    "id": "r080",
+    "name": "Mosselen friet",
+    "time": 30,
+    "kcal": 540,
+    "tags": [
+      "vis",
+      "comfort"
+    ],
+    "kid": false,
+    "ingredients": [
+      {
+        "productId": "mosselen",
+        "amount": 2000,
+        "unit": "g"
+      },
+      {
+        "productId": "diepvriesfriet",
+        "amount": 600,
+        "unit": "g"
+      },
+      {
+        "productId": "ui",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "selder",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "witte_wijn",
+        "amount": 200,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Spoel mosselen.",
+      "Fruit ui en selder.",
+      "Voeg mosselen en wijn toe.",
+      "Dek af, kook 8 min.",
+      "Serveer met friet."
+    ],
+    "tip": "Belgische klassieker."
+  }
+]
