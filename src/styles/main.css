@@ -73,14 +73,29 @@ html,body{height:100%;overflow:hidden;background:#FAF7F2;font-family:system-ui,-
 .tog-sw.on::after{left:22px}
 
 /* RESULTS */
-.res-top{padding:52px 20px 0;display:flex;align-items:center;justify-content:space-between;flex-shrink:0}
-.res-title{font-size:1.15rem;font-weight:700}
-.res-icons{display:flex;gap:7px}
-.icon-btn{width:35px;height:35px;border-radius:50%;background:#fff;border:1.5px solid #E8E0D4;cursor:pointer;font-size:.88rem;display:flex;align-items:center;justify-content:center}
+.res-top{padding:52px 20px 10px;flex-shrink:0}
+.res-top-row{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%}
+.res-title{font-size:1.02rem;font-weight:700;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.res-toolbar{display:flex;align-items:center;gap:6px;flex-shrink:0}
+.res-actions{display:flex;align-items:center;gap:6px}
+.res-icons{display:flex;gap:6px;padding-left:6px;border-left:1px solid #E8E0D4}
+.icon-btn{width:35px;height:35px;border-radius:50%;background:#fff;border:1.5px solid #E8E0D4;cursor:pointer;font-size:.88rem;display:flex;align-items:center;justify-content:center;flex-shrink:0}
 
-/* SHUFFLE BTN */
-.shuffle-btn{width:100%;padding:13px;border-radius:50px;border:1.5px solid #E8600A;background:#fff;color:#E8600A;font-family:inherit;font-size:.95rem;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px;transition:all .2s}
+/* PLAN ACTIONS */
+.plan-action-btn{height:35px;padding:0 10px;border-radius:50px;font-family:inherit;font-size:.72rem;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:4px;white-space:nowrap;transition:all .15s;flex-shrink:0}
+.plan-action-ico{font-size:.82rem;line-height:1}
+.regen-btn{border:none;background:#E8600A;color:#fff}
+.regen-btn:disabled{opacity:.45;cursor:not-allowed}
+.regen-btn:not(:disabled):active,.shuffle-btn:active{transform:scale(.96)}
+.shuffle-btn{border:1.5px solid #E8600A;background:#fff;color:#E8600A}
 .shuffle-btn.done{background:#2D6B3E;border-color:#2D6B3E;color:#fff}
+@media (max-width:480px){
+  .plan-action-lbl{display:none}
+  .plan-action-btn{width:35px;padding:0}
+}
+.lock-day-btn{display:block;margin:-4px 0 10px;padding:0;border:none;background:none;color:#E8600A;font-family:inherit;font-size:.75rem;font-weight:700;cursor:pointer;text-decoration:underline}
+.plan-toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(80px);background:#1C1810;color:#fff;padding:11px 18px;border-radius:50px;font-size:.85rem;font-weight:600;opacity:0;pointer-events:none;transition:all .3s;z-index:999;max-width:90vw;text-align:center}
+.plan-toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 
 /* SUMMARY */
 .sum-card{background:linear-gradient(135deg,#1C1810,#3D3528);border-radius:17px;padding:17px 19px;color:#fff;margin-bottom:16px;box-shadow:0 8px 28px rgba(28,24,16,.18)}
@@ -88,6 +103,8 @@ html,body{height:100%;overflow:hidden;background:#FAF7F2;font-family:system-ui,-
 .sum-item{text-align:center}
 .sum-item+.sum-item{border-left:1px solid rgba(255,255,255,.15)}
 .sum-val{font-size:1.4rem;font-weight:800;line-height:1}
+.sum-val-under{color:#6EE7A0}
+.sum-val-over{color:#FCA5A5}
 .sum-lbl{font-size:.6rem;text-transform:uppercase;letter-spacing:.6px;opacity:.6;margin-top:2px}
 .sum-best{border-top:1px solid rgba(255,255,255,.15);padding-top:11px;display:flex;align-items:center;justify-content:space-between}
 .sum-best-l{font-size:.73rem;opacity:.7}
@@ -104,15 +121,29 @@ html,body{height:100%;overflow:hidden;background:#FAF7F2;font-family:system-ui,-
 
 /* MEAL CARD */
 .meal-card{background:#fff;border-radius:13px;border:1px solid #E8E0D4;box-shadow:0 2px 12px rgba(28,24,16,.07);margin-bottom:10px;overflow:hidden;cursor:pointer}
+.meal-card.locked{border-color:#2D6B3E;box-shadow:0 2px 12px rgba(45,107,62,.12)}
+.meal-card.removed{border-style:dashed;border-color:#D4C9B8;background:#FAF8F5;cursor:default}
+.meal-card.removed:active{transform:none}
+.meal-name-empty{color:#8A7D6E;font-weight:600;font-style:italic}
+.tag.removed-tag{background:#F5F0E8;color:#8A7D6E}
 .meal-card:active{transform:scale(.99)}
+.no-meals-msg{color:#8A7D6E;padding:10px 0;font-size:.9rem}
 .meal-head{padding:12px 14px 9px;background:#F5F0E8;border-bottom:1px solid #E8E0D4;display:flex;justify-content:space-between;gap:9px}
 .meal-type{font-size:.63rem;text-transform:uppercase;letter-spacing:.8px;font-weight:700;color:#E8600A;margin-bottom:2px}
 .meal-name{font-size:.97rem;font-weight:700;color:#1C1810;line-height:1.25}
 .meal-tags{display:flex;gap:5px;margin-top:5px;flex-wrap:wrap}
 .tag{font-size:.67rem;font-weight:600;padding:2px 7px;border-radius:7px;background:#EEF2FF;color:#3344AA}
 .tag.kid{background:#FFF8E1;color:#7A5800}
+.tag.kid{background:#EDE9FE;color:#5B21B6}
+.tag.portion-tag{background:#DBEAFE;color:#1E40AF}
 .meal-price{font-size:1.05rem;font-weight:800;color:#2D6B3E;flex-shrink:0;margin-top:2px}
 .meal-body{padding:10px 14px}
+.meal-actions{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 8px;padding-top:8px;border-top:1px solid #F0EBE3}
+.meal-action-btn{padding:5px 10px;border-radius:50px;border:1.5px solid #E8E0D4;background:#fff;font-family:inherit;font-size:.7rem;font-weight:700;cursor:pointer;color:#3D3528}
+.meal-action-btn.on{background:#D1FAE5;border-color:#2D6B3E;color:#065F46}
+.meal-action-btn.meal-delete-btn{color:#991B1B;border-color:#FECACA}
+.meal-portions-label{font-size:.7rem;font-weight:600;color:#8A7D6E;display:flex;align-items:center;gap:5px;margin-left:auto}
+.meal-portions-select{padding:4px 6px;border-radius:8px;border:1.5px solid #E8E0D4;font-family:inherit;font-size:.7rem;font-weight:600;background:#fff;color:#1C1810}
 .ing-row{display:flex;justify-content:space-between;align-items:center;padding:3px 0;font-size:.81rem;border-bottom:1px dashed #E8E0D4}
 .ing-row:last-of-type{border-bottom:none}
 .ing-name{flex:1;color:#444}
@@ -149,17 +180,11 @@ html,body{height:100%;overflow:hidden;background:#FAF7F2;font-family:system-ui,-
 .shop-item-price{font-weight:700;color:#2D6B3E}
 
 /* TIPS */
-.tips-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:90px}
+.tips-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:16px}
 .tip-card{background:#fff;border:1px solid #E8E0D4;border-radius:11px;padding:12px}
 .tip-icon{font-size:1.3rem;margin-bottom:5px}
 .tip-title{font-size:.79rem;font-weight:700;color:#3D3528;margin-bottom:3px}
 .tip-text{font-size:.73rem;color:#8A7D6E;line-height:1.5}
-
-/* FAB */
-.fab{position:fixed;bottom:0;left:0;right:0;padding:9px 18px 22px;background:linear-gradient(0deg,#FAF7F2 65%,transparent);display:none;gap:8px;z-index:10}
-.fab.show{display:flex}
-.fab-share{width:46px;height:46px;border-radius:50%;background:#fff;border:1.5px solid #E8E0D4;display:flex;align-items:center;justify-content:center;font-size:1rem;cursor:pointer;flex-shrink:0;box-shadow:0 2px 10px rgba(28,24,16,.1)}
-.fab-new{flex:1;padding:13px;border-radius:50px;background:#E8600A;color:#fff;border:none;font-family:inherit;font-size:.9rem;font-weight:700;cursor:pointer;box-shadow:0 4px 14px rgba(232,96,10,.35)}
 
 /* MODAL */
 .overlay{display:none;position:fixed;inset:0;background:rgba(28,24,16,.6);z-index:100;align-items:flex-end;justify-content:center}
@@ -187,8 +212,9 @@ html,body{height:100%;overflow:hidden;background:#FAF7F2;font-family:system-ui,-
 .share-opt-title{font-size:.9rem;font-weight:600;color:#3D3528}
 .share-opt-sub{font-size:.72rem;color:#8A7D6E}
 .cancel-btn{margin-top:5px;width:100%;padding:12px;border-radius:50px;border:none;background:#F5F0E8;font-family:inherit;font-size:.9rem;font-weight:600;cursor:pointer;color:#8A7D6E}
-.res-inner{padding:14px 18px 90px}
+.res-inner{padding:14px 18px 24px}
 .disclaimer{background:#FEF0E6;border-radius:9px;padding:10px 13px;font-size:.78rem;color:#7A4A10;line-height:1.5;margin-bottom:14px}
+.disclaimer.budget-warn{background:#FEE2E2;color:#991B1B}
 .carbu-link{display:inline-block;margin:12px 0 4px;font-size:.85rem;font-weight:600;color:#E8600A;text-decoration:none}
 .carbu-link:hover{text-decoration:underline}
 .fuel-pills{margin-bottom:4px}

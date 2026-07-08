@@ -1,5 +1,7 @@
 import './style.css';
-import { buildWeekPlan, shufflePlan } from './core/planner.js';
+import { buildWeekPlan, shufflePlan, rebuildPlanFromSlots, fillUnlockedSlots } from './core/planner.js';
+import { appendHistory } from './core/deck.js';
+import { getScale, aggregateShopping, shoppingTotal, buildRecipeCostIndex } from './core/products.js';
 import {
   loadState,
   setCurrentPlan,
@@ -8,6 +10,9 @@ import {
   updateCurrentPlanData,
   updateSettings,
   getWeekOf,
+  buildGenerationSnapshot,
+  logGeneration,
+  loadGenerationLog,
 } from './core/storage.js';
 import { getFuelDefaults } from './core/fuel.js';
 import {
@@ -17,11 +22,21 @@ import {
   updateBudgetTip,
   updateFuelFields,
   updateCarbuLink,
+  updateOptimizeHint,
   bindWizardControls,
 } from './ui/wizard.js';
-import { renderResults, refreshShopTotal, resetCurrentDay, setPantryToggleHandler } from './ui/results.js';
+import { renderResults, refreshShopTotal, resetCurrentDay, setPantryToggleHandler, setPlanEditHandler } from './ui/results.js';
 import { openShareModal, closeShareModal, closeModal, closeRecipeModal } from './ui/recipeModal.js';
 import { sharePlan, copyShoppingList } from './ui/share.js';
+import {
+  slotKey,
+  parseSlotKey,
+  normalizePlanMeta,
+  getHouseholdPortions,
+  cloneRecipeIds,
+  getRecipeAt,
+} from './core/slots.js';
+import { DAYS } from './core/planner.js';
 
 /** @type {object|null} */
 let catalog = null;
@@ -39,6 +54,7 @@ async function loadCatalog() {
     fetch('/data/stores.json').then((r) => r.json()),
   ]);
   catalog = { recipes, products, stores };
+  catalog.recipeCosts = buildRecipeCostIndex(recipes, products);
 }
 
 function nav(id) {
@@ -51,7 +67,6 @@ function nav(id) {
   toEl.classList.remove('right', 'left');
   toEl.classList.add('show');
   HIST.push(id);
-  document.getElementById('fab').classList.toggle('show', id === 'p-results');
 }
 
 function back() {
@@ -64,7 +79,6 @@ function back() {
   const prevEl = document.getElementById(prev);
   prevEl.classList.remove('left', 'right');
   prevEl.classList.add('show');
-  document.getElementById('fab').classList.toggle('show', prev === 'p-results');
 }
 
 function adj(key, d) {
@@ -76,12 +90,24 @@ function adj(key, d) {
   updateBudgetTip(s);
 }
 
+function setOptimize(el) {
+  document.querySelectorAll('.pill[data-g="optimize"]').forEach((p) => p.classList.remove('on'));
+  el.classList.add('on');
+  const optimize = el.dataset.v;
+  updateSettings({ optimize });
+  updateOptimizeHint(optimize);
+  updateBudgetTip(readSettingsFromForm());
+}
+
 function togglePill(el) {
   const g = el.dataset.g;
   el.classList.toggle('on');
   const selected = [...document.querySelectorAll(`.pill[data-g="${g}"].on`)].map((p) => p.dataset.v);
   if (!selected.length) {
     el.classList.add('on');
+  }
+  if (g === 'meals') {
+    updateBudgetTip(readSettingsFromForm());
   }
 }
 
@@ -98,6 +124,10 @@ function setFuel(el) {
   updateCarbuLink({ ...readSettingsFromForm(), fuel });
 }
 
+function recordPlanGeneration(source, plan, extra = {}) {
+  logGeneration(buildGenerationSnapshot({ source, settings, plan, extra }));
+}
+
 function generate() {
   settings = saveFormToSettings();
   const state = loadState();
@@ -108,8 +138,9 @@ function generate() {
     stores: catalog.stores,
     settings,
     deck: state.deck,
-    mealHistory: state.mealHistory,
+    mealHistory: [],
     pantryChecked: [],
+    recipeCosts: catalog.recipeCosts,
   });
 
   setDeck(currentPlan.deck, currentPlan.mealHistory);
@@ -117,9 +148,13 @@ function generate() {
     weekOf: currentPlan.weekOf,
     recipeIds: currentPlan.recipeIds,
     pantryChecked: [],
+    lockedSlots: [],
+    portionOverrides: {},
+    deletedSlots: [],
     planData: currentPlan,
   });
 
+  recordPlanGeneration('generate', currentPlan);
   resetCurrentDay();
   renderResults(currentPlan, settings);
   bindResultsActions();
@@ -129,28 +164,189 @@ function generate() {
 function shuffleMenu() {
   settings = readSettingsFromForm();
   const state = loadState();
-  currentPlan = shufflePlan(state, catalog.recipes, catalog.products, catalog.stores, settings);
+  currentPlan = shufflePlan(state, catalog.recipes, catalog.products, catalog.stores, settings, catalog.recipeCosts);
   setDeck(currentPlan.deck, currentPlan.mealHistory);
   setCurrentPlan({
     weekOf: currentPlan.weekOf,
     recipeIds: currentPlan.recipeIds,
     pantryChecked: [],
+    lockedSlots: [],
+    portionOverrides: {},
+    deletedSlots: [],
     planData: currentPlan,
   });
+  recordPlanGeneration('shuffle', currentPlan);
   resetCurrentDay();
   renderResults(currentPlan, settings);
   bindResultsActions();
 
   const btn = document.getElementById('btn-shuffle');
   if (btn) {
-    btn.textContent = '✓ Nieuw menu geladen!';
+    btn.innerHTML = '<span class="plan-action-ico" aria-hidden="true">✓</span><span class="plan-action-lbl">Geladen</span>';
     btn.classList.add('done');
     setTimeout(() => {
-      btn.textContent = '🔀 Ander menu — zelfde voorkeuren';
+      btn.innerHTML = '<span class="plan-action-ico" aria-hidden="true">🔀</span><span class="plan-action-lbl">Nieuw</span>';
       btn.classList.remove('done');
     }, 2000);
   }
   document.getElementById('res-scroll').scrollTop = 0;
+}
+
+function persistPlanMeta(planMeta) {
+  setCurrentPlan(planMeta);
+  updateCurrentPlanData(planMeta.planData);
+}
+
+function applyPlanEdit({ action, slotKey: key, portions, dayIndex }) {
+  if (!currentPlan || !catalog) return;
+
+  settings = readSettingsFromForm();
+  const state = loadState();
+  const meta = normalizePlanMeta(state.currentPlan);
+  let { lockedSlots, portionOverrides, deletedSlots } = meta;
+  const mealTypes = settings.meals?.length ? settings.meals : ['avondmaal'];
+  const pantryChecked = state.currentPlan?.pantryChecked || currentPlan.pantryChecked || [];
+  let fillTarget = null;
+  let toast = null;
+  let failedSlots = [];
+  let recipeIds = cloneRecipeIds(
+    state.currentPlan?.recipeIds || currentPlan.recipeIds,
+    mealTypes,
+  );
+  const beforeReplaceId = action === 'replace' ? getRecipeAt(recipeIds, key) : null;
+
+  switch (action) {
+    case 'toggleLock': {
+      if (lockedSlots.includes(key)) {
+        lockedSlots = lockedSlots.filter((k) => k !== key);
+      } else {
+        lockedSlots = [...lockedSlots, key];
+      }
+      break;
+    }
+    case 'delete': {
+      const { type, dayIndex: di } = parseSlotKey(key);
+      if (!recipeIds[type]) recipeIds[type] = Array(7).fill(null);
+      recipeIds[type] = [...recipeIds[type]];
+      recipeIds[type][di] = null;
+      deletedSlots = [...new Set([...deletedSlots, key])];
+      lockedSlots = lockedSlots.filter((k) => k !== key);
+      const nextOverrides = { ...portionOverrides };
+      delete nextOverrides[key];
+      portionOverrides = nextOverrides;
+      break;
+    }
+    case 'replace':
+      fillTarget = [key];
+      lockedSlots = lockedSlots.filter((k) => k !== key);
+      deletedSlots = deletedSlots.filter((k) => k !== key);
+      break;
+    case 'regenerateUnlocked':
+      fillTarget = null;
+      break;
+    case 'setPortions': {
+      const household = getHouseholdPortions(settings);
+      const nextOverrides = { ...portionOverrides };
+      if (portions == null || Math.abs(portions - household) < 0.01) {
+        delete nextOverrides[key];
+      } else {
+        nextOverrides[key] = portions;
+      }
+      portionOverrides = nextOverrides;
+      break;
+    }
+    case 'lockDay': {
+      const di = dayIndex ?? DAYS.indexOf(key);
+      if (di < 0) break;
+      for (const type of mealTypes) {
+        const sk = slotKey(type, di);
+        if (deletedSlots.includes(sk)) continue;
+        if (!recipeIds[type]?.[di]) continue;
+        if (!lockedSlots.includes(sk)) lockedSlots = [...lockedSlots, sk];
+      }
+      break;
+    }
+    default:
+      return;
+  }
+
+  if (action === 'replace' || action === 'regenerateUnlocked') {
+    const fillResult = fillUnlockedSlots({
+      recipeIds,
+      lockedSlots,
+      deletedSlots,
+      portionOverrides,
+      targetSlots: fillTarget,
+      recipes: catalog.recipes,
+      products: catalog.products,
+      settings,
+      mealHistory: state.mealHistory,
+      recipeCosts: catalog.recipeCosts,
+      pantryChecked,
+    });
+    recipeIds = fillResult.recipeIds;
+    failedSlots = fillResult.failedSlots;
+    if (fillResult.newDrawnIds.length) {
+      const newHistory = appendHistory(state.mealHistory, fillResult.newDrawnIds);
+      setDeck(state.deck, newHistory);
+    }
+    if (fillResult.failedSlots.length) {
+      toast = 'Geen alternatief gevonden voor deze maaltijd.';
+    } else if (action === 'replace') {
+      const afterReplaceId = getRecipeAt(recipeIds, key);
+      if (beforeReplaceId === afterReplaceId) {
+        toast = 'Geen ander recept beschikbaar. Probeer je voorkeuren aan te passen.';
+      }
+    }
+  }
+
+  currentPlan = rebuildPlanFromSlots({
+    recipeIds,
+    lockedSlots,
+    portionOverrides,
+    deletedSlots,
+    recipes: catalog.recipes,
+    products: catalog.products,
+    stores: catalog.stores,
+    settings,
+    pantryChecked,
+    deck: state.deck,
+    mealHistory: loadState().mealHistory,
+    weekOf: state.currentPlan?.weekOf || currentPlan.weekOf,
+  });
+
+  persistPlanMeta({
+    weekOf: currentPlan.weekOf,
+    recipeIds: currentPlan.recipeIds,
+    pantryChecked,
+    lockedSlots,
+    portionOverrides,
+    deletedSlots,
+    planData: currentPlan,
+  });
+
+  recordPlanGeneration(`edit:${action}`, currentPlan, {
+    failedSlots,
+    toast,
+  });
+  renderResults(currentPlan, settings);
+  bindResultsActions();
+
+  if (toast) showToast(toast);
+}
+
+function showToast(msg) {
+  let el = document.getElementById('plan-toast');
+  if (!el) {
+    el = document.createElement('div');
+    el.id = 'plan-toast';
+    el.className = 'plan-toast';
+    document.body.appendChild(el);
+  }
+  el.textContent = msg;
+  el.classList.add('show');
+  clearTimeout(el._t);
+  el._t = setTimeout(() => el.classList.remove('show'), 2800);
 }
 
 function onPantryToggle(productId) {
@@ -170,7 +366,20 @@ function onPantryToggle(productId) {
 }
 
 function bindResultsActions() {
-  document.getElementById('btn-shuffle')?.addEventListener('click', shuffleMenu, { once: false });
+  const shuffleBtn = document.getElementById('btn-shuffle');
+  if (shuffleBtn) {
+    shuffleBtn.onclick = shuffleMenu;
+  }
+  const regenBtn = document.getElementById('btn-regen-unlocked');
+  if (regenBtn) {
+    regenBtn.onclick = () => {
+      applyPlanEdit({ action: 'regenerateUnlocked' });
+    };
+  }
+  document.getElementById('btn-lock-day')?.addEventListener('click', () => {
+    const di = DAYS.indexOf(document.querySelector('.day-chip.on')?.dataset.day || 'Maandag');
+    applyPlanEdit({ action: 'lockDay', dayIndex: di });
+  });
   document.getElementById('btn-copy')?.addEventListener('click', async () => {
     await copyShoppingList(currentPlan, settings);
     const btn = document.getElementById('btn-copy');
@@ -181,13 +390,35 @@ function bindResultsActions() {
   });
 }
 
+function syncPlanShopping(plan, recipes, products, settings) {
+  const defaultScale = getScale(settings);
+  const mealTypes = settings.meals?.length ? settings.meals : ['avondmaal'];
+  const groceryMeals =
+    mealTypes.length === 1 && mealTypes[0] === 'avondmaal'
+      ? (plan.meals || []).filter((m) => m.type === 'Avondmaal')
+      : plan.meals || [];
+
+  if (!groceryMeals.length) {
+    return false;
+  }
+
+  plan.shoppingList = aggregateShopping(groceryMeals, products, defaultScale);
+  plan.shopTotal = shoppingTotal(plan.shoppingList, plan.pantryChecked || []);
+  return true;
+}
+
 function tryRestorePlan() {
   const state = loadState();
   if (!state.currentPlan?.planData) return;
   if (state.currentPlan.weekOf !== getWeekOf()) return;
   currentPlan = state.currentPlan.planData;
   currentPlan.pantryChecked = state.currentPlan.pantryChecked || [];
+  currentPlan.lockedSlots = state.currentPlan.lockedSlots || [];
+  currentPlan.portionOverrides = state.currentPlan.portionOverrides || {};
+  currentPlan.deletedSlots = state.currentPlan.deletedSlots || [];
   settings = state.settings;
+  syncPlanShopping(currentPlan, catalog.recipes, catalog.products, settings);
+  updateCurrentPlanData(currentPlan);
   renderResults(currentPlan, settings);
   bindResultsActions();
 }
@@ -212,7 +443,6 @@ function bindGlobalEvents() {
 
   document.getElementById('btn-generate')?.addEventListener('click', generate);
   document.getElementById('btn-share-icon')?.addEventListener('click', openShareModal);
-  document.getElementById('btn-fab-share')?.addEventListener('click', openShareModal);
   document.getElementById('btn-do-share')?.addEventListener('click', async () => {
     closeShareModal();
     await sharePlan(currentPlan, settings);
@@ -229,15 +459,21 @@ async function init() {
   restoreFormFromSettings();
   settings = loadState().settings;
 
+  if (import.meta.env.DEV) {
+    window.__mealPlannerGenerationLog = loadGenerationLog;
+  }
+
   bindWizardControls({
     adj,
     togglePill,
     setFuel,
+    setOptimize,
     updateBudgetTip: () => updateBudgetTip(readSettingsFromForm()),
     updateCarbuLink: () => updateCarbuLink(readSettingsFromForm()),
   });
 
   setPantryToggleHandler(onPantryToggle);
+  setPlanEditHandler(applyPlanEdit);
   bindGlobalEvents();
   tryRestorePlan();
 

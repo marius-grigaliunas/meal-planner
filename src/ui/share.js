@@ -1,3 +1,27 @@
+function formatPortions(meal) {
+  if (!meal.portionOverride) return '';
+  const n = Math.round(meal.portions * 10) / 10;
+  const label = Number.isInteger(n) ? n : n.toFixed(1);
+  return ` (${label} porties)`;
+}
+
+function formatMenuText(plan) {
+  let txt = '🍽️ WEEKMENU\n\n';
+  const byDay = {};
+  for (const meal of plan.meals || []) {
+    if (!byDay[meal.day]) byDay[meal.day] = [];
+    byDay[meal.day].push(meal);
+  }
+  for (const [day, meals] of Object.entries(byDay)) {
+    txt += `${day}:\n`;
+    for (const m of meals) {
+      txt += `  ${m.type}: ${m.removed ? 'Geen maaltijd' : m.name}${m.removed ? '' : formatPortions(m)}\n`;
+    }
+    txt += '\n';
+  }
+  return txt;
+}
+
 export function formatShoppingListText(plan, settings) {
   let txt = '🛒 BOODSCHAPPENLIJST — SmakelijkPlan\n\n';
   const checked = new Set(plan.pantryChecked || []);
@@ -22,6 +46,7 @@ export async function sharePlan(plan, settings) {
     `🍽️ Ons weekmenu — SmakelijkPlan\n` +
     `Budget: €${settings.budget} · Gezin: ${plan.totalPersons} personen\n` +
     `Boodschappen (geschat): €${plan.shopTotal.toFixed(2)}\n\n` +
+    formatMenuText(plan) +
     formatShoppingListText(plan, settings);
 
   if (navigator.share) {

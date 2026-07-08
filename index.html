@@ -151,11 +151,17 @@
   <div class="scroll">
     <div class="wiz-body">
       <div class="wiz-q">Weekbudget</div>
-      <div class="wiz-hint">We zoeken de goedkoopste combinatie voor jou.</div>
+      <div class="wiz-hint" id="budget-hint">We kiezen eenvoudige, goedkope maaltijden binnen je budget incl. rit.</div>
       <div class="budget-box">
         <div class="budget-pre">€</div>
         <input class="budget-inp" type="number" inputmode="numeric" id="inp-budget" value="100">
-        <div class="budget-suf">/ week</div>
+        <div class="budget-suf">/ week incl. rit</div>
+      </div>
+      <div class="field-label">Optimaliseer voor</div>
+      <div class="pills">
+        <button type="button" class="pill on" data-g="optimize" data-v="price">💰 Goedkoopst</button>
+        <button type="button" class="pill" data-g="optimize" data-v="speed">⚡ Snelst</button>
+        <button type="button" class="pill" data-g="optimize" data-v="taste">😋 Lekkerst</button>
       </div>
       <div class="info-box">ℹ️ <span id="budget-tip">Tip: voor 2 personen is €56–€96/week realistisch.</span></div>
     </div>
@@ -216,10 +222,15 @@
 
 <div id="p-results" class="page right">
   <div class="res-top">
-    <div class="res-title">📅 Jouw weekmenu</div>
-    <div class="res-icons">
-      <button type="button" class="icon-btn" id="btn-share-icon">⬆️</button>
-      <button type="button" class="icon-btn" data-nav="p-s1">✏️</button>
+    <div class="res-top-row">
+      <div class="res-title">📅 Jouw weekmenu</div>
+      <div class="res-toolbar">
+        <div class="res-actions" id="res-actions"></div>
+        <div class="res-icons">
+          <button type="button" class="icon-btn" id="btn-share-icon">⬆️</button>
+          <button type="button" class="icon-btn" data-nav="p-s1">✏️</button>
+        </div>
+      </div>
     </div>
   </div>
   <div class="scroll" id="res-scroll">
@@ -227,11 +238,6 @@
   </div>
 </div>
 
-</div>
-
-<div class="fab" id="fab">
-  <button type="button" class="fab-share" id="btn-fab-share">⬆️</button>
-  <button type="button" class="fab-new" data-nav="p-s1">✏️ Nieuw menu</button>
 </div>
 
 <div class="overlay" id="modal-recipe">

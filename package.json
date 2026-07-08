@@ -7,7 +7,11 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "migrate-data": "node scripts/migrate-data.mjs"
+    "migrate-data": "node scripts/migrate-data.mjs",
+    "expand-recipes": "node scripts/expand-recipes.mjs",
+    "update-prices": "node scripts/update-prices-2026-07.mjs",
+    "infer-tags": "node scripts/infer-recipe-tags.mjs",
+    "test-generation": "node scripts/test-generation.mjs"
   },
   "devDependencies": {
     "vite": "^6.2.0"

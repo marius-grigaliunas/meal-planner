@@ -84,15 +84,16 @@ function defaultPack(name, unit) {
     return { packAmount: 1, packUnit: 'st', packLabel: '1 stuk' };
   }
   if (unit === 'ml') {
-    if (/bouillon|soep|jus/.test(n)) return { packAmount: 1000, packUnit: 'ml', packLabel: '1 L' };
+    if (/bouillon|soep|jus|melk/.test(n)) return { packAmount: 1000, packUnit: 'ml', packLabel: '1 L' };
     return { packAmount: 250, packUnit: 'ml', packLabel: '1 fles (250ml)' };
   }
   // grams
+  if (/kipfilet/.test(n)) return { packAmount: 1000, packUnit: 'g', packLabel: '1 pak (1000g)' };
   if (/gehakt|kip|vlees|vis|zalm|biefstuk|spek|worst|hamburger/.test(n))
     return { packAmount: 500, packUnit: 'g', packLabel: '1 pak (500g)' };
   if (/pasta|spaghetti|penne|rijst|noedel|noodle|linguine/.test(n))
     return { packAmount: 500, packUnit: 'g', packLabel: '1 pak (500g)' };
-  if (/kaas|boter|room|melk|yoghurt|ricotta|feta/.test(n))
+  if (/kaas|boter|room|yoghurt|ricotta|feta/.test(n))
     return { packAmount: 250, packUnit: 'g', packLabel: '1 pak (250g)' };
   if (/aardappel/.test(n)) return { packAmount: 1000, packUnit: 'g', packLabel: '1 zak (1kg)' };
   if (/saus|pesto|pindakaas|hummus/.test(n)) return { packAmount: 400, packUnit: 'g', packLabel: '1 pot (400g)' };
@@ -314,6 +315,14 @@ for (const r of extra) {
 }
 
 recipes.push(...extra);
+
+// Store-realistic pack sizes / prices (override prototype defaults).
+const productCorrections = {
+  kipfilet: { packAmount: 1000, packUnit: 'g', packLabel: '1 pak (1000g)', price: 9.69 },
+};
+for (const [id, patch] of Object.entries(productCorrections)) {
+  if (products[id]) Object.assign(products[id], patch);
+}
 
 const stores = [
   { id: 'colruyt', name: 'Colruyt', color: '#E31E24', markup: 1.05, collectGo: true },

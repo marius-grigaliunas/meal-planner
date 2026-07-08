@@ -48,7 +48,10 @@
       "Kook spaghetti al dente. Giet af.",
       "Serveer saus over pasta met geraspte kaas."
     ],
-    "tip": "Snufje suiker neutraliseert de zuurheid van de tomaat."
+    "tip": "Snufje suiker neutraliseert de zuurheid van de tomaat.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r002",
@@ -57,7 +60,8 @@
     "kcal": 550,
     "tags": [
       "vlees",
-      "comfort"
+      "comfort",
+      "gezond"
     ],
     "kid": true,
     "ingredients": [
@@ -94,7 +98,10 @@
       "Kook aardappelen 20 min in gezouten water.",
       "Serveer gehaktballen met saus en aardappelen."
     ],
-    "tip": "Maak dubbele portie en vries de helft in."
+    "tip": "Maak dubbele portie en vries de helft in.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r003",
@@ -104,7 +111,8 @@
     "tags": [
       "vlees",
       "snel",
-      "aziatisch"
+      "aziatisch",
+      "gezond"
     ],
     "kid": true,
     "ingredients": [
@@ -146,7 +154,11 @@
       "Blus met sojasaus.",
       "Serveer op rijst met sesamolie."
     ],
-    "tip": "Rijstazijn geeft extra umami-smaak."
+    "tip": "Rijstazijn geeft extra umami-smaak.",
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ]
   },
   {
     "id": "r004",
@@ -156,7 +168,8 @@
     "tags": [
       "vlees",
       "snel",
-      "comfort"
+      "comfort",
+      "varken"
     ],
     "kid": true,
     "ingredients": [
@@ -193,7 +206,10 @@
       "Beleg met sla, tomaat en hamburger.",
       "Serveer direct."
     ],
-    "tip": "Druppel Worcestersaus door het gehakt geeft meer smaak."
+    "tip": "Druppel Worcestersaus door het gehakt geeft meer smaak.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r005",
@@ -239,7 +255,10 @@
       "Meng pindakaas, kokosmelk en sojasaus. Verwarm kort.",
       "Serveer saté op rijst met pindasaus."
     ],
-    "tip": "Gehakte pinda's erover = extra crunch."
+    "tip": "Gehakte pinda's erover = extra crunch.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r006",
@@ -248,7 +267,8 @@
     "kcal": 570,
     "tags": [
       "vlees",
-      "snel"
+      "snel",
+      "gezond"
     ],
     "kid": true,
     "ingredients": [
@@ -290,7 +310,10 @@
       "Beleg met kip, mais, kaas en zure room.",
       "Oprollen en serveren."
     ],
-    "tip": "Avocado maakt het romiger."
+    "tip": "Avocado maakt het romiger.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r007",
@@ -299,7 +322,10 @@
     "kcal": 590,
     "tags": [
       "vlees",
-      "comfort"
+      "comfort",
+      "goedkoop",
+      "gezond",
+      "varken"
     ],
     "kid": true,
     "ingredients": [
@@ -336,7 +362,10 @@
       "Roer boerenkool erdoor.",
       "Serveer met gesneden rookworst."
     ],
-    "tip": "Mee gekookte ui geeft extra smaak."
+    "tip": "Mee gekookte ui geeft extra smaak.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r008",
@@ -382,7 +411,10 @@
       "Kook aardappelen apart.",
       "Serveer hachee met aardappelen."
     ],
-    "tip": "Dag tevoren maken = nog lekkerder."
+    "tip": "Dag tevoren maken = nog lekkerder.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r009",
@@ -433,7 +465,10 @@
       "Stamp puree met boter en warme melk.",
       "Serveer zalm op puree met verse dille."
     ],
-    "tip": "Citroenschil door de puree = frisse toets."
+    "tip": "Citroenschil door de puree = frisse toets.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r010",
@@ -479,17 +514,21 @@
       "Serveer met friet en citroenwiggen.",
       "Bestrooi met peterselie."
     ],
-    "tip": "Kappertjes in de boter = bistro-smaak."
+    "tip": "Kappertjes in de boter = bistro-smaak.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r011",
     "name": "Groentesoep met brood",
     "time": 25,
-    "kcal": 290,
+    "kcal": 380,
     "tags": [
       "vegetarisch",
       "gezond",
-      "snel"
+      "snel",
+      "goedkoop"
     ],
     "kid": true,
     "ingredients": [
@@ -526,7 +565,12 @@
       "Mix gedeeltelijk met staafmixer.",
       "Serveer met brood en peterselie."
     ],
-    "tip": "Seizoensgroenten = goedkoopst en lekkerst."
+    "tip": "Seizoensgroenten = goedkoopst en lekkerst.",
+    "mealTypes": [
+      "ontbijt",
+      "lunch",
+      "avondmaal"
+    ]
   },
   {
     "id": "r012",
@@ -535,7 +579,9 @@
     "kcal": 680,
     "tags": [
       "pasta",
-      "snel"
+      "snel",
+      "vlees",
+      "varken"
     ],
     "kid": true,
     "ingredients": [
@@ -572,7 +618,10 @@
       "Haal pan van vuur. Voeg pasta bij spek.",
       "Voeg eimengsel toe met kookwater. Snel roeren."
     ],
-    "tip": "Nooit op het vuur: anders roerei!"
+    "tip": "Nooit op het vuur: anders roerei!",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r013",
@@ -581,7 +630,8 @@
     "kcal": 530,
     "tags": [
       "vegetarisch",
-      "comfort"
+      "comfort",
+      "gezond"
     ],
     "kid": true,
     "ingredients": [
@@ -618,7 +668,10 @@
       "Bestrooi met kaas.",
       "Bak 20-25 min goudbruin."
     ],
-    "tip": "Laagje béchamel eronder = romiger."
+    "tip": "Laagje béchamel eronder = romiger.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r014",
@@ -670,7 +723,11 @@
       "Giet kokosmelk erbij. Sudder 10 min.",
       "Voeg spinazie toe. Serveer op rijst met limoen."
     ],
-    "tip": "Schijfje limoen bij serveren = extra fris."
+    "tip": "Schijfje limoen bij serveren = extra fris.",
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ]
   },
   {
     "id": "r015",
@@ -679,7 +736,8 @@
     "kcal": 410,
     "tags": [
       "vegetarisch",
-      "comfort"
+      "comfort",
+      "gezond"
     ],
     "kid": true,
     "ingredients": [
@@ -716,7 +774,10 @@
       "Bak 20-25 min goudbruin.",
       "Serveer met brood."
     ],
-    "tip": "Mosterd in béchamel = pittigere smaak."
+    "tip": "Mosterd in béchamel = pittigere smaak.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r016",
@@ -763,7 +824,12 @@
       "Besprenkel met olijfolie en oregano.",
       "Warm pitabrood op. Serveer erbij."
     ],
-    "tip": "Geroosterd pitabrood = extra knapperig."
+    "tip": "Geroosterd pitabrood = extra knapperig.",
+    "mealTypes": [
+      "ontbijt",
+      "lunch",
+      "avondmaal"
+    ]
   },
   {
     "id": "r017",
@@ -772,7 +838,8 @@
     "kcal": 490,
     "tags": [
       "gevarieerd",
-      "gezond"
+      "gezond",
+      "vlees"
     ],
     "kid": true,
     "ingredients": [
@@ -809,7 +876,10 @@
       "Bestrooi met kaas.",
       "Bak 30-35 min."
     ],
-    "tip": "Meerdere kleuren = feestelijker bord."
+    "tip": "Meerdere kleuren = feestelijker bord.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r018",
@@ -855,7 +925,10 @@
       "Roer Parmezaan erdoor.",
       "Meng tortellini. Garneer met basilicum."
     ],
-    "tip": "Handje spinazie = extra groenten."
+    "tip": "Handje spinazie = extra groenten.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r019",
@@ -864,7 +937,8 @@
     "kcal": 410,
     "tags": [
       "snel",
-      "gezond"
+      "gezond",
+      "vlees"
     ],
     "kid": true,
     "ingredients": [
@@ -901,7 +975,11 @@
       "Voeg noedels toe. Kook 5 min.",
       "Doe kip terug. Breng op smaak."
     ],
-    "tip": "Citroensap geeft frisse toets."
+    "tip": "Citroensap geeft frisse toets.",
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ]
   },
   {
     "id": "r020",
@@ -910,7 +988,9 @@
     "kcal": 550,
     "tags": [
       "aziatisch",
-      "snel"
+      "snel",
+      "goedkoop",
+      "vlees"
     ],
     "kid": true,
     "ingredients": [
@@ -947,7 +1027,10 @@
       "Bak al roerend 3 min op hoog vuur.",
       "Breng op smaak met sojasaus."
     ],
-    "tip": "Koude rijst van dag ervoor = beste nasi."
+    "tip": "Koude rijst van dag ervoor = beste nasi.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r021",
@@ -956,7 +1039,9 @@
     "kcal": 590,
     "tags": [
       "snel",
-      "pasta"
+      "pasta",
+      "gezond",
+      "vlees"
     ],
     "kid": true,
     "ingredients": [
@@ -993,7 +1078,10 @@
       "Meng pasta met pesto en kookwater.",
       "Voeg kip en tomaten toe."
     ],
-    "tip": "Verse pesto smaakt beter."
+    "tip": "Verse pesto smaakt beter.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r022",
@@ -1002,7 +1090,9 @@
     "kcal": 450,
     "tags": [
       "comfort",
-      "gevarieerd"
+      "gevarieerd",
+      "vlees",
+      "varken"
     ],
     "kid": true,
     "ingredients": [
@@ -1039,13 +1129,17 @@
       "Bestrooi met kaas.",
       "Bak 20 min goudbruin."
     ],
-    "tip": "Citroensap voorkomt bruinkleuring."
+    "tip": "Citroensap voorkomt bruinkleuring.",
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ]
   },
   {
     "id": "r023",
     "name": "Pompoensoep",
     "time": 30,
-    "kcal": 280,
+    "kcal": 380,
     "tags": [
       "vegetarisch",
       "gezond",
@@ -1086,7 +1180,11 @@
       "Mix glad. Roer room erdoor.",
       "Serveer met pompoenpitten."
     ],
-    "tip": "Pompoenpitten als garnering = mooie crunch."
+    "tip": "Pompoenpitten als garnering = mooie crunch.",
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ]
   },
   {
     "id": "r024",
@@ -1095,7 +1193,8 @@
     "kcal": 510,
     "tags": [
       "gezond",
-      "gevarieerd"
+      "gevarieerd",
+      "vlees"
     ],
     "kid": true,
     "ingredients": [
@@ -1132,7 +1231,11 @@
       "Kruid met sojasaus.",
       "Serveer op rijst."
     ],
-    "tip": "Oestersaus geeft meer diepte."
+    "tip": "Oestersaus geeft meer diepte.",
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ]
   },
   {
     "id": "r025",
@@ -1142,7 +1245,8 @@
     "tags": [
       "gezond",
       "comfort",
-      "vegetarisch"
+      "vegetarisch",
+      "goedkoop"
     ],
     "kid": true,
     "ingredients": [
@@ -1179,7 +1283,11 @@
       "Kook 20-25 min.",
       "Pureer gedeeltelijk. Breng op smaak."
     ],
-    "tip": "Citroensap maakt de soep frisser."
+    "tip": "Citroensap maakt de soep frisser.",
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ]
   },
   {
     "id": "r026",
@@ -1189,7 +1297,8 @@
     "tags": [
       "vegetarisch",
       "pasta",
-      "snel"
+      "snel",
+      "gezond"
     ],
     "kid": true,
     "ingredients": [
@@ -1226,7 +1335,11 @@
       "Combineer alles met pasta en kookwater.",
       "Serveer direct."
     ],
-    "tip": "Citroenschil door ricotta = frisse toets."
+    "tip": "Citroenschil door ricotta = frisse toets.",
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ]
   },
   {
     "id": "r027",
@@ -1235,7 +1348,8 @@
     "kcal": 520,
     "tags": [
       "aziatisch",
-      "snel"
+      "snel",
+      "vis"
     ],
     "kid": true,
     "ingredients": [
@@ -1272,7 +1386,11 @@
       "Scramble eieren.",
       "Voeg noodles toe, 3 min. Kruid met ketjap."
     ],
-    "tip": "Rijstazijn geeft extra balans."
+    "tip": "Rijstazijn geeft extra balans.",
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ]
   },
   {
     "id": "r028",
@@ -1281,7 +1399,9 @@
     "kcal": 520,
     "tags": [
       "comfort",
-      "gevarieerd"
+      "gevarieerd",
+      "vlees",
+      "varken"
     ],
     "kid": true,
     "ingredients": [
@@ -1318,7 +1438,10 @@
       "Giet over spek. Bestrooi met kaas.",
       "Bak 30-35 min goudbruin."
     ],
-    "tip": "10 min laten rusten voor het snijden."
+    "tip": "10 min laten rusten voor het snijden.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r029",
@@ -1328,7 +1451,8 @@
     "tags": [
       "vlees",
       "aziatisch",
-      "comfort"
+      "comfort",
+      "gezond"
     ],
     "kid": false,
     "ingredients": [
@@ -1370,7 +1494,10 @@
       "Sudder 15 min. Roer room erdoor.",
       "Serveer op rijst."
     ],
-    "tip": "Hoe langer marineren = hoe intenser."
+    "tip": "Hoe langer marineren = hoe intenser.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r030",
@@ -1416,7 +1543,10 @@
       "Bak 45-50 min.",
       "Serveer als hoofd- of bijgerecht."
     ],
-    "tip": "Mandoline voor gelijkmatig dunne plakjes."
+    "tip": "Mandoline voor gelijkmatig dunne plakjes.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r031",
@@ -1462,7 +1592,11 @@
       "Maak salade met olie en azijn.",
       "Serveer alles samen."
     ],
-    "tip": "Kroketten niet bewegen = ze barsten niet."
+    "tip": "Kroketten niet bewegen = ze barsten niet.",
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ]
   },
   {
     "id": "r032",
@@ -1472,13 +1606,15 @@
     "tags": [
       "vlees",
       "snel",
-      "comfort"
+      "comfort",
+      "gezond",
+      "varken"
     ],
     "kid": true,
     "ingredients": [
       {
         "productId": "boterhammen_dik",
-        "amount": 8,
+        "amount": 4,
         "unit": "st"
       },
       {
@@ -1509,17 +1645,23 @@
       "Bak 5 min per kant in boter.",
       "Warm soep. Serveer samen."
     ],
-    "tip": "Parmezaan bovenop = extra krokant."
+    "tip": "Parmezaan bovenop = extra krokant.",
+    "mealTypes": [
+      "ontbijt",
+      "lunch",
+      "avondmaal"
+    ]
   },
   {
     "id": "r033",
     "name": "Shakshuka",
     "time": 25,
-    "kcal": 350,
+    "kcal": 380,
     "tags": [
       "vegetarisch",
       "snel",
-      "gezond"
+      "gezond",
+      "goedkoop"
     ],
     "kid": false,
     "ingredients": [
@@ -1556,7 +1698,12 @@
       "Breek ei in elk kuiltje. Dek af.",
       "Pocheer 5-7 min. Serveer met brood."
     ],
-    "tip": "Feta erover = extra romigheid."
+    "tip": "Feta erover = extra romigheid.",
+    "mealTypes": [
+      "ontbijt",
+      "lunch",
+      "avondmaal"
+    ]
   },
   {
     "id": "r034",
@@ -1565,13 +1712,17 @@
     "kcal": 430,
     "tags": [
       "snel",
-      "comfort"
+      "comfort",
+      "goedkoop",
+      "gezond",
+      "vlees",
+      "varken"
     ],
     "kid": true,
     "ingredients": [
       {
         "productId": "boterhammen_dik",
-        "amount": 8,
+        "amount": 4,
         "unit": "st"
       },
       {
@@ -1581,7 +1732,7 @@
       },
       {
         "productId": "kaas_plakken",
-        "amount": 8,
+        "amount": 4,
         "unit": "st"
       },
       {
@@ -1602,7 +1753,11 @@
       "Warm tomatensoep.",
       "Serveer samen."
     ],
-    "tip": "Mosterd aan binnenkant = meer smaak."
+    "tip": "Mosterd aan binnenkant = meer smaak.",
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ]
   },
   {
     "id": "r035",
@@ -1612,7 +1767,8 @@
     "tags": [
       "vlees",
       "pasta",
-      "snel"
+      "snel",
+      "varken"
     ],
     "kid": false,
     "ingredients": [
@@ -1649,7 +1805,10 @@
       "Meng met pasta en kookwater.",
       "Bestrooi met Parmezaan."
     ],
-    "tip": "Vet van chorizo afdruipen voor minder vet."
+    "tip": "Vet van chorizo afdruipen voor minder vet.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r036",
@@ -1695,7 +1854,12 @@
       "Laat stollen. Vul met champignons en kaas.",
       "Vouw dubbel. Serveer met bieslook."
     ],
-    "tip": "Scheutje melk = luchtiger omelet."
+    "tip": "Scheutje melk = luchtiger omelet.",
+    "mealTypes": [
+      "ontbijt",
+      "lunch",
+      "avondmaal"
+    ]
   },
   {
     "id": "r037",
@@ -1704,7 +1868,8 @@
     "kcal": 480,
     "tags": [
       "snel",
-      "gezond"
+      "gezond",
+      "vlees"
     ],
     "kid": true,
     "ingredients": [
@@ -1746,7 +1911,11 @@
       "Rol stevig op.",
       "Snij diagonaal door."
     ],
-    "tip": "Sriracha voor een pittige kick."
+    "tip": "Sriracha voor een pittige kick.",
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ]
   },
   {
     "id": "r038",
@@ -1792,7 +1961,10 @@
       "Voeg boter, knoflook en rozemarijn toe.",
       "Laat 5 min rusten voor het aansnijden."
     ],
-    "tip": "Vlees laten rusten = malser resultaat."
+    "tip": "Vlees laten rusten = malser resultaat.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r039",
@@ -1844,17 +2016,21 @@
       "Meng met pasta.",
       "Voeg peterselie en citroensap toe."
     ],
-    "tip": "Citroenschil = intense citroensmaak."
+    "tip": "Citroenschil = intense citroensmaak.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r040",
     "name": "Tomatensoep croutons",
     "time": 25,
-    "kcal": 310,
+    "kcal": 380,
     "tags": [
       "vegetarisch",
       "snel",
-      "gezond"
+      "gezond",
+      "goedkoop"
     ],
     "kid": true,
     "ingredients": [
@@ -1896,7 +2072,12 @@
       "Bak broodblokjes krokant in olijfolie.",
       "Serveer met croutons en basilicum."
     ],
-    "tip": "Room maakt de soep romiger."
+    "tip": "Room maakt de soep romiger.",
+    "mealTypes": [
+      "ontbijt",
+      "lunch",
+      "avondmaal"
+    ]
   },
   {
     "id": "r041",
@@ -1905,7 +2086,8 @@
     "kcal": 520,
     "tags": [
       "vlees",
-      "comfort"
+      "comfort",
+      "varken"
     ],
     "kid": true,
     "ingredients": [
@@ -1942,13 +2124,17 @@
       "Roer boter en melk erdoor.",
       "Verdeel, leg spek erbovenop."
     ],
-    "tip": "Lekker met bijna elke groente."
+    "tip": "Lekker met bijna elke groente.",
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ]
   },
   {
     "id": "r042",
     "name": "Vissoep",
     "time": 35,
-    "kcal": 350,
+    "kcal": 380,
     "tags": [
       "vis",
       "gezond",
@@ -1989,16 +2175,23 @@
       "Voeg vis toe. Kook 5-8 min.",
       "Breng op smaak. Serveer met brood."
     ],
-    "tip": "Rouille (aioli) erbij = authentiek."
+    "tip": "Rouille (aioli) erbij = authentiek.",
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ]
   },
   {
     "id": "r043",
     "name": "Preisoep met spek",
     "time": 30,
-    "kcal": 320,
+    "kcal": 380,
     "tags": [
       "comfort",
-      "snel"
+      "snel",
+      "gezond",
+      "vlees",
+      "varken"
     ],
     "kid": true,
     "ingredients": [
@@ -2035,7 +2228,11 @@
       "Kook 20 min, mix glad.",
       "Roer room erdoor, garneer met spek."
     ],
-    "tip": "Crème fraîche kan ook."
+    "tip": "Crème fraîche kan ook.",
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ]
   },
   {
     "id": "r044",
@@ -2044,7 +2241,8 @@
     "kcal": 540,
     "tags": [
       "vlees",
-      "aziatisch"
+      "aziatisch",
+      "gezond"
     ],
     "kid": true,
     "ingredients": [
@@ -2081,7 +2279,10 @@
       "Giet kokosmelk erbij, sudder 15 min.",
       "Serveer op rijst."
     ],
-    "tip": "Mango chutney erbij is lekker."
+    "tip": "Mango chutney erbij is lekker.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r045",
@@ -2090,7 +2291,9 @@
     "kcal": 480,
     "tags": [
       "comfort",
-      "vlees"
+      "vlees",
+      "goedkoop",
+      "varken"
     ],
     "kid": true,
     "ingredients": [
@@ -2127,7 +2330,10 @@
       "Pureer deels, voeg worst toe.",
       "Serveer met roggebrood."
     ],
-    "tip": "Klassieker in de winter."
+    "tip": "Klassieker in de winter.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r046",
@@ -2173,7 +2379,10 @@
       "Giet room erover, bestrooi met kaas.",
       "Bak 35 min op 200°C."
     ],
-    "tip": "Ook lekker met paprika ertussen."
+    "tip": "Ook lekker met paprika ertussen.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r047",
@@ -2183,7 +2392,8 @@
     "tags": [
       "vis",
       "pasta",
-      "snel"
+      "snel",
+      "gezond"
     ],
     "kid": true,
     "ingredients": [
@@ -2220,7 +2430,11 @@
       "Meng met pasta.",
       "Serveer direct."
     ],
-    "tip": "Citroensap maakt het frisser."
+    "tip": "Citroensap maakt het frisser.",
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ]
   },
   {
     "id": "r048",
@@ -2267,7 +2481,12 @@
       "Meng alles met sojasaus.",
       "Afwerken met sesamolie."
     ],
-    "tip": "Gember en knoflook erbij."
+    "tip": "Gember en knoflook erbij.",
+    "mealTypes": [
+      "ontbijt",
+      "lunch",
+      "avondmaal"
+    ]
   },
   {
     "id": "r049",
@@ -2313,7 +2532,10 @@
       "Warm tomatensaus.",
       "Serveer samen."
     ],
-    "tip": "Mosterd door het gehakt."
+    "tip": "Mosterd door het gehakt.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r050",
@@ -2322,7 +2544,8 @@
     "kcal": 550,
     "tags": [
       "vlees",
-      "snel"
+      "snel",
+      "gezond"
     ],
     "kid": true,
     "ingredients": [
@@ -2359,7 +2582,10 @@
       "Serveer alles apart.",
       "Ieder vult zelf."
     ],
-    "tip": "Guacamole maakt het feestelijker."
+    "tip": "Guacamole maakt het feestelijker.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r051",
@@ -2406,7 +2632,12 @@
       "Besprenkel met olijfolie.",
       "Kruimel feta erover."
     ],
-    "tip": "Ook lekker warm."
+    "tip": "Ook lekker warm.",
+    "mealTypes": [
+      "ontbijt",
+      "lunch",
+      "avondmaal"
+    ]
   },
   {
     "id": "r052",
@@ -2452,7 +2683,11 @@
       "Meng erdoor.",
       "Roer Parmezaan erin."
     ],
-    "tip": "Blijf roeren voor romige textuur."
+    "tip": "Blijf roeren voor romige textuur.",
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ]
   },
   {
     "id": "r053",
@@ -2498,7 +2733,10 @@
       "Bak 25 min.",
       "Garneer met dille en citroen."
     ],
-    "tip": "Asperges ertussen is luxe."
+    "tip": "Asperges ertussen is luxe.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r054",
@@ -2507,7 +2745,8 @@
     "kcal": 580,
     "tags": [
       "vlees",
-      "comfort"
+      "comfort",
+      "gezond"
     ],
     "kid": false,
     "ingredients": [
@@ -2544,7 +2783,10 @@
       "Kook rijst.",
       "Serveer samen."
     ],
-    "tip": "Cheddar erover smelt lekker."
+    "tip": "Cheddar erover smelt lekker.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r055",
@@ -2554,7 +2796,9 @@
     "tags": [
       "vlees",
       "comfort",
-      "kindvriendelijk"
+      "kindvriendelijk",
+      "gezond",
+      "varken"
     ],
     "kid": true,
     "ingredients": [
@@ -2591,7 +2835,10 @@
       "Stamp grof.",
       "Meng spek erdoor."
     ],
-    "tip": "Traditionele Hollandse stamppot."
+    "tip": "Traditionele Hollandse stamppot.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r056",
@@ -2600,7 +2847,8 @@
     "kcal": 560,
     "tags": [
       "aziatisch",
-      "snel"
+      "snel",
+      "vlees"
     ],
     "kid": true,
     "ingredients": [
@@ -2637,13 +2885,16 @@
       "Kruid met ketjap.",
       "Serveer met pinda's."
     ],
-    "tip": "Limoensap erover."
+    "tip": "Limoensap erover.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r057",
     "name": "Oven ratatouille",
     "time": 50,
-    "kcal": 320,
+    "kcal": 380,
     "tags": [
       "vegetarisch",
       "gezond"
@@ -2683,7 +2934,10 @@
       "Dek af, bak 40 min.",
       "Serveer met brood."
     ],
-    "tip": "Provençaalse klassieker."
+    "tip": "Provençaalse klassieker.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r058",
@@ -2729,7 +2983,10 @@
       "Bak 35 min.",
       "Laat 5 min rusten."
     ],
-    "tip": "Tijm erbij is lekker."
+    "tip": "Tijm erbij is lekker.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r059",
@@ -2775,7 +3032,11 @@
       "Beleg met sla en tomaat.",
       "Serveer met mayo."
     ],
-    "tip": "Citroenmayo is extra lekker."
+    "tip": "Citroenmayo is extra lekker.",
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ]
   },
   {
     "id": "r060",
@@ -2785,7 +3046,8 @@
     "tags": [
       "vegetarisch",
       "pasta",
-      "snel"
+      "snel",
+      "gezond"
     ],
     "kid": false,
     "ingredients": [
@@ -2822,7 +3084,11 @@
       "Meng met pasta.",
       "Bestrooi met kaas."
     ],
-    "tip": "Pittig — pas chili aan."
+    "tip": "Pittig — pas chili aan.",
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ]
   },
   {
     "id": "r061",
@@ -2868,7 +3134,10 @@
       "Sudder 20 min zacht.",
       "Serveer op rijst."
     ],
-    "tip": "Mosterd erdoor is klassiek."
+    "tip": "Mosterd erdoor is klassiek.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r062",
@@ -2914,7 +3183,11 @@
       "Roerbak courgetti kort.",
       "Serveer met kaas."
     ],
-    "tip": "Lichter alternatief voor pasta."
+    "tip": "Lichter alternatief voor pasta.",
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ]
   },
   {
     "id": "r063",
@@ -2923,7 +3196,8 @@
     "kcal": 520,
     "tags": [
       "vlees",
-      "gevarieerd"
+      "gevarieerd",
+      "gezond"
     ],
     "kid": true,
     "ingredients": [
@@ -2960,7 +3234,10 @@
       "Bak 25 min op 200°C.",
       "Serveer warm."
     ],
-    "tip": "Paprika maakt het kleurrijk."
+    "tip": "Paprika maakt het kleurrijk.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r064",
@@ -2970,7 +3247,8 @@
     "tags": [
       "vegetarisch",
       "pasta",
-      "snel"
+      "snel",
+      "gezond"
     ],
     "kid": true,
     "ingredients": [
@@ -3007,7 +3285,11 @@
       "Meng gnocchi erdoor.",
       "Bestrooi met kaas."
     ],
-    "tip": "Klaar in 25 minuten."
+    "tip": "Klaar in 25 minuten.",
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ]
   },
   {
     "id": "r065",
@@ -3053,7 +3335,11 @@
       "Bak 20 min.",
       "Serveer met citroen."
     ],
-    "tip": "Mediterraans en licht."
+    "tip": "Mediterraans en licht.",
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ]
   },
   {
     "id": "r066",
@@ -3099,7 +3385,10 @@
       "Strooi extra kaas erover.",
       "Gratin 10 min."
     ],
-    "tip": "Kinderfavoriet gegarandeerd."
+    "tip": "Kinderfavoriet gegarandeerd.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r067",
@@ -3108,7 +3397,8 @@
     "kcal": 540,
     "tags": [
       "vis",
-      "gevarieerd"
+      "gevarieerd",
+      "gezond"
     ],
     "kid": true,
     "ingredients": [
@@ -3145,7 +3435,10 @@
       "Laat 25 min sudderen.",
       "Laat 5 min rusten."
     ],
-    "tip": "Saffraan is optioneel."
+    "tip": "Saffraan is optioneel.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r068",
@@ -3154,7 +3447,8 @@
     "kcal": 560,
     "tags": [
       "vlees",
-      "snel"
+      "snel",
+      "varken"
     ],
     "kid": true,
     "ingredients": [
@@ -3191,13 +3485,16 @@
       "Tzaziki-achtige yoghurt.",
       "Oprollen en serveren."
     ],
-    "tip": "Komkommer erdoor is lekker."
+    "tip": "Komkommer erdoor is lekker.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r069",
     "name": "Rode bieten salade",
     "time": 20,
-    "kcal": 350,
+    "kcal": 380,
     "tags": [
       "vegetarisch",
       "gezond"
@@ -3237,7 +3534,12 @@
       "Strooi feta en noten.",
       "Dressing van honing en azijn."
     ],
-    "tip": "Koud serveren."
+    "tip": "Koud serveren.",
+    "mealTypes": [
+      "ontbijt",
+      "lunch",
+      "avondmaal"
+    ]
   },
   {
     "id": "r070",
@@ -3246,7 +3548,8 @@
     "kcal": 580,
     "tags": [
       "vlees",
-      "snel"
+      "snel",
+      "varken"
     ],
     "kid": true,
     "ingredients": [
@@ -3283,13 +3586,16 @@
       "Serveer met citroen.",
       "Direct opdienen."
     ],
-    "tip": "Peterselie aardappelen erbij."
+    "tip": "Peterselie aardappelen erbij.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r071",
     "name": "Soep van asperges",
     "time": 30,
-    "kcal": 290,
+    "kcal": 380,
     "tags": [
       "vegetarisch",
       "gezond",
@@ -3330,7 +3636,11 @@
       "Voeg room toe.",
       "Garneer met punten."
     ],
-    "tip": "Seizoensklassieker in het voorjaar."
+    "tip": "Seizoensklassieker in het voorjaar.",
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ]
   },
   {
     "id": "r072",
@@ -3376,7 +3686,10 @@
       "Meng alles.",
       "Garneer met dille."
     ],
-    "tip": "Snel en elegant."
+    "tip": "Snel en elegant.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r073",
@@ -3422,7 +3735,11 @@
       "Schik in kommen.",
       "Strooi kaas erover."
     ],
-    "tip": "Avocado maakt het compleet."
+    "tip": "Avocado maakt het compleet.",
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ]
   },
   {
     "id": "r074",
@@ -3468,7 +3785,10 @@
       "Leg brood en kaas erop.",
       "Gratin onder grill."
     ],
-    "tip": "Franse klassieker."
+    "tip": "Franse klassieker.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r075",
@@ -3514,7 +3834,11 @@
       "Serveer met friet of salade.",
       "Klaar."
     ],
-    "tip": "Vegan optie zonder kaas."
+    "tip": "Vegan optie zonder kaas.",
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ]
   },
   {
     "id": "r076",
@@ -3523,7 +3847,8 @@
     "kcal": 460,
     "tags": [
       "comfort",
-      "vlees"
+      "vlees",
+      "varken"
     ],
     "kid": true,
     "ingredients": [
@@ -3560,7 +3885,10 @@
       "Bestrooi met kaas.",
       "Bak 20 min."
     ],
-    "tip": "Met puree erbij."
+    "tip": "Met puree erbij.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r077",
@@ -3569,7 +3897,8 @@
     "kcal": 520,
     "tags": [
       "vlees",
-      "comfort"
+      "comfort",
+      "varken"
     ],
     "kid": true,
     "ingredients": [
@@ -3606,7 +3935,10 @@
       "Kook aardappelen.",
       "Serveer samen."
     ],
-    "tip": "Oost-Europees comfort food."
+    "tip": "Oost-Europees comfort food.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r078",
@@ -3652,7 +3984,10 @@
       "Oven 200°C, 40 min.",
       "Laat rusten."
     ],
-    "tip": "Huid wordt lekker krokant."
+    "tip": "Huid wordt lekker krokant.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r079",
@@ -3699,7 +4034,10 @@
       "Oven 35 min.",
       "Rust 10 min."
     ],
-    "tip": "Dubbele portie invriezen."
+    "tip": "Dubbele portie invriezen.",
+    "mealTypes": [
+      "avondmaal"
+    ]
   },
   {
     "id": "r080",
@@ -3745,6 +4083,6849 @@
       "Dek af, kook 8 min.",
       "Serveer met friet."
     ],
-    "tip": "Belgische klassieker."
+    "tip": "Belgische klassieker.",
+    "mealTypes": [
+      "avondmaal"
+    ]
+  },
+  {
+    "id": "r081",
+    "name": "Havermoutpap met gekookte eieren",
+    "time": 10,
+    "kcal": 380,
+    "mealTypes": [
+      "ontbijt"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "goedkoop",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "havermout",
+        "amount": 160,
+        "unit": "g"
+      },
+      {
+        "productId": "melk",
+        "amount": 500,
+        "unit": "ml"
+      },
+      {
+        "productId": "eieren",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "boter",
+        "amount": 20,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kook eieren 8 min in water.",
+      "Kook havermout met melk 5 min.",
+      "Roer boter door de pap.",
+      "Pel eieren en serveer erbij."
+    ],
+    "tip": "Honing of kaneel maakt het zoeter."
+  },
+  {
+    "id": "r082",
+    "name": "Simpele kaasomelet",
+    "time": 8,
+    "kcal": 320,
+    "mealTypes": [
+      "ontbijt",
+      "lunch"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "eieren",
+        "amount": 6,
+        "unit": "st"
+      },
+      {
+        "productId": "geraspte_kaas",
+        "amount": 60,
+        "unit": "g"
+      },
+      {
+        "productId": "boter",
+        "amount": 20,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Klop eieren los met peper en zout.",
+      "Smelt boter in pan.",
+      "Giet eieren erin en bak op laag vuur.",
+      "Strooi kaas erover, vouw dicht."
+    ],
+    "tip": "Scheutje melk = luchtiger."
+  },
+  {
+    "id": "r083",
+    "name": "Yoghurt met banaan",
+    "time": 5,
+    "kcal": 280,
+    "mealTypes": [
+      "ontbijt"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "goedkoop",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "yoghurt",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "bananen",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "muesli",
+        "amount": 80,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Snijd banaan in plakjes.",
+      "Schep yoghurt in kommen.",
+      "Top met banaan en muesli."
+    ],
+    "tip": "Diepvries banaan = ijskoude variant."
+  },
+  {
+    "id": "r084",
+    "name": "Boterham met pindakaas",
+    "time": 5,
+    "kcal": 350,
+    "mealTypes": [
+      "ontbijt"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "goedkoop",
+      "kindvriendelijk"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "boterhammen_dik",
+        "amount": 6,
+        "unit": "st"
+      },
+      {
+        "productId": "pindakaas",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "bananen",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Besmeer boterhammen met pindakaas.",
+      "Snijd banaan in plakjes.",
+      "Leg banaan op de boterham."
+    ],
+    "tip": "Hagelslag of honing als extra."
+  },
+  {
+    "id": "r085",
+    "name": "Havermout met appel en kaneel",
+    "time": 12,
+    "kcal": 340,
+    "mealTypes": [
+      "ontbijt"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "goedkoop",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "havermout",
+        "amount": 160,
+        "unit": "g"
+      },
+      {
+        "productId": "melk",
+        "amount": 500,
+        "unit": "ml"
+      },
+      {
+        "productId": "appel",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "kaneel",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Schil appel en snijd in blokjes.",
+      "Kook havermout met melk 5 min.",
+      "Roer appel en kaneel erdoor.",
+      "Serveer warm."
+    ],
+    "tip": "Rozijnen erdoor = extra zoet."
+  },
+  {
+    "id": "r086",
+    "name": "Boterham met kaas en komkommer",
+    "time": 5,
+    "kcal": 350,
+    "mealTypes": [
+      "lunch"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "goedkoop",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "boterhammen_dik",
+        "amount": 6,
+        "unit": "st"
+      },
+      {
+        "productId": "kaas_plakken",
+        "amount": 6,
+        "unit": "st"
+      },
+      {
+        "productId": "komkommer",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Snijd komkommer in plakjes.",
+      "Beleg boterhammen met kaas.",
+      "Leg komkommer erop en serveer."
+    ],
+    "tip": "Mosterd geeft pit."
+  },
+  {
+    "id": "r087",
+    "name": "Rijst met gebakken ei",
+    "time": 15,
+    "kcal": 420,
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "rijst",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "eieren",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "sojasaus",
+        "amount": 30,
+        "unit": "ml"
+      },
+      {
+        "productId": "olijfolie",
+        "amount": 2,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook rijst volgens verpakking.",
+      "Bak eieren als spiegelei.",
+      "Meng rijst met sojasaus.",
+      "Serveer met ei erop."
+    ],
+    "tip": "Sesamzaad = extra crunch."
+  },
+  {
+    "id": "r088",
+    "name": "Brood met linzensoep",
+    "time": 20,
+    "kcal": 400,
+    "mealTypes": [
+      "lunch"
+    ],
+    "tags": [
+      "vegetarisch",
+      "goedkoop",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "rode_linzen",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "wortel",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "groentebouillon",
+        "amount": 1000,
+        "unit": "ml"
+      },
+      {
+        "productId": "brood",
+        "amount": 4,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Snijd wortel.",
+      "Kook linzen met bouillon en wortel 18 min.",
+      "Pureer gedeeltelijk.",
+      "Serveer met brood."
+    ],
+    "tip": "Citroensap maakt frisser."
+  },
+  {
+    "id": "r089",
+    "name": "Wrap met hummus en groente",
+    "time": 10,
+    "kcal": 380,
+    "mealTypes": [
+      "lunch"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "goedkoop",
+      "gezond"
+    ],
+    "kid": false,
+    "ingredients": [
+      {
+        "productId": "wraps",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "hummus",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "komkommer",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "tomaat",
+        "amount": 2,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Snijd groenten.",
+      "Besmeer wraps met hummus.",
+      "Vul met groenten en rol op."
+    ],
+    "tip": "Gegrilde paprika is lekker erin."
+  },
+  {
+    "id": "r090",
+    "name": "Pasta aglio e olio",
+    "time": 15,
+    "kcal": 480,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "goedkoop",
+      "pasta"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "spaghetti",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "knoflook",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "olijfolie",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "peterselie_vers",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook spaghetti.",
+      "Fruit knoflook in olie.",
+      "Meng pasta met knoflookolie.",
+      "Bestrooi met peterselie."
+    ],
+    "tip": "Chilivlokken voor pit."
+  },
+  {
+    "id": "r091",
+    "name": "Aardappelen met spiegelei",
+    "time": 20,
+    "kcal": 450,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "aardappelen",
+        "amount": 800,
+        "unit": "g"
+      },
+      {
+        "productId": "eieren",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "boter",
+        "amount": 30,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kook aardappelen 15 min.",
+      "Bak spiegeleieren.",
+      "Serveer aardappelen met boter en ei."
+    ],
+    "tip": "Bieslook erover = fris."
+  },
+  {
+    "id": "r092",
+    "name": "Rijst met groenten en ei",
+    "time": 25,
+    "kcal": 440,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vegetarisch",
+      "goedkoop",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "rijst",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "gemengde_groenten",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "eieren",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "sojasaus",
+        "amount": 40,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Kook rijst.",
+      "Roerbak groenten 5 min.",
+      "Voeg rijst en sojasaus toe.",
+      "Bak ei erdoor of erbij."
+    ],
+    "tip": "Gember voor extra smaak."
+  },
+  {
+    "id": "r093",
+    "name": "Bonenstoof met rijst",
+    "time": 30,
+    "kcal": 460,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vegetarisch",
+      "goedkoop",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kidneybonen",
+        "amount": 800,
+        "unit": "g"
+      },
+      {
+        "productId": "rijst",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "ui",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "tomatensaus",
+        "amount": 250,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Kook rijst.",
+      "Fruit ui, voeg bonen en saus toe.",
+      "Sudder 15 min.",
+      "Serveer over rijst."
+    ],
+    "tip": "Komijn maakt het warmer van smaak."
+  },
+  {
+    "id": "r094",
+    "name": "Omelet met aardappelen",
+    "time": 20,
+    "kcal": 430,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "aardappelen",
+        "amount": 600,
+        "unit": "g"
+      },
+      {
+        "productId": "eieren",
+        "amount": 6,
+        "unit": "st"
+      },
+      {
+        "productId": "ui",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "boter",
+        "amount": 25,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kook aardappelen en snijd in plakjes.",
+      "Fruit ui en aardappel in boter.",
+      "Giet geklopte eieren erover.",
+      "Bak omelet dicht."
+    ],
+    "tip": "Spaanse tortilla-achtig gerecht."
+  },
+  {
+    "id": "r095",
+    "name": "Muesli met melk",
+    "time": 5,
+    "kcal": 300,
+    "mealTypes": [
+      "ontbijt"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "goedkoop",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "muesli",
+        "amount": 160,
+        "unit": "g"
+      },
+      {
+        "productId": "melk",
+        "amount": 500,
+        "unit": "ml"
+      },
+      {
+        "productId": "bananen",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Schep muesli in kommen.",
+      "Giet melk erover.",
+      "Snijd banaan erop."
+    ],
+    "tip": "Yoghurt i.p.v. melk = romiger."
+  },
+  {
+    "id": "r096",
+    "name": "Overnight oats met appel",
+    "time": 5,
+    "kcal": 360,
+    "mealTypes": [
+      "ontbijt"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "goedkoop",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "havermout",
+        "amount": 160,
+        "unit": "g"
+      },
+      {
+        "productId": "melk",
+        "amount": 400,
+        "unit": "ml"
+      },
+      {
+        "productId": "appel",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "yoghurt",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "honing",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Meng havermout met melk in pot.",
+      "Laat een nacht in koelkast.",
+      "Roer yoghurt erdoor.",
+      "Top met appel en honing."
+    ],
+    "tip": "Kaneel maakt het warmer van smaak."
+  },
+  {
+    "id": "r097",
+    "name": "Shakshuka met brood",
+    "time": 20,
+    "kcal": 390,
+    "mealTypes": [
+      "ontbijt",
+      "lunch"
+    ],
+    "tags": [
+      "vegetarisch",
+      "gezond",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "eieren",
+        "amount": 6,
+        "unit": "st"
+      },
+      {
+        "productId": "tomaten",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "paprika",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "ui",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "brood",
+        "amount": 4,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Fruit ui en paprika.",
+      "Voeg tomaten toe, sudder 10 min.",
+      "Maak kuiltjes, breek eieren erin.",
+      "Dek af tot ei gestold. Serveer met brood."
+    ],
+    "tip": "Feta erover is lekker."
+  },
+  {
+    "id": "r098",
+    "name": "Pannenkoeken met yoghurt",
+    "time": 20,
+    "kcal": 420,
+    "mealTypes": [
+      "ontbijt"
+    ],
+    "tags": [
+      "vegetarisch",
+      "kindvriendelijk",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "eieren",
+        "amount": 3,
+        "unit": "st"
+      },
+      {
+        "productId": "melk",
+        "amount": 400,
+        "unit": "ml"
+      },
+      {
+        "productId": "boter",
+        "amount": 40,
+        "unit": "g"
+      },
+      {
+        "productId": "yoghurt",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "bananen",
+        "amount": 2,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Meng ei, melk en een snuf zout tot beslag.",
+      "Bak dunne pannenkoeken.",
+      "Serveer met yoghurt en banaan."
+    ],
+    "tip": "Volkorenmeel maakt het voller."
+  },
+  {
+    "id": "r099",
+    "name": "Yoghurt bowl met noten",
+    "time": 8,
+    "kcal": 380,
+    "mealTypes": [
+      "ontbijt"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "gezond",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "yoghurt",
+        "amount": 600,
+        "unit": "g"
+      },
+      {
+        "productId": "muesli",
+        "amount": 100,
+        "unit": "g"
+      },
+      {
+        "productId": "walnoten",
+        "amount": 60,
+        "unit": "g"
+      },
+      {
+        "productId": "honing",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "appel",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Schep yoghurt in kommen.",
+      "Top met muesli, appel en noten.",
+      "Druppel honing erover."
+    ],
+    "tip": "Diepvries fruit werkt ook."
+  },
+  {
+    "id": "r100",
+    "name": "Omelet met spinazie",
+    "time": 12,
+    "kcal": 350,
+    "mealTypes": [
+      "ontbijt",
+      "lunch"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "gezond",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "eieren",
+        "amount": 6,
+        "unit": "st"
+      },
+      {
+        "productId": "spinazie",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "boter",
+        "amount": 20,
+        "unit": "g"
+      },
+      {
+        "productId": "geraspte_kaas",
+        "amount": 40,
+        "unit": "g"
+      },
+      {
+        "productId": "brood",
+        "amount": 4,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Wel spinazie en knijp droog.",
+      "Klop eieren los.",
+      "Bak spinazie kort, voeg ei toe.",
+      "Strooi kaas, vouw dicht. Serveer met brood."
+    ],
+    "tip": "Nootmuskaat past bij spinazie."
+  },
+  {
+    "id": "r101",
+    "name": "Toast met ei en sla",
+    "time": 10,
+    "kcal": 370,
+    "mealTypes": [
+      "ontbijt",
+      "lunch"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "goedkoop",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "volkorenbrood",
+        "amount": 6,
+        "unit": "st"
+      },
+      {
+        "productId": "eieren",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "sla",
+        "amount": 100,
+        "unit": "g"
+      },
+      {
+        "productId": "tomaat",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "boter",
+        "amount": 15,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Rooster brood.",
+      "Bak eieren als spiegelei.",
+      "Beleg toast met sla en tomaat.",
+      "Leg ei erop."
+    ],
+    "tip": "Avocado is een lekkere toevoeging."
+  },
+  {
+    "id": "r102",
+    "name": "Havermout met banaan en pindakaas",
+    "time": 8,
+    "kcal": 400,
+    "mealTypes": [
+      "ontbijt"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "goedkoop",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "havermout",
+        "amount": 180,
+        "unit": "g"
+      },
+      {
+        "productId": "melk",
+        "amount": 500,
+        "unit": "ml"
+      },
+      {
+        "productId": "bananen",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "pindakaas",
+        "amount": 60,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kook havermout met melk 5 min.",
+      "Snijd banaan.",
+      "Roer pindakaas erdoor of erover."
+    ],
+    "tip": "Vezelrijk en vullend."
+  },
+  {
+    "id": "r103",
+    "name": "Brood met hummus en komkommer",
+    "time": 5,
+    "kcal": 360,
+    "mealTypes": [
+      "ontbijt",
+      "lunch"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "goedkoop",
+      "gezond"
+    ],
+    "kid": false,
+    "ingredients": [
+      {
+        "productId": "volkorenbrood",
+        "amount": 6,
+        "unit": "st"
+      },
+      {
+        "productId": "hummus",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "komkommer",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "kerstomaten",
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "productId": "paprika",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Snijd groenten.",
+      "Besmeer brood met hummus.",
+      "Leg groenten erop."
+    ],
+    "tip": "Paprika geeft extra vitamine C."
+  },
+  {
+    "id": "r104",
+    "name": "Eiersalade op toast",
+    "time": 15,
+    "kcal": 390,
+    "mealTypes": [
+      "ontbijt",
+      "lunch"
+    ],
+    "tags": [
+      "vegetarisch",
+      "goedkoop",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "eieren",
+        "amount": 8,
+        "unit": "st"
+      },
+      {
+        "productId": "volkorenbrood",
+        "amount": 6,
+        "unit": "st"
+      },
+      {
+        "productId": "yoghurt",
+        "amount": 100,
+        "unit": "g"
+      },
+      {
+        "productId": "selder",
+        "amount": 2,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook eieren 10 min, pel en hak.",
+      "Meng met yoghurt en fijngehakte selder.",
+      "Beleg toast met eiersalade."
+    ],
+    "tip": "Mosterd geeft pit."
+  },
+  {
+    "id": "r105",
+    "name": "Warme muesli met melk",
+    "time": 10,
+    "kcal": 340,
+    "mealTypes": [
+      "ontbijt"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "goedkoop",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "muesli",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "melk",
+        "amount": 600,
+        "unit": "ml"
+      },
+      {
+        "productId": "bananen",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "honing",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Warm melk op.",
+      "Voeg muesli toe en laat 3 min wellen.",
+      "Serveer met banaan en honing."
+    ],
+    "tip": "Warm ontbijt voor koude dagen."
+  },
+  {
+    "id": "r106",
+    "name": "Croque monsieur simpel",
+    "time": 15,
+    "kcal": 450,
+    "mealTypes": [
+      "ontbijt",
+      "lunch"
+    ],
+    "tags": [
+      "vlees",
+      "snel",
+      "comfort",
+      "varken"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "boterhammen_dik",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "hesp_dik",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "geraspte_kaas",
+        "amount": 100,
+        "unit": "g"
+      },
+      {
+        "productId": "melk",
+        "amount": 100,
+        "unit": "ml"
+      },
+      {
+        "productId": "boter",
+        "amount": 20,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Beleg boterhammen met hesp en kaas.",
+      "Klap dicht en bestrijk met boter.",
+      "Bak goudbruin in pan of oven.",
+      "Serveer warm."
+    ],
+    "tip": "Bechamel maakt het luxer."
+  },
+  {
+    "id": "r107",
+    "name": "Smoothiebowl met muesli",
+    "time": 8,
+    "kcal": 350,
+    "mealTypes": [
+      "ontbijt"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "gezond",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "yoghurt",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "bananen",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "muesli",
+        "amount": 80,
+        "unit": "g"
+      },
+      {
+        "productId": "walnoten",
+        "amount": 40,
+        "unit": "g"
+      },
+      {
+        "productId": "honing",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Mix yoghurt en banaan glad.",
+      "Schep in kom.",
+      "Top met muesli, noten en honing."
+    ],
+    "tip": "Diepvries fruit werkt prima."
+  },
+  {
+    "id": "r108",
+    "name": "Omelet met champignons",
+    "time": 15,
+    "kcal": 380,
+    "mealTypes": [
+      "ontbijt",
+      "lunch"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "gezond",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "eieren",
+        "amount": 6,
+        "unit": "st"
+      },
+      {
+        "productId": "champignons",
+        "amount": 250,
+        "unit": "g"
+      },
+      {
+        "productId": "ui",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "boter",
+        "amount": 25,
+        "unit": "g"
+      },
+      {
+        "productId": "brood",
+        "amount": 4,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Bak champignons en ui.",
+      "Giet geklopte eieren erover.",
+      "Bak omelet gaar.",
+      "Serveer met brood."
+    ],
+    "tip": "Bieslook erover is fris."
+  },
+  {
+    "id": "r109",
+    "name": "Kwark met fruit en havermout",
+    "time": 5,
+    "kcal": 320,
+    "mealTypes": [
+      "ontbijt"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "gezond",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "yoghurt",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "havermout",
+        "amount": 60,
+        "unit": "g"
+      },
+      {
+        "productId": "appel",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "honing",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Meng yoghurt met havermout.",
+      "Snijd appel in stukjes.",
+      "Roer appel en honing erdoor."
+    ],
+    "tip": "Laat 10 min wellen voor zachtere havermout."
+  },
+  {
+    "id": "r110",
+    "name": "Belegde boterham met ei en tomaat",
+    "time": 8,
+    "kcal": 360,
+    "mealTypes": [
+      "ontbijt",
+      "lunch"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "goedkoop",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "volkorenbrood",
+        "amount": 6,
+        "unit": "st"
+      },
+      {
+        "productId": "eieren",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "tomaat",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "sla",
+        "amount": 80,
+        "unit": "g"
+      },
+      {
+        "productId": "boter",
+        "amount": 15,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kook eieren hard.",
+      "Beleg brood met boter, sla en tomaat.",
+      "Schijf ei erop."
+    ],
+    "tip": "Peper en zout niet vergeten."
+  },
+  {
+    "id": "r111",
+    "name": "Zalm teriyaki met rijst",
+    "time": 25,
+    "kcal": 520,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vis",
+      "aziatisch",
+      "gezond",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "zalmfilet",
+        "amount": 600,
+        "unit": "g"
+      },
+      {
+        "productId": "rijst",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "sojasaus",
+        "amount": 60,
+        "unit": "ml"
+      },
+      {
+        "productId": "honing",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "broccoli",
+        "amount": 300,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kook rijst.",
+      "Meng sojasaus en honing.",
+      "Bak zalm, glazuureer met teriyaki.",
+      "Stoom broccoli, serveer samen."
+    ],
+    "tip": "Sesamzaad erover is knapperig."
+  },
+  {
+    "id": "r112",
+    "name": "Kabeljauw op linzen",
+    "time": 30,
+    "kcal": 420,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vis",
+      "gezond",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kabeljauwfilet",
+        "amount": 600,
+        "unit": "g"
+      },
+      {
+        "productId": "rode_linzen",
+        "amount": 250,
+        "unit": "g"
+      },
+      {
+        "productId": "tomaten",
+        "amount": 3,
+        "unit": "st"
+      },
+      {
+        "productId": "ui",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "spinazie",
+        "amount": 150,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kook linzen met ui en tomaat.",
+      "Kruid kabeljauw, bak in pan.",
+      "Roer spinazie door linzen.",
+      "Serveer vis op linzen."
+    ],
+    "tip": "Rookpaprika geeft diepte."
+  },
+  {
+    "id": "r113",
+    "name": "Tonijnsalade met ei",
+    "time": 15,
+    "kcal": 400,
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ],
+    "tags": [
+      "vis",
+      "snel",
+      "gezond",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "tonijn_blik",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "eieren",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "sla",
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "productId": "komkommer",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "mais",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook eieren, snijd groenten.",
+      "Meng tonijn met groenten.",
+      "Schijf ei erover.",
+      "Serveer koud."
+    ],
+    "tip": "Yoghurt-dressing is lichter dan mayo."
+  },
+  {
+    "id": "r114",
+    "name": "Viswok met noedels",
+    "time": 20,
+    "kcal": 480,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vis",
+      "aziatisch",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "gemengde_vis",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "noodles",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "diepvries_groenten",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "sojasaus",
+        "amount": 60,
+        "unit": "ml"
+      },
+      {
+        "productId": "sesamolie",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook noodles.",
+      "Roerbak vis en groenten.",
+      "Meng met noodles en sojasaus.",
+      "Afwerken met sesamolie."
+    ],
+    "tip": "Niet te lang bakken — vis droogt uit."
+  },
+  {
+    "id": "r115",
+    "name": "Garnalen roerbak",
+    "time": 18,
+    "kcal": 450,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vis",
+      "aziatisch",
+      "snel",
+      "gezond"
+    ],
+    "kid": false,
+    "ingredients": [
+      {
+        "productId": "garnalen_diepvries",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "rijstnoedels",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "paprika",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "knoflook",
+        "amount": 3,
+        "unit": "st"
+      },
+      {
+        "productId": "sojasaus",
+        "amount": 50,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Week rijstnoedels.",
+      "Roerbak garnalen met knoflook.",
+      "Voeg paprika en noedels toe.",
+      "Bind met sojasaus."
+    ],
+    "tip": "Chilivlokken voor pit."
+  },
+  {
+    "id": "r116",
+    "name": "Visovenschotel met pompoen",
+    "time": 40,
+    "kcal": 440,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vis",
+      "gezond",
+      "comfort"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kabeljauwfilet",
+        "amount": 600,
+        "unit": "g"
+      },
+      {
+        "productId": "pompoen",
+        "amount": 600,
+        "unit": "g"
+      },
+      {
+        "productId": "room",
+        "amount": 150,
+        "unit": "ml"
+      },
+      {
+        "productId": "spinazie",
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "productId": "ui",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Oven 190°C.",
+      "Rooster pompoenblokjes 20 min.",
+      "Leg vis en spinazie erop.",
+      "Giet room erover, bak 15 min."
+    ],
+    "tip": "Mild en kindvriendelijk."
+  },
+  {
+    "id": "r117",
+    "name": "Kabeljauw in tomatensaus",
+    "time": 25,
+    "kcal": 410,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vis",
+      "gezond",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kabeljauwfilet",
+        "amount": 600,
+        "unit": "g"
+      },
+      {
+        "productId": "tomatensaus",
+        "amount": 500,
+        "unit": "ml"
+      },
+      {
+        "productId": "kappertjes",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "olijfolie",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "broccoli",
+        "amount": 300,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Bak vis kort aan.",
+      "Warm tomatensaus met kappertjes.",
+      "Sudder vis 10 min in saus.",
+      "Serveer met broccoli."
+    ],
+    "tip": "Mediterraans en licht."
+  },
+  {
+    "id": "r118",
+    "name": "Zalm poke bowl",
+    "time": 20,
+    "kcal": 490,
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ],
+    "tags": [
+      "vis",
+      "aziatisch",
+      "gezond",
+      "snel"
+    ],
+    "kid": false,
+    "ingredients": [
+      {
+        "productId": "zalmfilet",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "rijst",
+        "amount": 250,
+        "unit": "g"
+      },
+      {
+        "productId": "komkommer",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "komkommer",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "sojasaus",
+        "amount": 40,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Kook rijst.",
+      "Snijd zalm in blokjes (kort gebakken of rauw geserveerd).",
+      "Snijd komkommer.",
+      "Schik in kom, besprenkel met sojasaus."
+    ],
+    "tip": "Gebruik sushi-grade zalm voor rauw."
+  },
+  {
+    "id": "r119",
+    "name": "Vissoep met groenten",
+    "time": 30,
+    "kcal": 380,
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ],
+    "tags": [
+      "vis",
+      "gezond",
+      "goedkoop",
+      "comfort"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "gemengde_vis",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "wortelen",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "selder",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "groentebouillon",
+        "amount": 1200,
+        "unit": "ml"
+      },
+      {
+        "productId": "brood",
+        "amount": 4,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Snijd groenten.",
+      "Kook bouillon met groenten 15 min.",
+      "Voeg vis toe, kook 5 min.",
+      "Serveer met brood."
+    ],
+    "tip": "Niet te hard koken — vis breekt."
+  },
+  {
+    "id": "r120",
+    "name": "Vistaco's",
+    "time": 25,
+    "kcal": 480,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vis",
+      "snel",
+      "gevarieerd"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kabeljauwfilet",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "wraps",
+        "amount": 6,
+        "unit": "st"
+      },
+      {
+        "productId": "sla",
+        "amount": 100,
+        "unit": "g"
+      },
+      {
+        "productId": "tomaat",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "yoghurt",
+        "amount": 150,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kruid en bak vis in stukken.",
+      "Warm wraps.",
+      "Beleg met sla, tomaat en vis.",
+      "Yoghurt als saus."
+    ],
+    "tip": "Limoen maakt het fris."
+  },
+  {
+    "id": "r121",
+    "name": "Gestoomde vis met rijst",
+    "time": 22,
+    "kcal": 430,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vis",
+      "gezond",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kabeljauwfilet",
+        "amount": 600,
+        "unit": "g"
+      },
+      {
+        "productId": "rijst",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "citroen",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "dille_vers",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "broccoli",
+        "amount": 250,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kook rijst.",
+      "Stoom vis met citroen 8 min.",
+      "Stoom broccoli mee.",
+      "Garneer met dille."
+    ],
+    "tip": "Minimale vetten, maximale smaak."
+  },
+  {
+    "id": "r122",
+    "name": "Kabeljauw gratinee",
+    "time": 35,
+    "kcal": 470,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vis",
+      "comfort",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kabeljauwfilet",
+        "amount": 600,
+        "unit": "g"
+      },
+      {
+        "productId": "bechamel",
+        "amount": 300,
+        "unit": "ml"
+      },
+      {
+        "productId": "geraspte_kaas",
+        "amount": 80,
+        "unit": "g"
+      },
+      {
+        "productId": "spinazie",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "aardappelen",
+        "amount": 600,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kook aardappelen.",
+      "Schik vis en spinazie in schaal.",
+      "Giet bechamel erover.",
+      "Bestrooi met kaas, gratin 15 min."
+    ],
+    "tip": "Klassiek Belgisch comfort."
+  },
+  {
+    "id": "r123",
+    "name": "Zalm pasta met spinazie",
+    "time": 22,
+    "kcal": 510,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vis",
+      "pasta",
+      "snel",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "penne",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "zalmfilet",
+        "amount": 450,
+        "unit": "g"
+      },
+      {
+        "productId": "spinazie",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "room",
+        "amount": 100,
+        "unit": "ml"
+      },
+      {
+        "productId": "citroen",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook pasta.",
+      "Bak zalm in stukken.",
+      "Voeg spinazie en room toe.",
+      "Meng met pasta en citroen."
+    ],
+    "tip": "Rijk aan omega-3."
+  },
+  {
+    "id": "r124",
+    "name": "Gebakken kabeljauw met ovengroenten",
+    "time": 30,
+    "kcal": 420,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vis",
+      "gezond",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kabeljauwfilet",
+        "amount": 600,
+        "unit": "g"
+      },
+      {
+        "productId": "aardappelen",
+        "amount": 700,
+        "unit": "g"
+      },
+      {
+        "productId": "paprika",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "courgette",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "olijfolie",
+        "amount": 2,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Snijd groenten en aardappel.",
+      "Rooster 25 min op 200°C.",
+      "Bak vis apart 4 min per kant.",
+      "Serveer samen."
+    ],
+    "tip": "Lichter alternatief voor friet."
+  },
+  {
+    "id": "r125",
+    "name": "Tonijn bowl met rijst",
+    "time": 18,
+    "kcal": 460,
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ],
+    "tags": [
+      "vis",
+      "aziatisch",
+      "snel",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "tonijn_blik",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "rijst",
+        "amount": 250,
+        "unit": "g"
+      },
+      {
+        "productId": "komkommer",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "mais",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "sojasaus",
+        "amount": 30,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Kook rijst.",
+      "Snijd groenten.",
+      "Schik rijst, tonijn en groenten in kom.",
+      "Besprenkel met sojasaus."
+    ],
+    "tip": "Avocado en sesamzaad als extra."
+  },
+  {
+    "id": "r126",
+    "name": "Zalm uit de oven met mosterd",
+    "time": 25,
+    "kcal": 450,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vis",
+      "gezond",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "zalmfilet",
+        "amount": 600,
+        "unit": "g"
+      },
+      {
+        "productId": "mosterd",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "honing",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "broccoli",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "rijst",
+        "amount": 250,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Meng mosterd en honing.",
+      "Smeer op zalm.",
+      "Oven 190°C, 15 min.",
+      "Serveer met rijst en broccoli."
+    ],
+    "tip": "Controleer gaarheid met vork."
+  },
+  {
+    "id": "r127",
+    "name": "Vispannetje mediterraan",
+    "time": 28,
+    "kcal": 440,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vis",
+      "gezond",
+      "gevarieerd"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "gemengde_vis",
+        "amount": 550,
+        "unit": "g"
+      },
+      {
+        "productId": "cherrytomaten",
+        "amount": 250,
+        "unit": "g"
+      },
+      {
+        "productId": "zwarte_olijven",
+        "amount": 80,
+        "unit": "g"
+      },
+      {
+        "productId": "kappertjes",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "ui",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Fruit ui.",
+      "Voeg tomaten, olijven en kappertjes toe.",
+      "Leg vis erop, dek af 10 min.",
+      "Serveer met brood."
+    ],
+    "tip": "Één pan, weinig afwas."
+  },
+  {
+    "id": "r128",
+    "name": "Kabeljauw curry mild",
+    "time": 28,
+    "kcal": 470,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vis",
+      "aziatisch",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kabeljauwfilet",
+        "amount": 600,
+        "unit": "g"
+      },
+      {
+        "productId": "kokosmelk",
+        "amount": 400,
+        "unit": "ml"
+      },
+      {
+        "productId": "currypasta",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "rijst",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "spinazie",
+        "amount": 150,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kook rijst.",
+      "Bak currypasta kort.",
+      "Voeg kokosmelk en vis toe.",
+      "Roer spinazie erdoor."
+    ],
+    "tip": "Milde curry voor kinderen."
+  },
+  {
+    "id": "r129",
+    "name": "Penne met broccoli en kaas",
+    "time": 22,
+    "kcal": 480,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vegetarisch",
+      "pasta",
+      "gezond",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "penne",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "broccoli",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "geraspte_kaas",
+        "amount": 80,
+        "unit": "g"
+      },
+      {
+        "productId": "knoflook",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "olijfolie",
+        "amount": 2,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook pasta en broccoli mee.",
+      "Fruit knoflook in olie.",
+      "Meng alles met kaas."
+    ],
+    "tip": "Volwaardige maaltijd met groenten."
+  },
+  {
+    "id": "r130",
+    "name": "Spaghetti met kip en spinazie",
+    "time": 25,
+    "kcal": 520,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vlees",
+      "pasta",
+      "gezond",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "spaghetti",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "kipfilet",
+        "amount": 450,
+        "unit": "g"
+      },
+      {
+        "productId": "spinazie",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "room",
+        "amount": 100,
+        "unit": "ml"
+      },
+      {
+        "productId": "knoflook",
+        "amount": 2,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook spaghetti.",
+      "Bak kip in stukken.",
+      "Voeg spinazie en room toe.",
+      "Meng met pasta."
+    ],
+    "tip": "Parmezaan erover."
+  },
+  {
+    "id": "r131",
+    "name": "Linguine met tonijn en citroen",
+    "time": 18,
+    "kcal": 490,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vis",
+      "pasta",
+      "snel",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "linguine",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "tonijn_blik",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "citroen",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "knoflook",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "olijfolie",
+        "amount": 2,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook linguine.",
+      "Fruit knoflook.",
+      "Voeg tonijn en citroen toe.",
+      "Meng met pasta."
+    ],
+    "tip": "Peterselie erover."
+  },
+  {
+    "id": "r132",
+    "name": "Pasta pesto met groenten",
+    "time": 15,
+    "kcal": 470,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vegetarisch",
+      "pasta",
+      "snel",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "penne",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "groene_pesto",
+        "amount": 120,
+        "unit": "g"
+      },
+      {
+        "productId": "cherrytomaten",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "spinazie",
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "productId": "parmezaan",
+        "amount": 40,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kook pasta.",
+      "Roerbak spinazie en tomaat kort.",
+      "Meng met pesto.",
+      "Bestrooi met Parmezaan."
+    ],
+    "tip": "Klaar in een kwartier."
+  },
+  {
+    "id": "r133",
+    "name": "Lasagne vegetarisch",
+    "time": 50,
+    "kcal": 520,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vegetarisch",
+      "pasta",
+      "comfort",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "lasagne_vellen",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "spinazie",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "ricotta",
+        "amount": 250,
+        "unit": "g"
+      },
+      {
+        "productId": "tomatensaus",
+        "amount": 600,
+        "unit": "ml"
+      },
+      {
+        "productId": "geraspte_kaas",
+        "amount": 100,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Blancheer spinazie.",
+      "Meng ricotta met spinazie.",
+      "Schik laagjes met saus.",
+      "Gratin 35 min op 190°C."
+    ],
+    "tip": "Dubbele portie invriezen."
+  },
+  {
+    "id": "r134",
+    "name": "Pasta bolognese light",
+    "time": 30,
+    "kcal": 500,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vlees",
+      "pasta",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "penne",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "rundergehakt",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "wortelen",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "tomatensaus",
+        "amount": 600,
+        "unit": "ml"
+      },
+      {
+        "productId": "ui",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Rasp wortel fijn, fruit met ui.",
+      "Bak gehakt rul.",
+      "Voeg saus toe, sudder 15 min.",
+      "Meng met pasta."
+    ],
+    "tip": "Extra groenten in de saus."
+  },
+  {
+    "id": "r135",
+    "name": "Tortellini in groentebouillon",
+    "time": 20,
+    "kcal": 420,
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ],
+    "tags": [
+      "vegetarisch",
+      "pasta",
+      "snel",
+      "comfort",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "tortellini_gevuld",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "groentebouillon",
+        "amount": 1200,
+        "unit": "ml"
+      },
+      {
+        "productId": "spinazie",
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "productId": "wortelen",
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "productId": "parmezaan",
+        "amount": 40,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Breng bouillon aan de kook.",
+      "Voeg wortel toe, kook 5 min.",
+      "Voeg tortellini en spinazie toe.",
+      "Serveer met Parmezaan."
+    ],
+    "tip": "Lichte maar vullende soep-maaltijd."
+  },
+  {
+    "id": "r136",
+    "name": "Pasta met champignons en room",
+    "time": 22,
+    "kcal": 490,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vegetarisch",
+      "pasta",
+      "comfort"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "tagliatelle",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "champignons",
+        "amount": 350,
+        "unit": "g"
+      },
+      {
+        "productId": "room",
+        "amount": 150,
+        "unit": "ml"
+      },
+      {
+        "productId": "ui",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "parmezaan",
+        "amount": 50,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kook tagliatelle.",
+      "Bak champignons en ui.",
+      "Voeg room toe.",
+      "Meng met pasta en kaas."
+    ],
+    "tip": "Tijm past goed bij champignons."
+  },
+  {
+    "id": "r137",
+    "name": "Penne arrabbiata met tonijn",
+    "time": 20,
+    "kcal": 510,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vis",
+      "pasta",
+      "snel",
+      "gezond"
+    ],
+    "kid": false,
+    "ingredients": [
+      {
+        "productId": "penne",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "tonijn_blik",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "tomatensaus",
+        "amount": 500,
+        "unit": "ml"
+      },
+      {
+        "productId": "knoflook",
+        "amount": 3,
+        "unit": "st"
+      },
+      {
+        "productId": "chili",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook penne.",
+      "Fruit knoflook en chili.",
+      "Voeg saus en tonijn toe.",
+      "Meng met pasta."
+    ],
+    "tip": "Pittig — pas chili aan."
+  },
+  {
+    "id": "r138",
+    "name": "Pasta met linzen en tomaten",
+    "time": 28,
+    "kcal": 460,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vegetarisch",
+      "pasta",
+      "gezond",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "spaghetti",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "rode_linzen",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "tomatensaus",
+        "amount": 500,
+        "unit": "ml"
+      },
+      {
+        "productId": "spinazie",
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "productId": "ui",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook linzen met ui en saus.",
+      "Kook pasta apart.",
+      "Roer spinazie erdoor.",
+      "Meng met pasta."
+    ],
+    "tip": "Plantaardig eiwitrijk."
+  },
+  {
+    "id": "r139",
+    "name": "Macaroni ham kaas",
+    "time": 30,
+    "kcal": 540,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vlees",
+      "pasta",
+      "comfort",
+      "kindvriendelijk",
+      "varken"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "penne",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "hesp_dik",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "geraspte_kaas",
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "productId": "melk",
+        "amount": 400,
+        "unit": "ml"
+      },
+      {
+        "productId": "boter",
+        "amount": 30,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kook pasta.",
+      "Maak kaassaus van boter, melk en kaas.",
+      "Voeg hesp toe.",
+      "Meng met pasta."
+    ],
+    "tip": "Kindvriendelijke klassieker."
+  },
+  {
+    "id": "r140",
+    "name": "Pasta met courgette en ricotta",
+    "time": 20,
+    "kcal": 450,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vegetarisch",
+      "pasta",
+      "gezond",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "linguine",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "courgette",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "ricotta",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "citroen",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "basilicum_vers",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook linguine.",
+      "Snijd courgette, roerbak kort.",
+      "Meng met ricotta en citroen.",
+      "Voeg basilicum toe."
+    ],
+    "tip": "Fris zomergerecht."
+  },
+  {
+    "id": "r141",
+    "name": "Spaghetti carbonara light",
+    "time": 20,
+    "kcal": 520,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vlees",
+      "pasta",
+      "snel",
+      "varken"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "spaghetti",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "spek_blokjes",
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "productId": "eieren",
+        "amount": 3,
+        "unit": "st"
+      },
+      {
+        "productId": "parmezaan",
+        "amount": 60,
+        "unit": "g"
+      },
+      {
+        "productId": "zwarte_peper",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook spaghetti, bewaar water.",
+      "Bak spek krokant.",
+      "Meng ei en kaas.",
+      "Haal van vuur, roer saus door pasta."
+    ],
+    "tip": "Geen room nodig — ei maakt romig."
+  },
+  {
+    "id": "r142",
+    "name": "Pasta ovenschotel met groenten",
+    "time": 40,
+    "kcal": 480,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vegetarisch",
+      "pasta",
+      "comfort",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "penne",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "bloemkool",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "tomatensaus",
+        "amount": 500,
+        "unit": "ml"
+      },
+      {
+        "productId": "geraspte_kaas",
+        "amount": 100,
+        "unit": "g"
+      },
+      {
+        "productId": "ui",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook pasta half gaar.",
+      "Rooster bloemkool 15 min.",
+      "Meng met saus in schaal.",
+      "Gratin met kaas 20 min."
+    ],
+    "tip": "Extra groenten verstopt in de schotel."
+  },
+  {
+    "id": "r143",
+    "name": "Penne met gehakt en paprika",
+    "time": 25,
+    "kcal": 530,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vlees",
+      "pasta",
+      "snel",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "penne",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "gehakt_half_om_half",
+        "amount": 450,
+        "unit": "g"
+      },
+      {
+        "productId": "paprika",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "tomatensaus",
+        "amount": 500,
+        "unit": "ml"
+      },
+      {
+        "productId": "ui",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook penne.",
+      "Bak gehakt met ui en paprika.",
+      "Voeg saus toe.",
+      "Meng met pasta."
+    ],
+    "tip": "Extra paprika = extra vitamine C."
+  },
+  {
+    "id": "r144",
+    "name": "Pasta met zalm en dille",
+    "time": 22,
+    "kcal": 500,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vis",
+      "pasta",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "penne",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "zalmfilet",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "room",
+        "amount": 100,
+        "unit": "ml"
+      },
+      {
+        "productId": "dille_vers",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "citroen",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook pasta.",
+      "Bak zalm in stukken.",
+      "Maak roomsaus met dille.",
+      "Meng alles."
+    ],
+    "tip": "Snel en elegant."
+  },
+  {
+    "id": "r145",
+    "name": "Gnocchi met tomatensaus",
+    "time": 18,
+    "kcal": 470,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vegetarisch",
+      "pasta",
+      "snel",
+      "goedkoop",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "gnocchi",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "tomatensaus",
+        "amount": 600,
+        "unit": "ml"
+      },
+      {
+        "productId": "basilicum_vers",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "knoflook",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "parmezaan",
+        "amount": 40,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kook gnocchi tot ze drijven.",
+      "Warm saus met knoflook.",
+      "Meng gnocchi met saus.",
+      "Bestrooi met basilicum en kaas."
+    ],
+    "tip": "Klaar in 20 minuten."
+  },
+  {
+    "id": "r146",
+    "name": "Pasta met kikkererwten",
+    "time": 22,
+    "kcal": 460,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vegetarisch",
+      "pasta",
+      "gezond",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "penne",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "kikkererwten",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "spinazie",
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "productId": "tomatensaus",
+        "amount": 400,
+        "unit": "ml"
+      },
+      {
+        "productId": "komijn",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook pasta.",
+      "Roerbak kikkererwten met komijn.",
+      "Voeg saus en spinazie toe.",
+      "Meng met pasta."
+    ],
+    "tip": "Vezelrijk en budgetvriendelijk."
+  },
+  {
+    "id": "r147",
+    "name": "Kip sate met rijst",
+    "time": 30,
+    "kcal": 540,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vlees",
+      "aziatisch",
+      "kindvriendelijk"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kipfilet",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "rijst",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "pindakaas",
+        "amount": 80,
+        "unit": "g"
+      },
+      {
+        "productId": "sojasaus",
+        "amount": 40,
+        "unit": "ml"
+      },
+      {
+        "productId": "kokosmelk",
+        "amount": 100,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Marineer kip in sojasaus.",
+      "Bak of grill kip.",
+      "Maak pindasaus met pindakaas en kokos.",
+      "Serveer op rijst."
+    ],
+    "tip": "Satéprikkers maken het feestelijk."
+  },
+  {
+    "id": "r148",
+    "name": "Nasi goreng simpel",
+    "time": 20,
+    "kcal": 490,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vlees",
+      "aziatisch",
+      "snel",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "rijst",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "kipfilet",
+        "amount": 350,
+        "unit": "g"
+      },
+      {
+        "productId": "eieren",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "diepvries_groenten",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "ketjap_manis",
+        "amount": 4,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook rijst, laat afkoelen.",
+      "Roerbak kip en groenten.",
+      "Voeg rijst en ketjap toe.",
+      "Bak ei erdoor."
+    ],
+    "tip": "Dag-oude rijst werkt het best."
+  },
+  {
+    "id": "r149",
+    "name": "Thaise groene curry",
+    "time": 28,
+    "kcal": 500,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vlees",
+      "aziatisch",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kipfilet",
+        "amount": 450,
+        "unit": "g"
+      },
+      {
+        "productId": "kokosmelk",
+        "amount": 400,
+        "unit": "ml"
+      },
+      {
+        "productId": "currypasta",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "paprika",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "rijst",
+        "amount": 300,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kook rijst.",
+      "Bak currypasta kort.",
+      "Voeg kokosmelk, kip en paprika toe.",
+      "Sudder 15 min."
+    ],
+    "tip": "Basilicum erdoor is authentiek."
+  },
+  {
+    "id": "r150",
+    "name": "Bami goreng met groenten",
+    "time": 22,
+    "kcal": 480,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vlees",
+      "aziatisch",
+      "snel",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "noodles",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "gehakt_half_om_half",
+        "amount": 350,
+        "unit": "g"
+      },
+      {
+        "productId": "diepvries_groenten",
+        "amount": 350,
+        "unit": "g"
+      },
+      {
+        "productId": "ketjap_manis",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "eieren",
+        "amount": 2,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook noodles.",
+      "Bak gehakt en groenten.",
+      "Voeg noodles en ketjap toe.",
+      "Roer ei erdoor."
+    ],
+    "tip": "Snelle doordeweekse maaltijd."
+  },
+  {
+    "id": "r151",
+    "name": "Tikka masala kip",
+    "time": 35,
+    "kcal": 530,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vlees",
+      "aziatisch",
+      "comfort",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kipfilet",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "tikka_masala_mix",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "tomatensaus",
+        "amount": 400,
+        "unit": "ml"
+      },
+      {
+        "productId": "room",
+        "amount": 100,
+        "unit": "ml"
+      },
+      {
+        "productId": "rijst",
+        "amount": 300,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Snijd kip, bak aan.",
+      "Voeg kruidenmix en saus toe.",
+      "Sudder 15 min.",
+      "Roer room erdoor, serveer op rijst."
+    ],
+    "tip": "Milde curry voor het hele gezin."
+  },
+  {
+    "id": "r152",
+    "name": "Sushi bowl met zalm",
+    "time": 20,
+    "kcal": 480,
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ],
+    "tags": [
+      "vis",
+      "aziatisch",
+      "gezond",
+      "snel"
+    ],
+    "kid": false,
+    "ingredients": [
+      {
+        "productId": "rijst",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "zalmfilet",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "komkommer",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "sojasaus",
+        "amount": 40,
+        "unit": "ml"
+      },
+      {
+        "productId": "sesamzaad",
+        "amount": 10,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kook rijst.",
+      "Bak zalm of serveer rauw.",
+      "Snijd komkommer.",
+      "Schik in kom, bestrooi met sesam."
+    ],
+    "tip": "Wasabi en gember optioneel."
+  },
+  {
+    "id": "r153",
+    "name": "Ramen met ei en groenten",
+    "time": 25,
+    "kcal": 470,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vegetarisch",
+      "aziatisch",
+      "goedkoop",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "soepnoedels",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "eieren",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "spinazie",
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "productId": "groentebouillon",
+        "amount": 1200,
+        "unit": "ml"
+      },
+      {
+        "productId": "sojasaus",
+        "amount": 30,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Breng bouillon aan de kook.",
+      "Kook noedels in bouillon.",
+      "Voeg spinazie toe.",
+      "Garneer met gekookt ei."
+    ],
+    "tip": "Vullend vegetarisch gerecht."
+  },
+  {
+    "id": "r154",
+    "name": "Kip ketjap met rijst",
+    "time": 22,
+    "kcal": 510,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vlees",
+      "aziatisch",
+      "snel",
+      "goedkoop",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kipfilet",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "rijst",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "ketjap_manis",
+        "amount": 5,
+        "unit": "st"
+      },
+      {
+        "productId": "paprika",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "ui",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook rijst.",
+      "Snijd kip en groenten.",
+      "Roerbak met ketjap.",
+      "Serveer op rijst."
+    ],
+    "tip": "Kinderen houden van zoete ketjap."
+  },
+  {
+    "id": "r155",
+    "name": "Vegetarische curry linzen",
+    "time": 30,
+    "kcal": 450,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vegetarisch",
+      "aziatisch",
+      "gezond",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "rode_linzen",
+        "amount": 250,
+        "unit": "g"
+      },
+      {
+        "productId": "kokosmelk",
+        "amount": 400,
+        "unit": "ml"
+      },
+      {
+        "productId": "currypasta",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "spinazie",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "rijst",
+        "amount": 300,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kook linzen met currypasta en kokos.",
+      "Roer spinazie erdoor.",
+      "Serveer op rijst."
+    ],
+    "tip": "Rijk aan eiwit en vezels."
+  },
+  {
+    "id": "r156",
+    "name": "Garnalen curry",
+    "time": 22,
+    "kcal": 460,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vis",
+      "aziatisch",
+      "snel",
+      "gezond"
+    ],
+    "kid": false,
+    "ingredients": [
+      {
+        "productId": "garnalen_diepvries",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "kokosmelk",
+        "amount": 300,
+        "unit": "ml"
+      },
+      {
+        "productId": "currypasta",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "paprika",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "rijst",
+        "amount": 250,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kook rijst.",
+      "Bak currypasta kort.",
+      "Voeg kokos en garnalen toe.",
+      "Kook 5 min."
+    ],
+    "tip": "Niet te lang koken."
+  },
+  {
+    "id": "r157",
+    "name": "Kip wok sesam",
+    "time": 20,
+    "kcal": 500,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vlees",
+      "aziatisch",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kipfilet",
+        "amount": 450,
+        "unit": "g"
+      },
+      {
+        "productId": "diepvries_groenten",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "sojasaus",
+        "amount": 50,
+        "unit": "ml"
+      },
+      {
+        "productId": "sesamolie",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "rijst",
+        "amount": 300,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kook rijst.",
+      "Roerbak kip en groenten op hoog vuur.",
+      "Bind met sojasaus.",
+      "Druppel sesamolie erover."
+    ],
+    "tip": "Hoge hitte = knapperige groenten."
+  },
+  {
+    "id": "r158",
+    "name": "Noedelsoep met kip",
+    "time": 25,
+    "kcal": 440,
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ],
+    "tags": [
+      "vlees",
+      "aziatisch",
+      "gezond",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "soepnoedels",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "kipfilet",
+        "amount": 350,
+        "unit": "g"
+      },
+      {
+        "productId": "wortelen",
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "productId": "kippenbouillon",
+        "amount": 1200,
+        "unit": "ml"
+      },
+      {
+        "productId": "spinazie",
+        "amount": 100,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Breng bouillon aan de kook.",
+      "Voeg wortel en kip toe.",
+      "Kook noedles mee.",
+      "Voeg spinazie toe."
+    ],
+    "tip": "Troostend en licht."
+  },
+  {
+    "id": "r159",
+    "name": "Tofu teriyaki bowl",
+    "time": 22,
+    "kcal": 420,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vegetarisch",
+      "aziatisch",
+      "gezond",
+      "goedkoop"
+    ],
+    "kid": false,
+    "ingredients": [
+      {
+        "productId": "tofu",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "rijst",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "broccoli",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "sojasaus",
+        "amount": 50,
+        "unit": "ml"
+      },
+      {
+        "productId": "honing",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Bak tofu krokant.",
+      "Stoom broccoli.",
+      "Glazuureer tofu met soja en honing.",
+      "Serveer op rijst."
+    ],
+    "tip": "Plantaardig en eiwitrijk."
+  },
+  {
+    "id": "r160",
+    "name": "Kip saté salade",
+    "time": 18,
+    "kcal": 430,
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ],
+    "tags": [
+      "vlees",
+      "aziatisch",
+      "gezond",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kipfilet",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "sla",
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "productId": "komkommer",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "pindakaas",
+        "amount": 60,
+        "unit": "g"
+      },
+      {
+        "productId": "limoen",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Grill kip, snijd in reepjes.",
+      "Bereid sla en komkommer.",
+      "Meng pindasaus met limoensap.",
+      "Serveer als salade."
+    ],
+    "tip": "Licht en eiwitrijk."
+  },
+  {
+    "id": "r161",
+    "name": "Rijstnoedels met groenten",
+    "time": 18,
+    "kcal": 400,
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ],
+    "tags": [
+      "vegetarisch",
+      "aziatisch",
+      "snel",
+      "goedkoop",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "rijstnoedels",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "diepvries_groenten",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "sojasaus",
+        "amount": 40,
+        "unit": "ml"
+      },
+      {
+        "productId": "knoflook",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "sesamolie",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Week noedels.",
+      "Roerbak groenten en knoflook.",
+      "Voeg noedels en sojasaus toe.",
+      "Afwerken met sesamolie."
+    ],
+    "tip": "Snel, goedkoop en vol groenten."
+  },
+  {
+    "id": "r162",
+    "name": "Kip sweet chili",
+    "time": 22,
+    "kcal": 510,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vlees",
+      "aziatisch",
+      "snel",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kipfilet",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "rijst",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "sriracha",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "honing",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "paprika",
+        "amount": 2,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook rijst.",
+      "Bak kip met paprika.",
+      "Meng sriracha en honing.",
+      "Glazuureer kip."
+    ],
+    "tip": "Mild pittig — pas sriracha aan."
+  },
+  {
+    "id": "r163",
+    "name": "Couscous met kip en groenten",
+    "time": 25,
+    "kcal": 490,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vlees",
+      "aziatisch",
+      "gezond",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "couscous",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "kipfilet",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "courgette",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "paprika",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "koriander_vers",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Pareer couscous met kokend water.",
+      "Bak kip en groenten.",
+      "Meng alles.",
+      "Garneer met koriander."
+    ],
+    "tip": "Noord-Afrikaans-Aziatisch crossover."
+  },
+  {
+    "id": "r164",
+    "name": "Bulgur met kikkererwten",
+    "time": 22,
+    "kcal": 430,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vegetarisch",
+      "aziatisch",
+      "gezond",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "bulgur",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "kikkererwten",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "tomaten",
+        "amount": 3,
+        "unit": "st"
+      },
+      {
+        "productId": "komkommer",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "tahin",
+        "amount": 40,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kook bulgur.",
+      "Roerbak kikkererwten.",
+      "Snijd groenten.",
+      "Meng met tahin-dressing."
+    ],
+    "tip": "Vezelrijk en plantaardig."
+  },
+  {
+    "id": "r165",
+    "name": "Vis amok",
+    "time": 30,
+    "kcal": 450,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vis",
+      "aziatisch",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kabeljauwfilet",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "kokosmelk",
+        "amount": 400,
+        "unit": "ml"
+      },
+      {
+        "productId": "currypasta",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "paprika",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "rijst",
+        "amount": 300,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kook rijst.",
+      "Sudder vis in kokos-curry.",
+      "Voeg paprika toe.",
+      "Serveer op rijst."
+    ],
+    "tip": "Geïnspireerd op Cambodjaanse keuken."
+  },
+  {
+    "id": "r166",
+    "name": "Kip yakitori met rijst",
+    "time": 25,
+    "kcal": 520,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vlees",
+      "aziatisch",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kipfilet",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "rijst",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "sojasaus",
+        "amount": 50,
+        "unit": "ml"
+      },
+      {
+        "productId": "honing",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "sesamzaad",
+        "amount": 10,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Snijd kip in blokjes.",
+      "Marineer in soja en honing.",
+      "Bak of grill.",
+      "Serveer op rijst met sesam."
+    ],
+    "tip": "Japanse grillklassieker."
+  },
+  {
+    "id": "r167",
+    "name": "Aardappel wortel stoof",
+    "time": 30,
+    "kcal": 400,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vegetarisch",
+      "goedkoop",
+      "gezond",
+      "comfort"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "aardappelen",
+        "amount": 800,
+        "unit": "g"
+      },
+      {
+        "productId": "wortelen",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "ui",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "groentebouillon",
+        "amount": 500,
+        "unit": "ml"
+      },
+      {
+        "productId": "boter",
+        "amount": 20,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Snijd aardappel en wortel.",
+      "Fruit ui, voeg groenten en bouillon toe.",
+      "Sudder 20 min.",
+      "Stamp grof met boter."
+    ],
+    "tip": "Budgetvriendelijke stamppot."
+  },
+  {
+    "id": "r168",
+    "name": "Linzensoep met brood",
+    "time": 25,
+    "kcal": 390,
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ],
+    "tags": [
+      "vegetarisch",
+      "goedkoop",
+      "gezond",
+      "comfort"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "rode_linzen",
+        "amount": 250,
+        "unit": "g"
+      },
+      {
+        "productId": "wortelen",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "ui",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "groentebouillon",
+        "amount": 1200,
+        "unit": "ml"
+      },
+      {
+        "productId": "brood",
+        "amount": 4,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Fruit ui en wortel.",
+      "Voeg linzen en bouillon toe.",
+      "Kook 20 min.",
+      "Serveer met brood."
+    ],
+    "tip": "Rijk aan ijzer en vezels."
+  },
+  {
+    "id": "r169",
+    "name": "Tomatensoep met brood en kaas",
+    "time": 20,
+    "kcal": 400,
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ],
+    "tags": [
+      "vegetarisch",
+      "goedkoop",
+      "gezond",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "tomatensoep",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "brood",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "geraspte_kaas",
+        "amount": 60,
+        "unit": "g"
+      },
+      {
+        "productId": "basilicum_vers",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Warm tomatensoep.",
+      "Rooster brood.",
+      "Serveer soep met brood en kaas.",
+      "Garneer met basilicum."
+    ],
+    "tip": "Snelle lunch met eiwit via kaas."
+  },
+  {
+    "id": "r170",
+    "name": "Bloemkoolsoep",
+    "time": 28,
+    "kcal": 380,
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ],
+    "tags": [
+      "vegetarisch",
+      "goedkoop",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "bloemkool",
+        "amount": 600,
+        "unit": "g"
+      },
+      {
+        "productId": "aardappelen",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "ui",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "groentebouillon",
+        "amount": 1000,
+        "unit": "ml"
+      },
+      {
+        "productId": "brood",
+        "amount": 4,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Snijd groenten.",
+      "Kook in bouillon 20 min.",
+      "Mix glad.",
+      "Serveer met brood."
+    ],
+    "tip": "Romig zonder veel room."
+  },
+  {
+    "id": "r171",
+    "name": "Boerenkool stamppot light",
+    "time": 30,
+    "kcal": 420,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vlees",
+      "goedkoop",
+      "gezond",
+      "comfort",
+      "varken"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "boerenkool_diepvries",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "aardappelen",
+        "amount": 800,
+        "unit": "g"
+      },
+      {
+        "productId": "rookworst",
+        "amount": 350,
+        "unit": "g"
+      },
+      {
+        "productId": "ui",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "melk",
+        "amount": 100,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Kook aardappelen en boerenkool.",
+      "Snijd rookworst.",
+      "Stamp met melk.",
+      "Serveer met worst."
+    ],
+    "tip": "Hollandse klassieker met groenten."
+  },
+  {
+    "id": "r172",
+    "name": "Prei stamppot met gehakt",
+    "time": 30,
+    "kcal": 480,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vlees",
+      "goedkoop",
+      "comfort",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "prei",
+        "amount": 3,
+        "unit": "st"
+      },
+      {
+        "productId": "aardappelen",
+        "amount": 800,
+        "unit": "g"
+      },
+      {
+        "productId": "gehakt_half_om_half",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "ui",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "boter",
+        "amount": 25,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kook aardappelen en prei.",
+      "Bak gehakt met ui.",
+      "Stamp prei-aardappel.",
+      "Serveer met gehakt."
+    ],
+    "tip": "Volkorenboter maakt het voller."
+  },
+  {
+    "id": "r173",
+    "name": "Champignonsoep met brood",
+    "time": 25,
+    "kcal": 380,
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ],
+    "tags": [
+      "vegetarisch",
+      "goedkoop",
+      "gezond",
+      "comfort"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "champignons",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "ui",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "groentebouillon",
+        "amount": 1000,
+        "unit": "ml"
+      },
+      {
+        "productId": "room",
+        "amount": 80,
+        "unit": "ml"
+      },
+      {
+        "productId": "brood",
+        "amount": 4,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Bak champignons en ui.",
+      "Voeg bouillon toe, kook 15 min.",
+      "Mix deels glad, roer room erdoor.",
+      "Serveer met brood."
+    ],
+    "tip": "Aardse smaak, licht en vullend."
+  },
+  {
+    "id": "r174",
+    "name": "Rijstschotel met bonen",
+    "time": 25,
+    "kcal": 450,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vegetarisch",
+      "goedkoop",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "rijst",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "kidneybonen",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "mais",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "paprika",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "tomatensaus",
+        "amount": 300,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Kook rijst.",
+      "Roerbak paprika.",
+      "Voeg bonen, mais en saus toe.",
+      "Serveer over rijst."
+    ],
+    "tip": "Plantaardig eiwit en vezels."
+  },
+  {
+    "id": "r175",
+    "name": "Omelet wrap",
+    "time": 12,
+    "kcal": 400,
+    "mealTypes": [
+      "lunch",
+      "ontbijt"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "goedkoop",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "wraps",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "eieren",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "spinazie",
+        "amount": 100,
+        "unit": "g"
+      },
+      {
+        "productId": "tomaat",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "geraspte_kaas",
+        "amount": 40,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Bak omelet met spinazie.",
+      "Snijd tomaat.",
+      "Vul wrap met omelet en groenten.",
+      "Strooi kaas erover."
+    ],
+    "tip": "Meenemen als lunch."
+  },
+  {
+    "id": "r176",
+    "name": "Yoghurt met appel en noten",
+    "time": 8,
+    "kcal": 340,
+    "mealTypes": [
+      "lunch",
+      "ontbijt"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "goedkoop",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "yoghurt",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "appel",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "walnoten",
+        "amount": 50,
+        "unit": "g"
+      },
+      {
+        "productId": "honing",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Snijd appel in stukjes.",
+      "Schep yoghurt in kommen.",
+      "Top met appel, noten en een beetje honing."
+    ],
+    "tip": "Ook lekker als lichte lunch."
+  },
+  {
+    "id": "r177",
+    "name": "Brood met kaas en peer",
+    "time": 8,
+    "kcal": 380,
+    "mealTypes": [
+      "lunch"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "goedkoop",
+      "kindvriendelijk"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "boterhammen_dik",
+        "amount": 6,
+        "unit": "st"
+      },
+      {
+        "productId": "geraspte_kaas",
+        "amount": 80,
+        "unit": "g"
+      },
+      {
+        "productId": "peer",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Besmeer boterhammen met kaas.",
+      "Snijd peer in plakjes.",
+      "Leg peer op de boterham."
+    ],
+    "tip": "Klassieke Belgische lunchcombinatie."
+  },
+  {
+    "id": "r178",
+    "name": "Salade met appel en walnoten",
+    "time": 12,
+    "kcal": 320,
+    "mealTypes": [
+      "lunch"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "goedkoop",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "gemengde_sla",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "appel",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "walnoten",
+        "amount": 60,
+        "unit": "g"
+      },
+      {
+        "productId": "honing",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Was en scheur sla.",
+      "Snijd appel in reepjes.",
+      "Meng sla, appel en noten.",
+      "Besprenkel met honing."
+    ],
+    "tip": "Voeg feta toe voor meer eiwit."
+  },
+  {
+    "id": "r179",
+    "name": "Wrap met hummus en appel",
+    "time": 10,
+    "kcal": 400,
+    "mealTypes": [
+      "lunch"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "goedkoop",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "wraps",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "hummus",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "appel",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "gemengde_sla",
+        "amount": 100,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Smeer wraps in met hummus.",
+      "Rasp appel grof.",
+      "Beleg met sla en appel.",
+      "Rol strak op."
+    ],
+    "tip": "Zoet-zout werkt verrassend goed."
+  },
+  {
+    "id": "r180",
+    "name": "Couscous salade met sinaasappel",
+    "time": 15,
+    "kcal": 380,
+    "mealTypes": [
+      "lunch"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "goedkoop",
+      "gezond",
+      "gevarieerd"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "couscous",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "sinaasappel",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "komkommer",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "tomaat",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "olijfolie",
+        "amount": 2,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Giet kokend water over couscous, laat wellen.",
+      "Snijd groenten en pel sinaasappel.",
+      "Meng alles met olijfolie.",
+      "Serveer koud of op kamertemperatuur."
+    ],
+    "tip": "Bereid de avond ervoor."
+  },
+  {
+    "id": "r181",
+    "name": "Wrap met banaan en pindakaas",
+    "time": 8,
+    "kcal": 420,
+    "mealTypes": [
+      "lunch"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "goedkoop",
+      "kindvriendelijk"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "wraps",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "pindakaas",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "bananen",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "yoghurt",
+        "amount": 100,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Smeer wraps in met pindakaas.",
+      "Snijd banaan in plakjes.",
+      "Leg banaan op de wrap en rol op.",
+      "Serveer met een lepel yoghurt."
+    ],
+    "tip": "Populair bij kinderen."
+  },
+  {
+    "id": "r182",
+    "name": "Boterham met peer en kaas",
+    "time": 8,
+    "kcal": 360,
+    "mealTypes": [
+      "lunch",
+      "ontbijt"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "boterhammen_dik",
+        "amount": 6,
+        "unit": "st"
+      },
+      {
+        "productId": "peer",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "geraspte_kaas",
+        "amount": 60,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Snijd peer in dunne plakjes.",
+      "Beleg boterhammen met kaas en peer."
+    ],
+    "tip": "Rijpe peer is het lekkerst."
+  },
+  {
+    "id": "r183",
+    "name": "Yoghurt bowl met mandarijn",
+    "time": 8,
+    "kcal": 300,
+    "mealTypes": [
+      "lunch",
+      "ontbijt"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "goedkoop",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "yoghurt",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "mandarijn",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "muesli",
+        "amount": 60,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Pel mandarijnen en verdeel partjes.",
+      "Schep yoghurt in kommen.",
+      "Top met muesli en mandarijn."
+    ],
+    "tip": "Vervang mandarijn door sinaasappel indien gewenst."
+  },
+  {
+    "id": "r184",
+    "name": "Fruitige muesli lunch",
+    "time": 5,
+    "kcal": 350,
+    "mealTypes": [
+      "lunch"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "goedkoop",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "muesli",
+        "amount": 120,
+        "unit": "g"
+      },
+      {
+        "productId": "yoghurt",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "bananen",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "appel",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Snijd banaan en appel.",
+      "Meng muesli met yoghurt.",
+      "Roer fruit erdoor."
+    ],
+    "tip": "Snelle lunch zonder koken."
+  },
+  {
+    "id": "r185",
+    "name": "Omelet met kip en appel",
+    "time": 15,
+    "kcal": 380,
+    "mealTypes": [
+      "ontbijt"
+    ],
+    "tags": [
+      "vlees",
+      "snel",
+      "gezond",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "eieren",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "kipfilet",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "appel",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "spinazie",
+        "amount": 80,
+        "unit": "g"
+      },
+      {
+        "productId": "olijfolie",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Bak kipreepjes in olijfolie gaar en kruid met peper.",
+      "Klop eieren los, voeg spinazie toe.",
+      "Bak omelet in pan, voeg kip toe en vouw dicht.",
+      "Snijd appel in partjes en serveer ernaast."
+    ],
+    "tip": "Appel geeft frisheid zonder extra suiker."
+  },
+  {
+    "id": "r186",
+    "name": "Havermout met kip, ei en peer",
+    "time": 18,
+    "kcal": 410,
+    "mealTypes": [
+      "ontbijt"
+    ],
+    "tags": [
+      "vlees",
+      "gezond",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "havermout",
+        "amount": 140,
+        "unit": "g"
+      },
+      {
+        "productId": "melk",
+        "amount": 400,
+        "unit": "ml"
+      },
+      {
+        "productId": "eieren",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "kipfilet",
+        "amount": 180,
+        "unit": "g"
+      },
+      {
+        "productId": "peer",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook havermout met melk 5 min tot pap.",
+      "Bak kipreepjes kort in de pan.",
+      "Roer geklutste eieren door de warme havermout tot zijdeachtig.",
+      "Snijd peer in blokjes en serveer met kip erover."
+    ],
+    "tip": "Ei door warme havermout = extra eiwit zonder apart bakken."
+  },
+  {
+    "id": "r187",
+    "name": "Boterham met ei, kip en banaan",
+    "time": 12,
+    "kcal": 390,
+    "mealTypes": [
+      "ontbijt"
+    ],
+    "tags": [
+      "vlees",
+      "snel",
+      "gezond",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "brood",
+        "amount": 6,
+        "unit": "st"
+      },
+      {
+        "productId": "eieren",
+        "amount": 3,
+        "unit": "st"
+      },
+      {
+        "productId": "kipfilet",
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "productId": "bananen",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "mosterd",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook eieren 7 min, pel en snijd in plakjes.",
+      "Bak kipreepjes kort met mosterd.",
+      "Rooster brood, beleg met kip en ei.",
+      "Snijd banaan in schijven en leg op de boterham."
+    ],
+    "tip": "Zoet en hartig combineren houdt je langer verzadigd."
+  },
+  {
+    "id": "r188",
+    "name": "Yoghurt bowl met ei, kip en mandarijn",
+    "time": 10,
+    "kcal": 350,
+    "mealTypes": [
+      "ontbijt"
+    ],
+    "tags": [
+      "vlees",
+      "snel",
+      "gezond",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "yoghurt",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "eieren",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "kipfilet",
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "productId": "mandarijn",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "honing",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook eieren hard, snijd in kwarten.",
+      "Bak kipreepjes kort of gebruik restjes van gisteren.",
+      "Schep yoghurt in kom, verdeel kip en ei.",
+      "Pel mandarijnen, leg partjes erop en druppel honing."
+    ],
+    "tip": "Koude kip uit de koelkast werkt prima bij yoghurt."
+  },
+  {
+    "id": "r189",
+    "name": "Muesli met kip, ei en appel",
+    "time": 12,
+    "kcal": 400,
+    "mealTypes": [
+      "ontbijt"
+    ],
+    "tags": [
+      "vlees",
+      "snel",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "muesli",
+        "amount": 120,
+        "unit": "g"
+      },
+      {
+        "productId": "melk",
+        "amount": 300,
+        "unit": "ml"
+      },
+      {
+        "productId": "eieren",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "kipfilet",
+        "amount": 160,
+        "unit": "g"
+      },
+      {
+        "productId": "appel",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Bak kipreepjes goudbruin en kruid licht.",
+      "Kook eieren zacht (6 min), pel en halveer.",
+      "Meng muesli met melk in kom.",
+      "Snijd appel in blokjes, leg kip en ei erop."
+    ],
+    "tip": "Hartige muesli-bowl: ongewoon maar vullend en eiwitrijk."
+  },
+  {
+    "id": "r190",
+    "name": "Ei-muffins met kip en sinaasappel",
+    "time": 20,
+    "kcal": 360,
+    "mealTypes": [
+      "ontbijt"
+    ],
+    "tags": [
+      "vlees",
+      "gezond",
+      "snel",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "eieren",
+        "amount": 6,
+        "unit": "st"
+      },
+      {
+        "productId": "kipfilet",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "spinazie",
+        "amount": 100,
+        "unit": "g"
+      },
+      {
+        "productId": "sinaasappel",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "paprika",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Snijd kip en paprika klein, bak kort.",
+      "Klop eieren, meng met spinazie en kip.",
+      "Vul muffinvormpjes, bak 15 min op 180°C.",
+      "Serveer met sinaasappelpartjes."
+    ],
+    "tip": "Maak op zondag 6 stuks voor de week."
+  },
+  {
+    "id": "r191",
+    "name": "Warme haver met ei, kip en peer",
+    "time": 15,
+    "kcal": 370,
+    "mealTypes": [
+      "ontbijt"
+    ],
+    "tags": [
+      "vlees",
+      "gezond",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "havermout",
+        "amount": 120,
+        "unit": "g"
+      },
+      {
+        "productId": "melk",
+        "amount": 350,
+        "unit": "ml"
+      },
+      {
+        "productId": "eieren",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "kipfilet",
+        "amount": 170,
+        "unit": "g"
+      },
+      {
+        "productId": "peer",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "kaneel",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook havermout met melk en kaneel.",
+      "Bak kipreepjes en snijd klein.",
+      "Spoel eieren in de pan (gepocheerd) of bak spiegelei.",
+      "Snijd peer, serveer alles in een kom."
+    ],
+    "tip": "Peer en kaneel maken dit ontbijt zoet-zacht."
+  },
+  {
+    "id": "r192",
+    "name": "Kip-ei salade met appel",
+    "time": 18,
+    "kcal": 420,
+    "mealTypes": [
+      "lunch"
+    ],
+    "tags": [
+      "vlees",
+      "gezond",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kipfilet",
+        "amount": 350,
+        "unit": "g"
+      },
+      {
+        "productId": "eieren",
+        "amount": 3,
+        "unit": "st"
+      },
+      {
+        "productId": "sla",
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "productId": "appel",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "komkommer",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "olijfolie",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Grill kip, snijd in reepjes.",
+      "Kook eieren hard, snijd in kwarten.",
+      "Meng sla, komkommer en appelblokjes.",
+      "Leg kip en ei erop, besprenkel met olijfolie."
+    ],
+    "tip": "Appel in salade = klassiek Belgisch-fris."
+  },
+  {
+    "id": "r193",
+    "name": "Kip couscous met ei",
+    "time": 22,
+    "kcal": 480,
+    "mealTypes": [
+      "lunch"
+    ],
+    "tags": [
+      "vlees",
+      "gezond",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kipfilet",
+        "amount": 350,
+        "unit": "g"
+      },
+      {
+        "productId": "eieren",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "couscous",
+        "amount": 250,
+        "unit": "g"
+      },
+      {
+        "productId": "paprika",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "courgette",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "citroen",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Bak kipreepjes met paprika en courgette.",
+      "Giet kokend water over couscous, laat 5 min staan.",
+      "Kook eieren zacht, halveer.",
+      "Meng couscous met groenten en kip, serveer met ei en citroen."
+    ],
+    "tip": "Couscous is klaar terwijl de kip bakt."
+  },
+  {
+    "id": "r194",
+    "name": "Komkommer-kip bowl met ei",
+    "time": 15,
+    "kcal": 400,
+    "mealTypes": [
+      "lunch"
+    ],
+    "tags": [
+      "vlees",
+      "gezond",
+      "snel",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kipfilet",
+        "amount": 320,
+        "unit": "g"
+      },
+      {
+        "productId": "eieren",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "komkommer",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "rijst",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "sojasaus",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook rijst volgens verpakking.",
+      "Bak kipreepjes met sojasaus.",
+      "Snijd komkommer in halve maantjes.",
+      "Bak eieren spiegelei, serveer bowl met rijst, kip en ei."
+    ],
+    "tip": "Lichte lunch die toch goed vult."
+  },
+  {
+    "id": "r195",
+    "name": "Kip broccoli lunch met ei",
+    "time": 20,
+    "kcal": 440,
+    "mealTypes": [
+      "lunch"
+    ],
+    "tags": [
+      "vlees",
+      "gezond",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kipfilet",
+        "amount": 350,
+        "unit": "g"
+      },
+      {
+        "productId": "eieren",
+        "amount": 3,
+        "unit": "st"
+      },
+      {
+        "productId": "broccoli",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "wortel",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "olijfolie",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Snijd broccoli en wortel, stoom 8 min.",
+      "Bak kipreepjes in olijfolie.",
+      "Kook eieren hard, pel en halveer.",
+      "Serveer groenten met kip en ei."
+    ],
+    "tip": "Veel groenten, weinig koolhydraten."
+  },
+  {
+    "id": "r196",
+    "name": "Lichte kip pasta met ei",
+    "time": 25,
+    "kcal": 500,
+    "mealTypes": [
+      "lunch"
+    ],
+    "tags": [
+      "vlees",
+      "pasta",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kipfilet",
+        "amount": 350,
+        "unit": "g"
+      },
+      {
+        "productId": "eieren",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "penne",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "tomaten",
+        "amount": 3,
+        "unit": "st"
+      },
+      {
+        "productId": "spinazie",
+        "amount": 100,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kook penne al dente.",
+      "Bak kipreepjes, voeg tomaten en spinazie toe.",
+      "Klop eieren los, roer door warme pasta (vlam uit).",
+      "Meng met kip voor romige saus zonder room."
+    ],
+    "tip": "Ei maakt de saus romig zonder zware room."
+  },
+  {
+    "id": "r197",
+    "name": "Kip rijst bowl met ei",
+    "time": 22,
+    "kcal": 470,
+    "mealTypes": [
+      "lunch"
+    ],
+    "tags": [
+      "vlees",
+      "gezond",
+      "snel",
+      "aziatisch"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kipfilet",
+        "amount": 350,
+        "unit": "g"
+      },
+      {
+        "productId": "eieren",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "rijst",
+        "amount": 250,
+        "unit": "g"
+      },
+      {
+        "productId": "paprika",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "sojasaus",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "sesamolie",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook rijst.",
+      "Bak kip met paprika in sesamolie en sojasaus.",
+      "Bak eieren als roerei.",
+      "Serveer rijst met kip en ei in kom."
+    ],
+    "tip": "Restjes rijst van gisteren? Nog lekkerder."
+  },
+  {
+    "id": "r198",
+    "name": "Spinazie-omelet wrap met kip",
+    "time": 18,
+    "kcal": 410,
+    "mealTypes": [
+      "lunch"
+    ],
+    "tags": [
+      "vlees",
+      "gezond",
+      "snel",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kipfilet",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "eieren",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "spinazie",
+        "amount": 120,
+        "unit": "g"
+      },
+      {
+        "productId": "brood",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "tomaten",
+        "amount": 2,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Bak kipreepjes gaar.",
+      "Maak omelet met spinazie, snijd in repen.",
+      "Rooster brood of gebruik zachte boterham.",
+      "Rol omelet en kip in brood met tomaat."
+    ],
+    "tip": "Handig mee te nemen naar kantoor."
+  },
+  {
+    "id": "r199",
+    "name": "Kip ovenschotel met ei en groenten",
+    "time": 40,
+    "kcal": 520,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vlees",
+      "gezond",
+      "comfort"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kipfilet",
+        "amount": 450,
+        "unit": "g"
+      },
+      {
+        "productId": "eieren",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "courgette",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "paprika",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "tomaten",
+        "amount": 3,
+        "unit": "st"
+      },
+      {
+        "productId": "olijfolie",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Snijd kip en groenten, meng met olijfolie.",
+      "Leg in ovenschaal, bak 25 min op 190°C.",
+      "Maak kuiltjes, breek eieren erin.",
+      "Bak nog 10 min tot ei gestold is."
+    ],
+    "tip": "Alles in één schaal — weinig afwas."
+  },
+  {
+    "id": "r200",
+    "name": "Gegrilde kip met ei-fried rice",
+    "time": 30,
+    "kcal": 540,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vlees",
+      "gezond",
+      "aziatisch"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kipfilet",
+        "amount": 450,
+        "unit": "g"
+      },
+      {
+        "productId": "eieren",
+        "amount": 3,
+        "unit": "st"
+      },
+      {
+        "productId": "rijst",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "wortel",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "sojasaus",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "sesamolie",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook rijst, laat afkoelen.",
+      "Grill kip, snijd in blokjes.",
+      "Roerbak rijst met wortel, voeg losgeklopte eieren toe.",
+      "Meng kip erdoor, kruid met sojasaus."
+    ],
+    "tip": "Gebruik koude rijst voor betere fried rice."
+  },
+  {
+    "id": "r201",
+    "name": "Kip curry light met ei",
+    "time": 35,
+    "kcal": 490,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vlees",
+      "gezond",
+      "comfort"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kipfilet",
+        "amount": 450,
+        "unit": "g"
+      },
+      {
+        "productId": "eieren",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "rijst",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "paprika",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "tomaten",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "yoghurt",
+        "amount": 150,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Bak kipblokjes met paprika.",
+      "Voeg tomaten toe, sudder 15 min.",
+      "Roer yoghurt erdoor voor milde curry.",
+      "Kook eieren hard, serveer curry met rijst en ei."
+    ],
+    "tip": "Yoghurt in plaats van room = lichter maar romig."
+  },
+  {
+    "id": "r202",
+    "name": "Kip roerbak met ei en groenten",
+    "time": 25,
+    "kcal": 460,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vlees",
+      "gezond",
+      "snel",
+      "aziatisch"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kipfilet",
+        "amount": 450,
+        "unit": "g"
+      },
+      {
+        "productId": "eieren",
+        "amount": 3,
+        "unit": "st"
+      },
+      {
+        "productId": "broccoli",
+        "amount": 350,
+        "unit": "g"
+      },
+      {
+        "productId": "paprika",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "sojasaus",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "rijst",
+        "amount": 250,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kook rijst.",
+      "Bak kipreepjes, voeg broccoli en paprika toe.",
+      "Schuif opzij, roerbak ei in dezelfde pan.",
+      "Meng alles met sojasaus en serveer op rijst."
+    ],
+    "tip": "Alles in één wokpan klaar."
+  },
+  {
+    "id": "r203",
+    "name": "Kip stoof met groenten en ei",
+    "time": 45,
+    "kcal": 510,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vlees",
+      "gezond",
+      "comfort"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kipfilet",
+        "amount": 450,
+        "unit": "g"
+      },
+      {
+        "productId": "eieren",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "wortel",
+        "amount": 3,
+        "unit": "st"
+      },
+      {
+        "productId": "aardappelen",
+        "amount": 600,
+        "unit": "g"
+      },
+      {
+        "productId": "ui",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "kippenbouillon",
+        "amount": 500,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Bak kip en ui aan in pan.",
+      "Voeg wortel, aardappel en bouillon toe.",
+      "Stoof 30 min op laag vuur.",
+      "Kook eieren hard, serveer erbij."
+    ],
+    "tip": "Klassiek stoofpot-gevoel, maar met mager kip."
+  },
+  {
+    "id": "r204",
+    "name": "Kip paprika schotel met ei",
+    "time": 35,
+    "kcal": 480,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vlees",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kipfilet",
+        "amount": 450,
+        "unit": "g"
+      },
+      {
+        "productId": "eieren",
+        "amount": 3,
+        "unit": "st"
+      },
+      {
+        "productId": "paprika",
+        "amount": 3,
+        "unit": "st"
+      },
+      {
+        "productId": "ui",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "tomaten",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "rijst",
+        "amount": 250,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Snijd paprika, bak met ui en kip.",
+      "Voeg tomaten toe, sudder 15 min.",
+      "Klop eieren los, giet over schotel, dek af 5 min.",
+      "Serveer met rijst."
+    ],
+    "tip": "Ei bindt de saus licht en extra eiwit."
+  },
+  {
+    "id": "r205",
+    "name": "Citroenkip uit de oven met ei salade",
+    "time": 40,
+    "kcal": 500,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vlees",
+      "gezond",
+      "gevarieerd"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kipfilet",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "eieren",
+        "amount": 3,
+        "unit": "st"
+      },
+      {
+        "productId": "citroen",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "sla",
+        "amount": 120,
+        "unit": "g"
+      },
+      {
+        "productId": "komkommer",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "aardappelen",
+        "amount": 500,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Marineer kip met citroensap, bak 25 min op 200°C.",
+      "Kook aardappelen en eieren hard.",
+      "Meng sla en komkommer met citroendressing.",
+      "Serveer kip met aardappel, ei en salade."
+    ],
+    "tip": "Citroen maakt kip fris zonder zware saus."
+  },
+  {
+    "id": "r206",
+    "name": "Boterham met ei",
+    "time": 10,
+    "kcal": 320,
+    "mealTypes": [
+      "ontbijt"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "goedkoop",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "boterhammen_dik",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "eieren",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "boter",
+        "amount": 15,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Bak eieren als spiegelei.",
+      "Beleg boterhammen met boter en ei."
+    ],
+    "tip": "Peper en zout volstaan."
+  },
+  {
+    "id": "r207",
+    "name": "Yoghurt met muesli",
+    "time": 5,
+    "kcal": 300,
+    "mealTypes": [
+      "ontbijt"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "goedkoop",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "yoghurt",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "muesli",
+        "amount": 80,
+        "unit": "g"
+      },
+      {
+        "productId": "bananen",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Schep yoghurt in kom.",
+      "Meng muesli en plakjes banaan erdoor."
+    ],
+    "tip": "Ook lekker met appel."
+  },
+  {
+    "id": "r208",
+    "name": "Tosti kaas",
+    "time": 8,
+    "kcal": 380,
+    "mealTypes": [
+      "ontbijt",
+      "lunch"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "goedkoop",
+      "kindvriendelijk"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "boterhammen_dik",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "geraspte_kaas",
+        "amount": 60,
+        "unit": "g"
+      },
+      {
+        "productId": "boter",
+        "amount": 10,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Beleg brood met kaas.",
+      "Boter buitenkant en gril goudbruin."
+    ],
+    "tip": "Tosti-ijzer of pan volstaat."
+  },
+  {
+    "id": "r209",
+    "name": "Havermout met kaneel",
+    "time": 10,
+    "kcal": 290,
+    "mealTypes": [
+      "ontbijt"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "goedkoop",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "havermout",
+        "amount": 100,
+        "unit": "g"
+      },
+      {
+        "productId": "melk",
+        "amount": 300,
+        "unit": "ml"
+      },
+      {
+        "productId": "appel",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook havermout met melk 5 min.",
+      "Snijd appel en roer erdoor."
+    ],
+    "tip": "Goedkoop en vullend."
+  },
+  {
+    "id": "r210",
+    "name": "Kipboterham",
+    "time": 12,
+    "kcal": 360,
+    "mealTypes": [
+      "ontbijt",
+      "lunch"
+    ],
+    "tags": [
+      "vlees",
+      "snel",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "boterhammen_dik",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "kipfilet",
+        "amount": 120,
+        "unit": "g"
+      },
+      {
+        "productId": "boter",
+        "amount": 10,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Bak kipreepjes gaar.",
+      "Beleg boterhammen met kip."
+    ],
+    "tip": "Ook lekker met mosterd."
+  },
+  {
+    "id": "r211",
+    "name": "Omelet met kaas",
+    "time": 12,
+    "kcal": 340,
+    "mealTypes": [
+      "ontbijt",
+      "lunch"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "eieren",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "geraspte_kaas",
+        "amount": 40,
+        "unit": "g"
+      },
+      {
+        "productId": "melk",
+        "amount": 50,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Klop eieren met melk.",
+      "Bak omelet en strooi kaas erover."
+    ],
+    "tip": "Dek af zodat kaas smelt."
+  },
+  {
+    "id": "r212",
+    "name": "Tomatensoep met brood",
+    "time": 20,
+    "kcal": 320,
+    "mealTypes": [
+      "lunch"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "goedkoop",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "tomatensaus",
+        "amount": 400,
+        "unit": "ml"
+      },
+      {
+        "productId": "ui",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "boterhammen_dik",
+        "amount": 4,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Fruit ui, voeg tomatensaus toe en verwarm.",
+      "Serveer met brood."
+    ],
+    "tip": "Basilicum als je hebt."
+  },
+  {
+    "id": "r213",
+    "name": "Wrap met kaas en sla",
+    "time": 10,
+    "kcal": 350,
+    "mealTypes": [
+      "lunch"
+    ],
+    "tags": [
+      "vegetarisch",
+      "snel",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "wraps",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "geraspte_kaas",
+        "amount": 50,
+        "unit": "g"
+      },
+      {
+        "productId": "sla",
+        "amount": 80,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Beleg wraps met kaas en sla.",
+      "Rol op en serveer."
+    ],
+    "tip": "Tomatensaus maakt het natter."
+  },
+  {
+    "id": "r214",
+    "name": "Kip wrap simpel",
+    "time": 15,
+    "kcal": 400,
+    "mealTypes": [
+      "lunch"
+    ],
+    "tags": [
+      "vlees",
+      "snel",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "wraps",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "kipfilet",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "sla",
+        "amount": 60,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Bak kipreepjes.",
+      "Vul wraps met kip en sla."
+    ],
+    "tip": "Yoghurtdressing past erbij."
+  },
+  {
+    "id": "r215",
+    "name": "Linzensoep klein",
+    "time": 25,
+    "kcal": 310,
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ],
+    "tags": [
+      "vegetarisch",
+      "goedkoop",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "rode_linzen",
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "productId": "ui",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "knoflook",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Fruit ui en knoflook.",
+      "Voeg linzen en water toe, kook 20 min."
+    ],
+    "tip": "Komijn geeft extra smaak."
+  },
+  {
+    "id": "r216",
+    "name": "Pasta met tomatensaus",
+    "time": 20,
+    "kcal": 420,
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ],
+    "tags": [
+      "vegetarisch",
+      "pasta",
+      "goedkoop",
+      "kindvriendelijk"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "penne",
+        "amount": 250,
+        "unit": "g"
+      },
+      {
+        "productId": "tomatensaus",
+        "amount": 400,
+        "unit": "ml"
+      },
+      {
+        "productId": "geraspte_kaas",
+        "amount": 30,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kook pasta.",
+      "Verwarm tomatensaus en meng erdoor."
+    ],
+    "tip": "Simpel en kindvriendelijk."
+  },
+  {
+    "id": "r217",
+    "name": "Rijst met ei en groente",
+    "time": 18,
+    "kcal": 380,
+    "mealTypes": [
+      "lunch"
+    ],
+    "tags": [
+      "vegetarisch",
+      "goedkoop",
+      "aziatisch"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "rijst",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "eieren",
+        "amount": 2,
+        "unit": "st"
+      },
+      {
+        "productId": "wortelen",
+        "amount": 150,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kook rijst.",
+      "Roerbak wortel en ei, meng met rijst."
+    ],
+    "tip": "Sojasaus erbij werkt goed."
+  },
+  {
+    "id": "r218",
+    "name": "Kippensoep licht",
+    "time": 25,
+    "kcal": 340,
+    "mealTypes": [
+      "lunch"
+    ],
+    "tags": [
+      "vlees",
+      "goedkoop",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kipfilet",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "wortelen",
+        "amount": 150,
+        "unit": "g"
+      },
+      {
+        "productId": "ui",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook kip met groente in water 20 min.",
+      "Snijd kip en serveer als lichte soep."
+    ],
+    "tip": "Noodles erbij maakt het vullender."
+  },
+  {
+    "id": "r219",
+    "name": "Aardappelpuree met wortelen",
+    "time": 25,
+    "kcal": 380,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vegetarisch",
+      "goedkoop",
+      "comfort",
+      "kindvriendelijk"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "aardappelen",
+        "amount": 600,
+        "unit": "g"
+      },
+      {
+        "productId": "wortelen",
+        "amount": 200,
+        "unit": "g"
+      },
+      {
+        "productId": "melk",
+        "amount": 100,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Kook aardappelen en wortelen.",
+      "Stamp met melk tot puree."
+    ],
+    "tip": "Klassiek en goedkoop."
+  },
+  {
+    "id": "r220",
+    "name": "Rijst met kip en doperwten",
+    "time": 25,
+    "kcal": 450,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vlees",
+      "goedkoop",
+      "kindvriendelijk"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "rijst",
+        "amount": 250,
+        "unit": "g"
+      },
+      {
+        "productId": "kipfilet",
+        "amount": 250,
+        "unit": "g"
+      },
+      {
+        "productId": "doperwten",
+        "amount": 150,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kook rijst.",
+      "Bak kip, voeg doperwten toe en serveer op rijst."
+    ],
+    "tip": "Sojasaus voor extra smaak."
+  },
+  {
+    "id": "r221",
+    "name": "Penne met kaassaus",
+    "time": 22,
+    "kcal": 480,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vegetarisch",
+      "pasta",
+      "goedkoop",
+      "comfort",
+      "kindvriendelijk"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "penne",
+        "amount": 250,
+        "unit": "g"
+      },
+      {
+        "productId": "melk",
+        "amount": 200,
+        "unit": "ml"
+      },
+      {
+        "productId": "geraspte_kaas",
+        "amount": 80,
+        "unit": "g"
+      }
+    ],
+    "steps": [
+      "Kook penne.",
+      "Meng met warme melk en kaas."
+    ],
+    "tip": "Peper en nootmuskaat erbij."
+  },
+  {
+    "id": "r222",
+    "name": "Omelet met aardappelen",
+    "time": 20,
+    "kcal": 420,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vegetarisch",
+      "goedkoop",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "aardappelen",
+        "amount": 400,
+        "unit": "g"
+      },
+      {
+        "productId": "eieren",
+        "amount": 4,
+        "unit": "st"
+      },
+      {
+        "productId": "ui",
+        "amount": 1,
+        "unit": "st"
+      }
+    ],
+    "steps": [
+      "Kook aardappelblokjes.",
+      "Bak omelet met ui en meng aardappelen erdoor."
+    ],
+    "tip": "Spaanse stijl, snel klaar."
+  },
+  {
+    "id": "r223",
+    "name": "Penne met tonijn",
+    "time": 18,
+    "kcal": 440,
+    "mealTypes": [
+      "lunch",
+      "avondmaal"
+    ],
+    "tags": [
+      "vis",
+      "pasta",
+      "goedkoop",
+      "snel"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "penne",
+        "amount": 250,
+        "unit": "g"
+      },
+      {
+        "productId": "tonijn_blik",
+        "amount": 1,
+        "unit": "st"
+      },
+      {
+        "productId": "tomatensaus",
+        "amount": 200,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Kook penne.",
+      "Meng met tonijn en warme tomatensaus."
+    ],
+    "tip": "Kappertjes geven pit."
+  },
+  {
+    "id": "r224",
+    "name": "Stamppot spinazie licht",
+    "time": 28,
+    "kcal": 400,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vegetarisch",
+      "goedkoop",
+      "gezond"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "aardappelen",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "productId": "spinazie",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "melk",
+        "amount": 80,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Kook aardappelen.",
+      "Stamp met spinazie en melk."
+    ],
+    "tip": "Nootmuskaat erover."
+  },
+  {
+    "id": "r225",
+    "name": "Kipgehakt met rijst",
+    "time": 22,
+    "kcal": 460,
+    "mealTypes": [
+      "avondmaal"
+    ],
+    "tags": [
+      "vlees",
+      "goedkoop"
+    ],
+    "kid": true,
+    "ingredients": [
+      {
+        "productId": "kipfilet",
+        "amount": 300,
+        "unit": "g"
+      },
+      {
+        "productId": "rijst",
+        "amount": 250,
+        "unit": "g"
+      },
+      {
+        "productId": "tomatensaus",
+        "amount": 150,
+        "unit": "ml"
+      }
+    ],
+    "steps": [
+      "Hak kip fijn en bak rul.",
+      "Serveer op rijst met tomatensaus."
+    ],
+    "tip": "Goedkoper dan gehakt, zelfde idee."
   }
 ]

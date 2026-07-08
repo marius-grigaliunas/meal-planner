@@ -1,5 +1,17 @@
-import { getFuelDefaults, buildCarbuUrl } from '../core/fuel.js';
+import { getFuelDefaults, buildCarbuUrl, calcFuelCost } from '../core/fuel.js';
 import { loadState, updateSettings } from '../core/storage.js';
+
+const OPTIMIZE_HINTS = {
+  price: 'We kiezen eenvoudige, goedkope maaltijden binnen je budget incl. rit.',
+  speed: 'We kiezen snelle maaltijden die binnen je budget incl. rit passen.',
+  taste: 'We kiezen gevarieerde, smakelijke maaltijden binnen je budget incl. rit.',
+};
+
+const PER_MEAL_RANGE = {
+  price: [2.8, 4.5],
+  speed: [3.2, 5.5],
+  taste: [4.0, 7.0],
+};
 
 export function readSettingsFromForm() {
   const state = loadState();
@@ -20,6 +32,10 @@ export function readSettingsFromForm() {
   if (!s.prefs.length) s.prefs = ['gevarieerd'];
 
   s.budget = +(document.getElementById('inp-budget')?.value) || 100;
+
+  const optimizePill = document.querySelector('.pill[data-g="optimize"].on');
+  s.optimize = optimizePill?.dataset.v || s.optimize || 'price';
+
   s.city = document.getElementById('inp-city')?.value?.trim() || 'Kallo';
   s.postcode = document.getElementById('inp-postcode')?.value?.trim() || '9120';
   s.dist = +(document.getElementById('inp-dist')?.value) || 16;
@@ -62,6 +78,9 @@ export function restoreFormFromSettings() {
   document.querySelectorAll('.pill[data-g="fuel"]').forEach((p) => {
     p.classList.toggle('on', p.dataset.v === s.fuel);
   });
+  document.querySelectorAll('.pill[data-g="optimize"]').forEach((p) => {
+    p.classList.toggle('on', p.dataset.v === (s.optimize || 'price'));
+  });
 
   const budget = document.getElementById('inp-budget');
   if (budget) budget.value = s.budget;
@@ -74,10 +93,16 @@ export function restoreFormFromSettings() {
 
   updateFuelFields(s.fuel, s);
   updateBudgetTip(s);
+  updateOptimizeHint(s.optimize || 'price');
   updateCarbuLink(s);
 
   const cg = document.getElementById('tog-cg');
   if (cg) cg.classList.toggle('on', s.collectGo);
+}
+
+export function updateOptimizeHint(optimize) {
+  const hint = document.getElementById('budget-hint');
+  if (hint) hint.textContent = OPTIMIZE_HINTS[optimize] || OPTIMIZE_HINTS.price;
 }
 
 export function updateBudgetTip(settings) {
@@ -87,9 +112,33 @@ export function updateBudgetTip(settings) {
     settings.peuter * 0.4 +
     settings.kleuter * 0.6 +
     settings.kind * 0.8;
+  const mealTypes = settings.meals?.length ? settings.meals : ['avondmaal'];
+  const mealsPerWeek = mealTypes.length * 7;
+  const optimize = settings.optimize || 'price';
+  const [low, high] = PER_MEAL_RANGE[optimize] || PER_MEAL_RANGE.price;
+  const fuel = calcFuelCost(
+    settings.dist || 16,
+    settings.fuel || 'benzine',
+    settings.fuelPricePerLiter ?? getFuelDefaults(settings.fuel).price,
+    settings.fuelConsumption ?? getFuelDefaults(settings.fuel).consumption,
+  );
+  const groceryLow = Math.round((eq * mealsPerWeek * low) / 2);
+  const groceryHigh = Math.round((eq * mealsPerWeek * high) / 2);
+  const totalLow = Math.round(groceryLow + fuel);
+  const totalHigh = Math.round(groceryHigh + fuel);
+
   const tip = document.getElementById('budget-tip');
   if (tip) {
-    tip.textContent = `Tip: voor jouw gezin is €${Math.round(eq * 28)}–€${Math.round(eq * 48)}/week realistisch.`;
+    let text =
+      `Tip: voor jouw gezin is €${totalLow}–€${totalHigh}/week realistisch (incl. ~€${fuel.toFixed(2)} rit).`;
+    const prefs = settings.prefs || [];
+    const wantsMeat = prefs.includes('vlees') || prefs.includes('vis');
+    const groceryBudget = Math.max(0, (settings.budget || 100) - fuel);
+    if (wantsMeat && mealTypes.length >= 3 && groceryBudget < 95) {
+      text +=
+        ' Met dit budget en drie maaltijden per dag zijn er weinig vlees- of visgerechten mogelijk — overweeg een hoger budget of minder maaltijden.';
+    }
+    tip.textContent = text;
   }
 }
 
@@ -139,6 +188,10 @@ export function bindWizardControls(handlers) {
 
   document.querySelectorAll('.pill[data-g="fuel"]').forEach((pill) => {
     pill.addEventListener('click', () => handlers.setFuel(pill));
+  });
+
+  document.querySelectorAll('.pill[data-g="optimize"]').forEach((pill) => {
+    pill.addEventListener('click', () => handlers.setOptimize(pill));
   });
 
   document.getElementById('tog-cg')?.addEventListener('click', function () {

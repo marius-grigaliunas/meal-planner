@@ -13,13 +13,54 @@ export function scaleAmount(amount, scale, unit) {
   return +(amount * scale).toFixed(0);
 }
 
-export function aggregateShopping(meals, products, scale) {
+/** How many store packs to buy for a scaled ingredient amount. */
+export function packsForIngredient(ing, scaled, product) {
+  if (!product) return 1;
+  const packUnit = product.packUnit || product.unit || 'st';
+  const packAmount = product.packAmount || 1;
+
+  if (ing.unit === 'st') {
+    if (packUnit === 'st') return Math.max(1, Math.ceil(scaled / packAmount));
+    return Math.max(1, Math.ceil(scaled));
+  }
+
+  if (packUnit === 'g' || packUnit === 'ml') {
+    return Math.max(1, Math.ceil(scaled / packAmount));
+  }
+
+  // Recipe uses weight/volume but product is sold per piece (sla, pot, bundle).
+  const assumedPerPack =
+    product.category === 'Sauzen & Kruiden' || product.category === 'Zuivel & Eieren' ? 500 : 400;
+  return Math.max(1, Math.ceil(scaled / assumedPerPack));
+}
+
+function packsForPurchase(totalAmount, unit, product) {
+  if (!product) return 1;
+  const packUnit = product.packUnit || product.unit || 'st';
+  const packAmount = product.packAmount || 1;
+
+  if (unit === 'st' && packUnit === 'st') {
+    return Math.max(1, Math.ceil(totalAmount / packAmount));
+  }
+  if ((unit === 'g' || unit === 'ml') && (packUnit === 'g' || packUnit === 'ml')) {
+    return Math.max(1, Math.ceil(totalAmount / packAmount));
+  }
+  if (unit === 'g' || unit === 'ml') {
+    const assumedPerPack =
+      product.category === 'Sauzen & Kruiden' || product.category === 'Zuivel & Eieren' ? 500 : 400;
+    return Math.max(1, Math.ceil(totalAmount / assumedPerPack));
+  }
+  return Math.max(1, Math.ceil(totalAmount));
+}
+
+export function aggregateShopping(meals, products, defaultScale) {
   /** @type {Record<string, { productId: string, totalAmount: number, unit: string }>} */
   const totals = {};
 
   for (const meal of meals) {
+    const mealScale = meal.scale ?? defaultScale;
     for (const ing of meal.ingredients) {
-      const scaled = scaleAmount(ing.amount, scale, ing.unit);
+      const scaled = scaleAmount(ing.amount, mealScale, ing.unit);
       if (!totals[ing.productId]) {
         totals[ing.productId] = { productId: ing.productId, totalAmount: 0, unit: ing.unit };
       }
@@ -43,19 +84,10 @@ export function aggregateShopping(meals, products, scale) {
 }
 
 function toShoppingLine(productId, totalAmount, unit, product) {
-  let packsNeeded = 1;
+  const packsNeeded = packsForPurchase(totalAmount, unit, product);
   let displayQty = product.packLabel;
-
-  if (unit === 'st' || product.packUnit === 'st') {
-    packsNeeded = Math.ceil(totalAmount);
-    displayQty = packsNeeded === 1 ? product.packLabel : `${packsNeeded}× ${product.name}`;
-  } else if (product.packUnit === 'g' || product.packUnit === 'ml') {
-    packsNeeded = Math.ceil(totalAmount / product.packAmount);
-    if (packsNeeded <= 1) {
-      displayQty = product.packLabel;
-    } else {
-      displayQty = `${packsNeeded}× ${product.packLabel}`;
-    }
+  if (packsNeeded > 1) {
+    displayQty = `${packsNeeded}× ${product.packLabel}`;
   }
 
   const price = +(packsNeeded * product.price).toFixed(2);
@@ -106,9 +138,7 @@ export function calcMealCost(meal, products, scale) {
     const product = products[ing.productId];
     if (!product) return { ...ing, name: ing.productId, qty: '', price: 0 };
     const scaled = scaleAmount(ing.amount, scale, ing.unit);
-    let packs = 1;
-    if (ing.unit === 'st') packs = Math.ceil(scaled);
-    else packs = Math.ceil(scaled / product.packAmount);
+    const packs = packsForIngredient(ing, scaled, product);
     const price = +(packs * product.price).toFixed(2);
     total += price;
     const qtyLabel =
@@ -122,9 +152,21 @@ export function calcMealCost(meal, products, scale) {
       name: product.name,
       qty: qtyLabel,
       price,
+      amount: ing.amount,
+      unit: ing.unit,
     };
   });
   return { ingredients, totalPrice: +total.toFixed(2) };
+}
+
+/** Per-recipe meal cost at baseline scale (2 adults). */
+export function buildRecipeCostIndex(recipes, products) {
+  const scale = 1;
+  const index = {};
+  for (const recipe of recipes) {
+    index[recipe.id] = calcMealCost(recipe, products, scale).totalPrice;
+  }
+  return index;
 }
 
 export function shoppingTotal(shoppingList, pantryChecked = []) {
