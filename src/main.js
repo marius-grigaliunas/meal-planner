@@ -26,7 +26,7 @@ import {
   bindWizardControls,
 } from './ui/wizard.js';
 import { renderResults, refreshShopTotal, resetCurrentDay, setPantryToggleHandler, setPlanEditHandler } from './ui/results.js';
-import { openShareModal, closeShareModal, closeModal, closeRecipeModal } from './ui/recipeModal.js';
+import { openShareModal, closeShareModal, closeModal, closeRecipeModal, openPlanActionsModal, closePlanActionsModal } from './ui/recipeModal.js';
 import { sharePlan, copyShoppingList } from './ui/share.js';
 import {
   slotKey,
@@ -189,6 +189,8 @@ function shuffleMenu() {
       btn.classList.remove('done');
     }, 2000);
   }
+  closePlanActionsModal();
+  showToast('Nieuw menu geladen');
   document.getElementById('res-scroll').scrollTop = 0;
 }
 
@@ -376,6 +378,22 @@ function bindResultsActions() {
       applyPlanEdit({ action: 'regenerateUnlocked' });
     };
   }
+  const planMenuBtn = document.getElementById('btn-plan-menu');
+  if (planMenuBtn) {
+    planMenuBtn.onclick = openPlanActionsModal;
+  }
+  const sheetRegen = document.getElementById('sheet-regen-unlocked');
+  if (sheetRegen) {
+    sheetRegen.onclick = () => {
+      if (sheetRegen.disabled) return;
+      closePlanActionsModal();
+      applyPlanEdit({ action: 'regenerateUnlocked' });
+    };
+  }
+  const sheetShuffle = document.getElementById('sheet-shuffle');
+  if (sheetShuffle) {
+    sheetShuffle.onclick = shuffleMenu;
+  }
   document.getElementById('btn-lock-day')?.addEventListener('click', () => {
     const di = DAYS.indexOf(document.querySelector('.day-chip.on')?.dataset.day || 'Maandag');
     applyPlanEdit({ action: 'lockDay', dayIndex: di });
@@ -439,6 +457,9 @@ function bindGlobalEvents() {
   });
   document.getElementById('modal-share')?.addEventListener('click', (e) => {
     if (e.target.id === 'modal-share') closeShareModal();
+  });
+  document.getElementById('modal-plan-actions')?.addEventListener('click', (e) => {
+    if (e.target.id === 'modal-plan-actions') closePlanActionsModal();
   });
 
   document.getElementById('btn-generate')?.addEventListener('click', generate);

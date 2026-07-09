@@ -53,6 +53,14 @@ export function closeShareModal() {
   document.getElementById('modal-share').classList.remove('show');
 }
 
+export function openPlanActionsModal() {
+  document.getElementById('modal-plan-actions')?.classList.add('show');
+}
+
+export function closePlanActionsModal() {
+  document.getElementById('modal-plan-actions')?.classList.remove('show');
+}
+
 export function closeModal(id) {
   document.getElementById(id)?.classList.remove('show');
 }

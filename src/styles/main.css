@@ -88,10 +88,11 @@ html,body{height:100%;overflow:hidden;background:#FAF7F2;font-family:system-ui,-
 .regen-btn:disabled{opacity:.45;cursor:not-allowed}
 .regen-btn:not(:disabled):active,.shuffle-btn:active{transform:scale(.96)}
 .shuffle-btn{border:1.5px solid #E8600A;background:#fff;color:#E8600A}
+.plan-menu-btn{display:none;height:35px;padding:0 12px;border-radius:50px;border:1.5px solid #E8600A;background:#fff;color:#E8600A;font-family:inherit;font-size:.72rem;font-weight:700;cursor:pointer;align-items:center;justify-content:center;flex-shrink:0}
 .shuffle-btn.done{background:#2D6B3E;border-color:#2D6B3E;color:#fff}
 @media (max-width:480px){
-  .plan-action-lbl{display:none}
-  .plan-action-btn{width:35px;padding:0}
+  .res-actions{display:none}
+  .plan-menu-btn{display:inline-flex}
 }
 .lock-day-btn{display:block;margin:-4px 0 10px;padding:0;border:none;background:none;color:#E8600A;font-family:inherit;font-size:.75rem;font-weight:700;cursor:pointer;text-decoration:underline}
 .plan-toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(80px);background:#1C1810;color:#fff;padding:11px 18px;border-radius:50px;font-size:.85rem;font-weight:600;opacity:0;pointer-events:none;transition:all .3s;z-index:999;max-width:90vw;text-align:center}
@@ -207,6 +208,7 @@ html,body{height:100%;overflow:hidden;background:#FAF7F2;font-family:system-ui,-
 .src-links{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
 .src-link{padding:6px 12px;border-radius:50px;text-decoration:none;font-size:.75rem;font-weight:600;border-width:1.5px;border-style:solid;display:inline-flex;align-items:center;gap:4px}
 .share-opt{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #E8E0D4;cursor:pointer;background:none;width:100%;font-family:inherit;text-align:left}
+.share-opt.share-opt-disabled{opacity:.45;cursor:not-allowed}
 .share-opt:last-of-type{border-bottom:none}
 .share-opt-icon{width:37px;height:37px;border-radius:10px;background:#F5F0E8;display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0}
 .share-opt-title{font-size:.9rem;font-weight:600;color:#3D3528}

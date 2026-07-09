@@ -226,6 +226,7 @@
       <div class="res-title">📅 Jouw weekmenu</div>
       <div class="res-toolbar">
         <div class="res-actions" id="res-actions"></div>
+        <button type="button" class="plan-menu-btn" id="btn-plan-menu" aria-label="Menu aanpassen">Acties</button>
         <div class="res-icons">
           <button type="button" class="icon-btn" id="btn-share-icon">⬆️</button>
           <button type="button" class="icon-btn" data-nav="p-s1">✏️</button>
@@ -268,6 +269,30 @@
         <div><div class="share-opt-title">Kopieer boodschappenlijst</div><div class="share-opt-sub">Plak in WhatsApp naar je partner</div></div>
       </button>
       <button type="button" class="cancel-btn" data-close="modal-share">Annuleren</button>
+    </div>
+  </div>
+</div>
+
+<div class="overlay" id="modal-plan-actions">
+  <div class="modal">
+    <div class="modal-drag"></div>
+    <div class="modal-body">
+      <div class="share-title">Menu aanpassen</div>
+      <button type="button" class="share-opt" id="sheet-regen-unlocked">
+        <div class="share-opt-icon">🔄</div>
+        <div>
+          <div class="share-opt-title">Vervang niet-vastgezette maaltijden</div>
+          <div class="share-opt-sub">Behoud vastgehouden gerechten</div>
+        </div>
+      </button>
+      <button type="button" class="share-opt" id="sheet-shuffle">
+        <div class="share-opt-icon">🔀</div>
+        <div>
+          <div class="share-opt-title">Nieuw menu</div>
+          <div class="share-opt-sub">Volledig nieuw weekmenu, alle keuzes gewist</div>
+        </div>
+      </button>
+      <button type="button" class="cancel-btn" data-close="modal-plan-actions">Annuleren</button>
     </div>
   </div>
 </div>

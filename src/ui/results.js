@@ -137,6 +137,23 @@ function ensureResActionsContainer() {
     }
   }
 
+  let menuBtn = document.getElementById('btn-plan-menu');
+  if (!menuBtn) {
+    menuBtn = document.createElement('button');
+    menuBtn.type = 'button';
+    menuBtn.className = 'plan-menu-btn';
+    menuBtn.id = 'btn-plan-menu';
+    menuBtn.setAttribute('aria-label', 'Menu aanpassen');
+    menuBtn.textContent = 'Acties';
+    if (icons) {
+      toolbar.insertBefore(menuBtn, icons);
+    } else {
+      toolbar.appendChild(menuBtn);
+    }
+  } else if (icons && menuBtn.nextElementSibling !== icons) {
+    toolbar.insertBefore(menuBtn, icons);
+  }
+
   top.querySelectorAll(':scope > #res-actions').forEach((el) => {
     if (el !== actions) el.remove();
   });
@@ -169,6 +186,18 @@ export function renderPlanActions(unlockedCount) {
     planActionBtn('btn-shuffle', 'shuffle-btn', 'Nieuw', '🔀', {
       title: 'Nieuw menu',
     });
+
+  const sheetRegen = document.getElementById('sheet-regen-unlocked');
+  if (sheetRegen) {
+    sheetRegen.disabled = disabled;
+    sheetRegen.classList.toggle('share-opt-disabled', disabled);
+    const sub = sheetRegen.querySelector('.share-opt-sub');
+    if (sub) {
+      sub.textContent = disabled
+        ? 'Alles is vastgehouden — niets om te vervangen'
+        : 'Behoud vastgehouden gerechten';
+    }
+  }
 }
 
 function renderPortionSelect(meal, householdPortions) {
