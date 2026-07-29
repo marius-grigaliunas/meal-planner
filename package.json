@@ -13,6 +13,9 @@
     "infer-tags": "node scripts/infer-recipe-tags.mjs",
     "test-generation": "node scripts/test-generation.mjs"
   },
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  },
   "devDependencies": {
     "vite": "^6.2.0"
   }

@@ -1,4 +1,5 @@
 import './style.css';
+import { inject } from '@vercel/analytics';
 import { buildWeekPlan, shufflePlan, rebuildPlanFromSlots, fillUnlockedSlots } from './core/planner.js';
 import { appendHistory } from './core/deck.js';
 import { getScale, aggregateShopping, shoppingTotal, buildRecipeCostIndex } from './core/products.js';
@@ -476,6 +477,7 @@ function bindGlobalEvents() {
 }
 
 async function init() {
+  inject();
   await loadCatalog();
   restoreFormFromSettings();
   settings = loadState().settings;
